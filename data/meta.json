@@ -1,0 +1,1370 @@
+{
+  "updated": "2026-12-04",
+  "season": "Ranked Temporada 1 · Pool de lanzamiento BD-01 a BD-04",
+  "sources": [
+    {
+      "id": "ma",
+      "name": "MetaAlysion",
+      "url": "https://metaalysion.com/tier-list",
+      "date": "2026-11-28",
+      "method": "Consenso de las principales tier lists (jugadores JP y EN) de la semana de lanzamiento."
+    },
+    {
+      "id": "sb",
+      "name": "simbozz.gg",
+      "url": "https://simbozz.gg/news/digimon-alysion-tier-list-december-2026",
+      "date": "2026-12-02",
+      "method": "Resultados de torneos, listas de Master Rank, datos de matchups y evaluación propia."
+    },
+    {
+      "id": "g8",
+      "name": "Game8",
+      "url": "https://game8.co/games/Digimon-Alysion/archives/557342",
+      "date": "2026-12",
+      "method": "Tier list editorial con códigos de mazo; actualizada varias veces en diciembre."
+    },
+    {
+      "id": "dad",
+      "name": "digimonalysiondecks.com",
+      "url": "https://digimonalysiondecks.com/",
+      "date": "2026-12",
+      "method": "Win rate simulado (360 partidas simuladas por mazo). Útil como referencia, no son partidas reales."
+    },
+    {
+      "id": "dac",
+      "name": "digimonalysion.com",
+      "url": "https://digimonalysion.com/",
+      "date": "2026-12-01",
+      "method": "Primer torneo comunitario (LDCC Shardbreaker #1) y 22 listas verificadas."
+    }
+  ],
+  "tierPoints": {
+    "S": 5,
+    "A": 4,
+    "B": 3,
+    "C": 2,
+    "D": 1
+  },
+  "tournaments": [
+    {
+      "name": "LDCC Shardbreaker #1",
+      "source": "dac",
+      "results": [
+        {
+          "place": "1º (4-0)",
+          "archetype": "wargreymon"
+        },
+        {
+          "place": "2º",
+          "archetype": "imperialdramon"
+        },
+        {
+          "place": "3º",
+          "archetype": "zephagamon"
+        },
+        {
+          "place": "4º",
+          "archetype": "zephagamon"
+        },
+        {
+          "place": "5º",
+          "archetype": "rubeusdramon"
+        }
+      ]
+    }
+  ],
+  "archetypes": [
+    {
+      "id": "wargreymon",
+      "name": "WarGreymon Amarillo",
+      "colors": [
+        "Yellow"
+      ],
+      "keyCard": "BT4-048",
+      "style": "Combo de seguridad / Midrange",
+      "tiers": {
+        "ma": "S",
+        "sb": "S",
+        "g8": "S",
+        "dad": "A",
+        "dac": "S"
+      },
+      "winrate": {
+        "dad": 53.6
+      },
+      "cp": {
+        "dad": 11400,
+        "dac": 11920
+      },
+      "summary": "El mazo más consistente del lanzamiento y ganador del primer torneo comunitario. Usa tus propias cartas de seguridad para conseguir ataques extra con WarGreymon mientras la reducción de DP amarilla limpia el camino.",
+      "plan": "Monta una línea amarilla (Patamon → Angewomon) hasta WarGreymon BT4-048; sacrifica seguridad para reactivarlo y atacar dos veces. Chaosmon: Valdur Arm y BushiAgumon sirven como remate.",
+      "strengths": [
+        "Varios ataques por turno y reducción de DP contra Blockers",
+        "Puede pasar de atacar a defender gracias a la recuperación de seguridad",
+        "WarGreymon BT4-048 se regala como bonus de login: muy F2P"
+      ],
+      "weaknesses": [
+        "Bajar tu propia seguridad castiga contra Rookie Rush o D-Brigade",
+        "Si eliminan a WarGreymon tras comprometerte, quedas expuesto"
+      ],
+      "keyCards": [
+        "BT4-048",
+        "BT4-047",
+        "BT4-038",
+        "BT4-091",
+        "BT1-087"
+      ],
+      "packs": [
+        "BD-04"
+      ],
+      "deckCodes": [
+        {
+          "code": "100174038",
+          "source": "g8"
+        },
+        {
+          "code": "100117562",
+          "source": "sb"
+        }
+      ],
+      "deckMatch": [
+        "Yellow WarGreymon"
+      ]
+    },
+    {
+      "id": "zephagamon",
+      "name": "Zephagamon Negro",
+      "colors": [
+        "Black"
+      ],
+      "keyCard": "BD3-007",
+      "style": "Control / Blockers",
+      "tiers": {
+        "ma": "S",
+        "sb": "S",
+        "g8": "S",
+        "dac": "S"
+      },
+      "cp": {
+        "dac": 12560
+      },
+      "summary": "El control del formato: un muro de Blockers que se rellena solo. 3º y 4º puesto en LDCC Shardbreaker #1.",
+      "plan": "Llena el campo de Blockers (Pteromon, Galemon, Guardromon, DarkTyrannomon). Cada vez que Zephagamon se suspende juega más Blockers negros gratis. Craniamon, Machinedramon y Omnimon Alter-S cierran la partida.",
+      "strengths": [
+        "Los mazos agresivos no atraviesan el muro de Blockers",
+        "Craniamon protege a tus Blockers de la eliminación directa",
+        "Recupera el tablero por sí solo"
+      ],
+      "weaknesses": [
+        "La reducción de DP sigue eliminando Blockers",
+        "Robar Beast Cyclone sin tablero deja manos sin acción",
+        "Caro: casi todo el coste está en BD-03"
+      ],
+      "keyCards": [
+        "BD3-007",
+        "BD3-005",
+        "BD3-003",
+        "BT3-075",
+        "BT3-112"
+      ],
+      "packs": [
+        "BD-03"
+      ],
+      "deckCodes": [
+        {
+          "code": "100175209",
+          "source": "g8"
+        },
+        {
+          "code": "100239477",
+          "source": "sb"
+        }
+      ],
+      "deckMatch": [
+        "Black Zephagamon"
+      ]
+    },
+    {
+      "id": "nidhoggmon",
+      "name": "Nidhoggmon Verde",
+      "colors": [
+        "Green"
+      ],
+      "keyCard": "BT4-062",
+      "style": "Control de tablero",
+      "tiers": {
+        "ma": "S",
+        "sb": "S",
+        "g8": "A",
+        "dad": "S"
+      },
+      "winrate": {
+        "dad": 61.7
+      },
+      "cp": {
+        "dad": 9800
+      },
+      "summary": "La mejor respuesta a los inicios rápidos. Suspende a los Digimon rivales y Nidhoggmon los manda todos al fondo del mazo de una vez.",
+      "plan": "Usa la reducción de coste verde (Digisorption, Hidden Potential Discovered!) para llegar rápido a Nidhoggmon. Lilamon y MegaGargomon suspenden amenazas grandes; el Digi-Burst 4 de Nidhoggmon devuelve al fondo todo lo suspendido.",
+      "strengths": [
+        "Elimina varios Digimon a la vez, sin importar su DP si ya están suspendidos",
+        "La eliminación al fondo del mazo esquiva protecciones contra borrado",
+        "Muy fuerte contra Rookie Rush"
+      ],
+      "weaknesses": [
+        "Nidhoggmon necesita 4 cartas de digievolución debajo",
+        "Se queda sin cartas en mano tras turnos de Digi-Burst pesados"
+      ],
+      "keyCards": [
+        "BT4-062",
+        "BT4-059",
+        "BT3-057",
+        "BT3-054",
+        "BT1-089"
+      ],
+      "packs": [
+        "BD-04",
+        "BD-01"
+      ],
+      "deckCodes": [
+        {
+          "code": "100089907",
+          "source": "sb"
+        }
+      ],
+      "deckMatch": [
+        "Green Nidhoggmon"
+      ]
+    },
+    {
+      "id": "rubeusdramon",
+      "name": "Rubeusdramon Rojo",
+      "colors": [
+        "Red"
+      ],
+      "keyCard": "BD1-006",
+      "style": "Beatdown / Presión de seguridad",
+      "tiers": {
+        "ma": "A",
+        "sb": "A",
+        "g8": "S",
+        "dad": "A",
+        "dac": "A"
+      },
+      "winrate": {
+        "dad": 49.2
+      },
+      "cp": {
+        "dad": 6800,
+        "dac": 10240
+      },
+      "summary": "La forma más directa de romper la seguridad, con la línea original de ALYSION (Gemmon → Liskmon → Reptilimon → Rubeusdramon). 5º en LDCC Shardbreaker #1.",
+      "plan": "Digievoluciona barato hasta Rubeusdramon, que revisa una carta de seguridad extra y elimina Digimon de 4000 DP o menos al atacar. Kanata Hondo da memoria y DP a la línea ALYSION.",
+      "strengths": [
+        "Presión de seguridad muy rápida",
+        "Elimina Blockers pequeños al atacar",
+        "Barato de empezar: el starter de Gemmon es la base"
+      ],
+      "weaknesses": [
+        "Listas con muchos nivel 6-7 y Options se atascan; mantén la curva baja",
+        "Menor techo en el late game que las listas de Omnimon"
+      ],
+      "keyCards": [
+        "BD1-006",
+        "BD1-005",
+        "BD1-003",
+        "BD1-002",
+        "BD1-010"
+      ],
+      "packs": [
+        "BD-01"
+      ],
+      "deckCodes": [
+        {
+          "code": "100178135",
+          "source": "g8"
+        },
+        {
+          "code": "100091025",
+          "source": "sb"
+        }
+      ],
+      "deckMatch": [
+        "Red Rubeusdramon"
+      ]
+    },
+    {
+      "id": "imperialdramon",
+      "name": "Imperialdramon Azul/Verde",
+      "colors": [
+        "Blue",
+        "Green"
+      ],
+      "keyCard": "BT3-031",
+      "style": "Aggro / Tempo con Jamming",
+      "tiers": {
+        "ma": "B",
+        "sb": "A",
+        "dad": "S",
+        "dac": "S"
+      },
+      "winrate": {
+        "dad": 63.9
+      },
+      "cp": {
+        "dad": 11160,
+        "dac": 9280
+      },
+      "summary": "Presión rápida con Rookies con Jamming y un gran remate: Imperialdramon Dragon Mode reactiva a todos para atacar otra vez. 2º en LDCC Shardbreaker #1.",
+      "plan": "Veemon → ExVeemon/Stingmon → Paildramon/Dinobeemon → Imperialdramon Dragon Mode. Ataca pronto con Rookies que tienen Jamming y cierra con un turno de múltiples ataques.",
+      "strengths": [
+        "Jamming evita perder atacantes contra Digimon de seguridad",
+        "Turno final explosivo",
+        "Casi todo el coste está en BD-03 (tickets de pre-registro)"
+      ],
+      "weaknesses": [
+        "Depende de construir una pila principal",
+        "Un nivel 4 atascado contra Rookie Rush es letal"
+      ],
+      "keyCards": [
+        "BT3-031",
+        "BT3-027",
+        "BT3-055",
+        "BT3-021",
+        "BT3-093"
+      ],
+      "packs": [
+        "BD-03"
+      ],
+      "deckCodes": [
+        {
+          "code": "100117037",
+          "source": "sb"
+        }
+      ],
+      "deckMatch": [
+        "Imperialdramon"
+      ]
+    },
+    {
+      "id": "rookie-rush",
+      "name": "Rookie Rush Azul/Verde",
+      "colors": [
+        "Blue",
+        "Green"
+      ],
+      "keyCard": "BT2-049",
+      "style": "Aggro / Budget",
+      "tiers": {
+        "ma": "B",
+        "sb": "S",
+        "g8": "A",
+        "dad": "S"
+      },
+      "winrate": {
+        "dad": 81.1
+      },
+      "cp": {
+        "dad": 4960
+      },
+      "summary": "El mazo más barato del meta y el más polémico: lidera la simulación (81 %), pero los jugadores japoneses lo ven débil. La versión con BushiAgumon es la más valorada.",
+      "plan": "Inunda el campo con Rookies de nivel 3 de coste 2-3 cada turno y rompe las 5 cartas de seguridad antes del turno 5. BushiAgumon entra y ataca en el mismo turno cuando el rival se queda sin seguridad.",
+      "strengths": [
+        "Casi todo comunes e infrecuentes (~5.000 CP)",
+        "Muy rápido contra mazos lentos de Mega",
+        "Recomendado para jugadores F2P"
+      ],
+      "weaknesses": [
+        "Los barridos (Nidhoggmon, Volcanicdramon) lo destrozan",
+        "Los muros de Blockers frenan el daño letal"
+      ],
+      "keyCards": [
+        "BT4-038",
+        "BT3-021",
+        "BT2-049",
+        "BT1-068",
+        "BT3-046",
+        "ST2-13"
+      ],
+      "packs": [
+        "BD-01",
+        "BD-03"
+      ],
+      "deckCodes": [
+        {
+          "code": "66928513",
+          "source": "g8"
+        },
+        {
+          "code": "100117246",
+          "source": "sb"
+        }
+      ],
+      "deckMatch": [
+        "Rookie Rush"
+      ]
+    },
+    {
+      "id": "yukinamon",
+      "name": "Yukinamon Azul",
+      "colors": [
+        "Blue"
+      ],
+      "keyCard": "BD2-005",
+      "style": "Control / Quitar fuentes",
+      "tiers": {
+        "ma": "A",
+        "sb": "A",
+        "g8": "A",
+        "dad": "B",
+        "dac": "A"
+      },
+      "winrate": {
+        "dad": 41.9
+      },
+      "cp": {
+        "dad": 6280,
+        "dac": 11360
+      },
+      "summary": "El mazo más divisivo del lanzamiento: unos lo ponen arriba del todo y otros en B. La diferencia la marca el Tamer Valner Dragnogh.",
+      "plan": "Quita las cartas de digievolución de los Digimon rivales con Renamon, Tenkomon y Sekkamon. Yukinamon gana batallas comparando el número de fuentes en vez del DP.",
+      "strengths": [
+        "Gana batallas contra Digimon de mucho más DP",
+        "Una versión básica se consigue gratis en el modo historia",
+        "Mejora directa del starter de Renamon (SD-02)"
+      ],
+      "weaknesses": [
+        "Sin Valner Dragnogh pierde mucha presencia en el tablero",
+        "El segundo ataque de Sekkamon exige que ningún rival tenga fuentes"
+      ],
+      "keyCards": [
+        "BD2-005",
+        "BD2-004",
+        "BD2-002",
+        "BD2-008",
+        "BD2-003"
+      ],
+      "packs": [
+        "BD-02"
+      ],
+      "deckCodes": [
+        {
+          "code": "100181188",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": [
+        "Yukinamon"
+      ]
+    },
+    {
+      "id": "plutomon",
+      "name": "Plutomon / Lilithmon Morado",
+      "colors": [
+        "Purple"
+      ],
+      "keyCard": "BT4-089",
+      "style": "Control / Recursión de Options",
+      "tiers": {
+        "ma": "A",
+        "sb": "B",
+        "g8": "A",
+        "dad": "C"
+      },
+      "winrate": {
+        "dad": 35.6
+      },
+      "cp": {
+        "dad": 12400
+      },
+      "summary": "El mejor mazo morado según MetaAlysion: revive Digimon desde la basura y lanza Options caras gratis con MetalGarurumon y Plutomon.",
+      "plan": "Llena la basura, usa Plutomon (roba 2 y juega gratis una Option morada de coste ≤6) y Lilithmon para recuperar Options. Necrophobia reconstruye el tablero.",
+      "strengths": [
+        "Elige cada turno entre eliminar amenazas o reconstruir",
+        "Genera memoria al usar Options",
+        "Funciona aunque solo tengas MetalGarurumon"
+      ],
+      "weaknesses": [
+        "Lilithmon necesita 10 cartas en la basura",
+        "Un rival rápido te obliga a gastar la eliminación antes de tiempo"
+      ],
+      "keyCards": [
+        "BT4-089",
+        "BT2-081",
+        "BT3-091",
+        "BT3-110"
+      ],
+      "packs": [
+        "BD-02",
+        "BD-04"
+      ],
+      "deckCodes": [
+        {
+          "code": "100177166",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": [
+        "Plutomon",
+        "MetalGarurumon & Plutomon"
+      ]
+    },
+    {
+      "id": "omnimon",
+      "name": "Omnimon Rojo/Azul (Greymon midrange)",
+      "colors": [
+        "Red",
+        "Blue"
+      ],
+      "keyCard": "BT1-084",
+      "style": "Midrange",
+      "tiers": {
+        "ma": "C",
+        "g8": "A",
+        "dad": "A",
+        "dac": "A"
+      },
+      "winrate": {
+        "dad": 60.6
+      },
+      "cp": {
+        "dad": 12560,
+        "dac": 10880
+      },
+      "summary": "Líneas de digievolución clásicas hacia Omnimon. Consistente pero más lento que el top; buen primer mazo porque Omnimon se regaló en el pre-registro.",
+      "plan": "Agumon → Greymon → WarGreymon y Gabumon → MetalGarurumon, rematando con Omnimon de nivel 7, que elimina Digimon y cierra partidas.",
+      "strengths": [
+        "Varias jugadas fuertes en la parte alta del mazo",
+        "Omnimon gratis del pre-registro"
+      ],
+      "weaknesses": [
+        "Muchos nivel 6-7: manos atascadas",
+        "Caro en CP y hambriento de memoria"
+      ],
+      "keyCards": [
+        "BT1-084",
+        "ST1-11",
+        "ST2-11",
+        "BT1-044",
+        "ST1-16"
+      ],
+      "packs": [
+        "BD-01"
+      ],
+      "deckCodes": [
+        {
+          "code": "100175545",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": [
+        "Omnimon",
+        "Red Blitz"
+      ]
+    },
+    {
+      "id": "anubismon",
+      "name": "Anubismon / Lucemon Morado",
+      "colors": [
+        "Purple"
+      ],
+      "keyCard": "BT4-087",
+      "style": "Combo / Rush desde la basura",
+      "tiers": {
+        "sb": "B",
+        "g8": "B",
+        "dad": "A"
+      },
+      "winrate": {
+        "dad": 59.7
+      },
+      "cp": {
+        "dad": 10200
+      },
+      "summary": "Llena la basura y revive atacantes con Rush mediante Anubismon para oleadas letales sorpresa.",
+      "plan": "Impmon, Tapirmon y Gabumon llenan la basura; Anubismon revive a Lucemon gratis, recupera seguridad y le da Rush. Mastemon quita seguridad de ambos jugadores.",
+      "strengths": [
+        "Una sola jugada mejora tu defensa y añade un atacante",
+        "Ataques inesperados desde la basura"
+      ],
+      "weaknesses": [
+        "Necesita objetivos en la basura antes de Anubismon",
+        "Riesgo de quedarse sin mazo en partidas largas"
+      ],
+      "keyCards": [
+        "BT4-087",
+        "BT4-115",
+        "BT3-090",
+        "BT2-068",
+        "BT3-088"
+      ],
+      "packs": [
+        "BD-04",
+        "BD-02",
+        "BD-03"
+      ],
+      "deckCodes": [
+        {
+          "code": "100180920",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": [
+        "Anubismon"
+      ]
+    },
+    {
+      "id": "d-brigade",
+      "name": "D-Brigade Negro",
+      "colors": [
+        "Black"
+      ],
+      "keyCard": "BT4-074",
+      "style": "Aggro / Swarm",
+      "tiers": {
+        "sb": "B",
+        "dad": "A",
+        "dac": "B"
+      },
+      "winrate": {
+        "dad": 55.0
+      },
+      "cp": {
+        "dad": 5280,
+        "dac": 6400
+      },
+      "summary": "Enjambre de Commandramon que se reemplazan al ser eliminados, rematado con Darkdramon. Uno de los mazos más baratos (1-2 SR).",
+      "plan": "Juega muchos Commandramon baratos, reponlos desde el mazo cuando caen y termina con Darkdramon (Rush) por 3 de memoria.",
+      "strengths": [
+        "Muy barato",
+        "Alternativa competitiva al Rookie Rush"
+      ],
+      "weaknesses": [
+        "DP bajo en la parte alta",
+        "Pierde fuelle si Darkdramon no resuelve tras un barrido"
+      ],
+      "keyCards": [
+        "BT4-074",
+        "BT4-071",
+        "BT4-067",
+        "BT4-063",
+        "BT3-059"
+      ],
+      "packs": [
+        "BD-04",
+        "BD-03"
+      ],
+      "deckCodes": [],
+      "deckMatch": [
+        "D-Brigade"
+      ]
+    },
+    {
+      "id": "shinegreymon",
+      "name": "ShineGreymon Amarillo (Tamers)",
+      "colors": [
+        "Yellow"
+      ],
+      "keyCard": "BT2-041",
+      "style": "Control / Eliminación",
+      "tiers": {
+        "ma": "B",
+        "g8": "A",
+        "dad": "C",
+        "dac": "A"
+      },
+      "winrate": {
+        "dad": 37.2
+      },
+      "cp": {
+        "dad": 11200,
+        "dac": 8760
+      },
+      "summary": "Control amarillo basado en Tamers: protege la seguridad y barre tableros con ShineGreymon, con WarGreymon como remate.",
+      "plan": "Juega Tamers amarillos (hasta 10) para potenciar ShineGreymon y repartir su reducción de DP entre varios Digimon pequeños o una gran amenaza.",
+      "strengths": [
+        "Mucha eliminación",
+        "Flexible contra tableros anchos o una sola amenaza"
+      ],
+      "weaknesses": [
+        "Los Tamers cuestan memoria sin poner atacantes",
+        "Rookie Rush te rompe mientras te preparas"
+      ],
+      "keyCards": [
+        "BT2-041",
+        "BT2-038",
+        "BT2-087",
+        "BT4-048"
+      ],
+      "packs": [
+        "BD-02"
+      ],
+      "deckCodes": [
+        {
+          "code": "100176303",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": [
+        "ShineGreymon"
+      ]
+    },
+    {
+      "id": "ceresmon",
+      "name": "Ceresmon Verde (Digisorption)",
+      "colors": [
+        "Green"
+      ],
+      "keyCard": "BT3-056",
+      "style": "Midrange",
+      "tiers": {
+        "sb": "B",
+        "g8": "B",
+        "dad": "B",
+        "dac": "A"
+      },
+      "winrate": {
+        "dad": 45.8
+      },
+      "cp": {
+        "dad": 9200,
+        "dac": 6720
+      },
+      "summary": "Convierte a los Digimon rivales en recurso: con Ceresmon en juego, Digisorption suspende a un rival en vez de a uno tuyo.",
+      "plan": "Argomon/Blossomon con Digisorption reducen costes; Ceresmon permite suspender rivales para atacarlos. MegaGargomon y Chaosmon rematan.",
+      "strengths": [
+        "Ahorra memoria y deja tus Digimon listos",
+        "Relativamente barato"
+      ],
+      "weaknesses": [
+        "Solo dos nivel 5 con Digisorption: difícil de montar",
+        "Vulnerable a barridos"
+      ],
+      "keyCards": [
+        "BT3-056",
+        "BT3-054",
+        "BT2-047",
+        "BT4-090",
+        "BT3-103"
+      ],
+      "packs": [
+        "BD-03",
+        "BD-01"
+      ],
+      "deckCodes": [
+        {
+          "code": "100176475",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": [
+        "Ceresmon"
+      ]
+    },
+    {
+      "id": "bancholeomon",
+      "name": "BanchoLeomon Verde",
+      "colors": [
+        "Green"
+      ],
+      "keyCard": "BD4-006",
+      "style": "Midrange / Memoria",
+      "tiers": {
+        "ma": "B",
+        "g8": "B",
+        "dac": "B"
+      },
+      "cp": {
+        "dac": 9280
+      },
+      "summary": "La línea verde original de ALYSION: Leomon que vuelven o dan memoria al ser eliminados y BanchoLeomon para mandar amenazas al fondo del mazo.",
+      "plan": "Liollmon → Leomon → GrapLeomon → BanchoLeomon con Shishiko Sakigake generando memoria.",
+      "strengths": [
+        "Genera muchísima memoria con su Tamer en juego",
+        "Puede suspender cartas rivales"
+      ],
+      "weaknesses": [
+        "Estadísticas modestas frente a Digimon grandes",
+        "Se atasca sin sus Tamers"
+      ],
+      "keyCards": [
+        "BD4-006",
+        "BD4-005",
+        "BD4-004",
+        "BD4-008"
+      ],
+      "packs": [
+        "BD-04"
+      ],
+      "deckCodes": [
+        {
+          "code": "100181084",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": [
+        "BanchoLeomon"
+      ]
+    },
+    {
+      "id": "herculeskabuterimon",
+      "name": "HerculesKabuterimon / MegaGargomon Verde",
+      "colors": [
+        "Green"
+      ],
+      "keyCard": "ST4-13",
+      "style": "Beatdown / Suspensión y Piercing",
+      "tiers": {
+        "ma": "B",
+        "g8": "A"
+      },
+      "summary": "El primo agresivo de Nidhoggmon: misma reducción de coste, más suspensión y Piercing.",
+      "plan": "MegaGargomon mantiene suspendido a un rival y gana un chequeo de seguridad extra; HerculesKabuterimon gana batallas y sigue presionando con Piercing.",
+      "strengths": [
+        "Dos rutas de presión",
+        "Base del starter Giga Green (ST-04)"
+      ],
+      "weaknesses": [
+        "Pierde valor si el rival no saca Digimon al campo"
+      ],
+      "keyCards": [
+        "ST4-13",
+        "BT3-057"
+      ],
+      "packs": [
+        "BD-03"
+      ],
+      "deckCodes": [
+        {
+          "code": "100176625",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": [
+        "HerculesKabuterimon"
+      ]
+    },
+    {
+      "id": "grankuwagamon",
+      "name": "GranKuwagamon Verde OTK",
+      "colors": [
+        "Green"
+      ],
+      "keyCard": "P-025",
+      "style": "OTK",
+      "tiers": {
+        "sb": "A"
+      },
+      "summary": "Digievolución rápida, Digi-Burst y ataques con Piercing de Chaosmon para vaciar la seguridad en un solo turno; Nidhoggmon como plan B.",
+      "plan": "Monta GranKuwagamon y combina Digi-Burst con Chaosmon para un turno de victoria.",
+      "strengths": [
+        "Más de una forma de ganar"
+      ],
+      "weaknesses": [
+        "Requiere piezas concretas para el OTK"
+      ],
+      "keyCards": [
+        "BT1-083",
+        "BT4-090",
+        "BT4-062"
+      ],
+      "packs": [
+        "BD-01",
+        "BD-04"
+      ],
+      "deckCodes": [],
+      "deckMatch": [
+        "GranKuwagamon"
+      ]
+    },
+    {
+      "id": "diaboromon",
+      "name": "Diaboromon Negro",
+      "colors": [
+        "Black"
+      ],
+      "keyCard": "BT2-082",
+      "style": "Swarm",
+      "tiers": {
+        "ma": "B",
+        "dac": "B"
+      },
+      "cp": {
+        "dac": 11800
+      },
+      "summary": "Inunda el campo con tokens de Diaboromon y quema la seguridad rápidamente.",
+      "plan": "Tsumemon → Keramon → Kurisarimon → Infermon → Diaboromon; Spreading Despair genera más tokens.",
+      "strengths": [
+        "Muchos atacantes de golpe"
+      ],
+      "weaknesses": [
+        "Caro: 8 Super Raras, casi todas en BD-02"
+      ],
+      "keyCards": [
+        "BT2-082",
+        "BD2-010"
+      ],
+      "packs": [
+        "BD-02"
+      ],
+      "deckCodes": [],
+      "deckMatch": [
+        "Diaboromon"
+      ]
+    },
+    {
+      "id": "beelzemon",
+      "name": "Beelzemon Morado",
+      "colors": [
+        "Purple"
+      ],
+      "keyCard": "BT2-111",
+      "style": "Combo de Options / Warp",
+      "tiers": {
+        "sb": "D",
+        "g8": "A"
+      },
+      "summary": "Impmon digievoluciona directamente a Beelzemon; Lilithmon recupera Options y la basura se convierte en recurso.",
+      "plan": "Impmon llena la basura; con Lilithmon reutiliza Options de eliminación o revivir y gana memoria al usarlas.",
+      "strengths": [
+        "Bucle de Options muy potente una vez montado"
+      ],
+      "weaknesses": [
+        "Lento hasta tener 10 cartas en la basura"
+      ],
+      "keyCards": [
+        "BT2-111",
+        "BT3-091",
+        "BT2-068"
+      ],
+      "packs": [
+        "BD-02",
+        "BD-03"
+      ],
+      "deckCodes": [
+        {
+          "code": "100174949",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": [
+        "Beelzemon"
+      ]
+    },
+    {
+      "id": "ulforceveedramon",
+      "name": "UlforceVeedramon / Beowolfmon Azul",
+      "colors": [
+        "Blue"
+      ],
+      "keyCard": "ST8-10",
+      "style": "Jamming / Tempo",
+      "tiers": {
+        "g8": "A",
+        "dad": "C"
+      },
+      "winrate": {
+        "dad": 38.6
+      },
+      "cp": {
+        "dad": 10800
+      },
+      "summary": "Beowolfmon con Jamming presiona la seguridad sin morir ante Digimon de seguridad; UlforceVeedramon se reactiva suspendiendo Tamers azules.",
+      "plan": "Presiona con Beowolfmon y encadena ataques de UlforceVeedramon suspendiendo Tamers azules (Tai, Davis, Matt).",
+      "strengths": [
+        "Presión segura gracias a Jamming"
+      ],
+      "weaknesses": [
+        "Jamming no protege de la eliminación por efectos",
+        "UlforceVeedramon depende de tener Tamers azules"
+      ],
+      "keyCards": [
+        "BT4-030",
+        "ST8-10"
+      ],
+      "packs": [
+        "BD-04",
+        "EN-03"
+      ],
+      "deckCodes": [
+        {
+          "code": "100174618",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": [
+        "UlforceVeedramon",
+        "Beowolfmon"
+      ]
+    },
+    {
+      "id": "gallantmon",
+      "name": "Gallantmon Rojo",
+      "colors": [
+        "Red"
+      ],
+      "keyCard": "BT2-020",
+      "style": "Midrange / Destrucción de seguridad",
+      "tiers": {
+        "sb": "C",
+        "dad": "B"
+      },
+      "winrate": {
+        "dad": 43.1
+      },
+      "cp": {
+        "dad": 11600
+      },
+      "summary": "Guilmon → Growlmon → WarGrowlmon → Gallantmon: elimina y destruye seguridad, más fuerte cuanto más se llena la basura rival.",
+      "plan": "Escala los efectos de borrado de la línea Guilmon y cierra con Gallantmon, Omnimon o Volcanicdramon.",
+      "strengths": [
+        "Presión de seguridad directa",
+        "Buena sinergia con Tamers"
+      ],
+      "weaknesses": [
+        "Caro (2 SEC)",
+        "Por detrás del top en consistencia"
+      ],
+      "keyCards": [
+        "BT2-020",
+        "ST7-09"
+      ],
+      "packs": [
+        "BD-02",
+        "EN-01"
+      ],
+      "deckCodes": [],
+      "deckMatch": [
+        "Gallantmon"
+      ]
+    },
+    {
+      "id": "ancientgreymon",
+      "name": "AncientGreymon Rojo (Híbridos)",
+      "colors": [
+        "Red"
+      ],
+      "keyCard": "BT4-113",
+      "style": "Híbridos / Security Attack",
+      "tiers": {
+        "sb": "C",
+        "dad": "B"
+      },
+      "winrate": {
+        "dad": 42.2
+      },
+      "cp": {
+        "dad": 12200
+      },
+      "summary": "Digimon Híbridos y digievolución de Tamers con bonos de Security Attack acumulados para romper 4-5 seguridades en un ataque.",
+      "plan": "Agunimon → Aldamon → AncientGreymon, apoyado por BlitzGreymon y Omnimon Alter-S.",
+      "strengths": [
+        "Turnos ofensivos explosivos"
+      ],
+      "weaknesses": [
+        "Muy caro (3 SEC)"
+      ],
+      "keyCards": [
+        "BT4-113",
+        "BT4-016",
+        "BT4-011",
+        "BT3-018",
+        "BT3-112"
+      ],
+      "packs": [
+        "BD-04"
+      ],
+      "deckCodes": [],
+      "deckMatch": [
+        "AncientGreymon"
+      ]
+    },
+    {
+      "id": "security-control",
+      "name": "Control de Seguridad Amarillo",
+      "colors": [
+        "Yellow"
+      ],
+      "keyCard": "BT1-063",
+      "style": "Control / Recuperación",
+      "tiers": {
+        "sb": "C",
+        "dad": "C"
+      },
+      "winrate": {
+        "dad": 30.8
+      },
+      "cp": {
+        "dad": 15600
+      },
+      "summary": "Recupera seguridad con Magnadramon, MagnaAngemon y Lucemon y controla con Gaia Force y Chaosmon: Valdur Arm.",
+      "plan": "Aguanta, recupera seguridad y gana por recursos a largo plazo.",
+      "strengths": [
+        "Muy resistente contra aggro"
+      ],
+      "weaknesses": [
+        "El mazo más caro (15.600 CP)",
+        "Poca presión propia"
+      ],
+      "keyCards": [
+        "BT1-063",
+        "BT2-039",
+        "BT4-115",
+        "ST1-16",
+        "BT4-091"
+      ],
+      "packs": [
+        "BD-01",
+        "BD-04"
+      ],
+      "deckCodes": [
+        {
+          "code": "100092471",
+          "source": "sb"
+        }
+      ],
+      "deckMatch": [
+        "Security Control"
+      ]
+    },
+    {
+      "id": "rusttyrannomon",
+      "name": "RustTyrannomon Verde OTK",
+      "colors": [
+        "Green"
+      ],
+      "keyCard": "BT2-051",
+      "style": "OTK",
+      "tiers": {
+        "g8": "B"
+      },
+      "summary": "Taiga da Piercing a la línea Tyrannomon y Dimension Scissor reactiva a RustTyrannomon tras ganar una batalla.",
+      "plan": "",
+      "strengths": [
+        "Gran turno final"
+      ],
+      "weaknesses": [
+        "Necesita Taiga y Dimension Scissor a la vez"
+      ],
+      "keyCards": [
+        "BT2-051",
+        "BT2-088",
+        "BT1-112"
+      ],
+      "packs": [],
+      "deckCodes": [
+        {
+          "code": "100178738",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": []
+    },
+    {
+      "id": "chaosmon",
+      "name": "Chaosmon Suspensión",
+      "colors": [
+        "Green"
+      ],
+      "keyCard": "BT4-090",
+      "style": "Midrange",
+      "tiers": {
+        "g8": "B"
+      },
+      "summary": "MegaGargomon gana tiempo manteniendo rivales suspendidos y Chaosmon los elimina en batalla con Piercing.",
+      "plan": "",
+      "strengths": [
+        "Muchos finishers de nivel 7"
+      ],
+      "weaknesses": [
+        "Los nivel 7 se quedan en mano si cae tu nivel 6"
+      ],
+      "keyCards": [
+        "BT4-090",
+        "BT3-057"
+      ],
+      "packs": [
+        "BD-04"
+      ],
+      "deckCodes": [
+        {
+          "code": "100179053",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": []
+    },
+    {
+      "id": "mastemon",
+      "name": "Mastemon Recuperación",
+      "colors": [
+        "Purple",
+        "Yellow"
+      ],
+      "keyCard": "BT3-090",
+      "style": "Control",
+      "tiers": {
+        "g8": "B"
+      },
+      "summary": "Mastemon descarta una seguridad de cada jugador y revive a Lucemon para recuperar la tuya.",
+      "plan": "",
+      "strengths": [
+        "Deja al rival con una seguridad menos y añade cuerpo al campo"
+      ],
+      "weaknesses": [
+        "Cartas amarillas que no ayudan a la línea morada"
+      ],
+      "keyCards": [
+        "BT3-090",
+        "BT4-115"
+      ],
+      "packs": [
+        "BD-03"
+      ],
+      "deckCodes": [
+        {
+          "code": "100179603",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": []
+    },
+    {
+      "id": "volcanicdramon",
+      "name": "Volcanicdramon Midrange",
+      "colors": [
+        "Red"
+      ],
+      "keyCard": "BT2-018",
+      "style": "Midrange",
+      "tiers": {
+        "g8": "B"
+      },
+      "summary": "Jugar Volcanicdramon limpia todos los Digimon de 4000 DP o menos: un anti-Rookie Rush.",
+      "plan": "",
+      "strengths": [
+        "Barrido contra tableros pequeños"
+      ],
+      "weaknesses": [
+        "El barrido cuesta 11 de memoria y no toca Digimon grandes"
+      ],
+      "keyCards": [
+        "BT2-018"
+      ],
+      "packs": [],
+      "deckCodes": [
+        {
+          "code": "100179761",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": []
+    },
+    {
+      "id": "ragnaloardmon",
+      "name": "RagnaLoardmon Híbrido OTK",
+      "colors": [
+        "Red"
+      ],
+      "keyCard": "BT3-019",
+      "style": "OTK",
+      "tiers": {
+        "g8": "B"
+      },
+      "summary": "Puede revisar las cinco seguridades en un ataque, pero necesita varias cartas concretas.",
+      "plan": "",
+      "strengths": [
+        "Victoria en un turno"
+      ],
+      "weaknesses": [
+        "Si pierdes la pila pronto, se atascan los nivel altos"
+      ],
+      "keyCards": [
+        "BT3-019",
+        "BT4-011"
+      ],
+      "packs": [],
+      "deckCodes": [],
+      "deckMatch": []
+    },
+    {
+      "id": "cerberusmon",
+      "name": "Cerberusmon Reactivación",
+      "colors": [
+        "Purple"
+      ],
+      "keyCard": "BT4-086",
+      "style": "Aggro",
+      "tiers": {
+        "g8": "C"
+      },
+      "summary": "Convierte una mano llena en varios ataques sin llegar a nivel 6.",
+      "plan": "",
+      "strengths": [
+        "Cierra partidas con poca seguridad rival"
+      ],
+      "weaknesses": [
+        "Descarta 3 cartas por reactivación"
+      ],
+      "keyCards": [
+        "BT4-086"
+      ],
+      "packs": [],
+      "deckCodes": [
+        {
+          "code": "100181346",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": []
+    },
+    {
+      "id": "blastmon",
+      "name": "Blastmon Asedio",
+      "colors": [
+        "Yellow"
+      ],
+      "keyCard": "BT4-075",
+      "style": "Combo",
+      "tiers": {
+        "g8": "C"
+      },
+      "summary": "Con Reboot, MetalGreymon debajo y Final Zubagon Punch, Blastmon amenaza hasta cuatro chequeos de seguridad.",
+      "plan": "",
+      "strengths": [
+        "Remate potente con tablero rival vacío"
+      ],
+      "weaknesses": [
+        "Muchas piezas necesarias"
+      ],
+      "keyCards": [
+        "BT4-075",
+        "BT4-109"
+      ],
+      "packs": [],
+      "deckCodes": [],
+      "deckMatch": []
+    }
+  ],
+  "rules": {
+    "deck": "50 cartas en el mazo principal + 0 a 5 Digi-Eggs. Máximo 4 copias por carta.",
+    "packs": "Cada sobre trae 6 cartas y cuesta 100 DigiGems, 500 monedas o 1 ticket. La 10ª carta de una tirada de 10 es casi siempre Super Rara (97,3 %).",
+    "craft": {
+      "Common": 40,
+      "Uncommon": 80,
+      "Rare": 200,
+      "Super Rare": 800,
+      "Secret Rare": 2400
+    },
+    "dismantle": "Solo se obtienen CP al desmontar a partir de la 5ª copia de una carta (bloqueo de playset).",
+    "starters": "Los mazos de inicio (ST) y de entrada (EN) se desbloquean con llaves de Deck Mission o 250 DigiGems; sus cartas no salen en sobres.",
+    "f2p": [
+      "WarGreymon BT4-048 se regala en el bonus de login (día 4): el mejor mazo top para F2P.",
+      "Omnimon BT1-084 y MetalGarurumon BT1-044 vienen del pre-registro.",
+      "Gasta primero los 10 tickets de BD-03 del pre-registro (Zephagamon e Imperialdramon viven ahí).",
+      "El mantenimiento del 2 de diciembre dio 1.250 monedas y 10 tickets de cada sobre de lanzamiento.",
+      "Concentra tus aperturas en un solo sobre para llegar antes a la 5ª copia y generar CP.",
+      "Comprar un Starter Deck físico ST-25/ST-26 da un ticket BD-04 en la app."
+    ]
+  }
+}

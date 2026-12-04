@@ -1,0 +1,3821 @@
+[
+ {
+  "id": "ma-1001",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1001",
+  "name": "Yellow WarGreymon",
+  "author": "MetaAlysion",
+  "official": true,
+  "archetype": "Control",
+  "notes": [
+   "Official MetaAlysion sample build for the launch meta, and the strongest deck you can start for free: the key WarGreymon comes from the login bonus.",
+   "Game plan: use Piddomon and Unimon as early blockers while you build a stack, then digivolve through WarGrowlmon into WarGreymon. Trade your own security cards for extra attacks, and let Chaosmon: Valdur Arm and Blinding Ray shrink the opponent's board.",
+   "Mulligan: keep hands with Salamon (BT3-033) or Piddomon. They carry the early and mid game against every matchup.",
+   "Tips: don't burn your security too early against aggro. WarGreymon is strongest when you can choose the turn you go all in."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Koromon",
+    "id": "BT4-003"
+   },
+   {
+    "qty": 1,
+    "name": "Upamon",
+    "id": "BT3-003"
+   },
+   {
+    "qty": 3,
+    "name": "Tsukaimon",
+    "id": "BT1-045"
+   },
+   {
+    "qty": 4,
+    "name": "Labramon",
+    "id": "BT1-049"
+   },
+   {
+    "qty": 3,
+    "name": "Patamon",
+    "id": "ST3-04"
+   },
+   {
+    "qty": 3,
+    "name": "Salamon",
+    "id": "BT3-033"
+   },
+   {
+    "qty": 2,
+    "name": "Salamon",
+    "id": "BT2-034"
+   },
+   {
+    "qty": 3,
+    "name": "Unimon",
+    "id": "ST3-07"
+   },
+   {
+    "qty": 4,
+    "name": "Piddomon",
+    "id": "BT4-042"
+   },
+   {
+    "qty": 4,
+    "name": "Turuiemon",
+    "id": "BT3-037"
+   },
+   {
+    "qty": 3,
+    "name": "Sirenmon",
+    "id": "BT1-057"
+   },
+   {
+    "qty": 2,
+    "name": "MagnaAngemon",
+    "id": "BD1-008"
+   },
+   {
+    "qty": 4,
+    "name": "WarGrowlmon",
+    "id": "BT4-046"
+   },
+   {
+    "qty": 3,
+    "name": "SlashAngemon",
+    "id": "BT1-062"
+   },
+   {
+    "qty": 4,
+    "name": "WarGreymon",
+    "id": "BT4-048"
+   },
+   {
+    "qty": 4,
+    "name": "Chaosmon: Valdur Arm",
+    "id": "BT4-091"
+   },
+   {
+    "qty": 4,
+    "name": "Blinding Ray",
+    "id": "BT4-104"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "ma-1002",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1002",
+  "name": "Black Zephagamon",
+  "author": "MetaAlysion",
+  "official": true,
+  "archetype": "Control",
+  "notes": [
+   "Official MetaAlysion sample build for the launch meta.",
+   "Game plan: fill the board with blockers (Pteromon, Galemon, Guardromon, DarkTyrannomon) and grind the opponent out. Every time Zephagamon rests it can put more black blockers into play for free.",
+   "Mulligan: look for Pteromon and a second level 3 so you have a blocker on the board early.",
+   "Tips: Craniamon, Machinedramon and the single Omnimon Alter-S and Millenniummon are your late-game finishers once the opponent runs out of steam."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Fluffymon",
+    "id": "BD3-001"
+   },
+   {
+    "qty": 4,
+    "name": "Gotsumon",
+    "id": "BT2-054"
+   },
+   {
+    "qty": 4,
+    "name": "Pteromon",
+    "id": "BD3-003"
+   },
+   {
+    "qty": 4,
+    "name": "ToyAgumon",
+    "id": "BT2-055"
+   },
+   {
+    "qty": 4,
+    "name": "Kurisarimon",
+    "id": "P-014"
+   },
+   {
+    "qty": 4,
+    "name": "Galemon",
+    "id": "BD3-004"
+   },
+   {
+    "qty": 4,
+    "name": "Guardromon",
+    "id": "BT2-058"
+   },
+   {
+    "qty": 4,
+    "name": "DarkTyrannomon",
+    "id": "ST5-08"
+   },
+   {
+    "qty": 3,
+    "name": "Andromon",
+    "id": "BD2-006"
+   },
+   {
+    "qty": 3,
+    "name": "GrandGalemon",
+    "id": "BD3-005"
+   },
+   {
+    "qty": 2,
+    "name": "WereGarurumon: Sagittarius Mode",
+    "id": "BD3-006"
+   },
+   {
+    "qty": 2,
+    "name": "Machinedramon",
+    "id": "BT2-066"
+   },
+   {
+    "qty": 4,
+    "name": "Zephagamon",
+    "id": "BD3-007"
+   },
+   {
+    "qty": 2,
+    "name": "Craniamon",
+    "id": "BT3-075"
+   },
+   {
+    "qty": 1,
+    "name": "Millenniummon",
+    "id": "BT2-083"
+   },
+   {
+    "qty": 1,
+    "name": "Omnimon Alter-S",
+    "id": "BT3-112"
+   },
+   {
+    "qty": 3,
+    "name": "Shoto Kazama (Black)",
+    "id": "BD3-008"
+   },
+   {
+    "qty": 1,
+    "name": "Beast Cyclone",
+    "id": "BT3-106"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "ma-1003",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1003",
+  "name": "Green Nidhoggmon",
+  "author": "MetaAlysion",
+  "official": true,
+  "archetype": "Control",
+  "notes": [
+   "Official MetaAlysion sample build for the launch meta.",
+   "Game plan: green cost reduction (Lilamon, Blossomon, Mimi Tachikawa) lets you flood the board quickly. Suspend the opponent's Digimon and clean them up with Nidhoggmon, which can remove several at once.",
+   "Mulligan: keep a level 3 plus Mimi Tachikawa or a Kabuterimon to start the curve.",
+   "Tips: this is the best answer to fast aggro. Don't overextend against blocker decks, let Nidhoggmon clear the way first."
+  ],
+  "cards": [
+   {
+    "qty": 1,
+    "name": "Argomon",
+    "id": "BT2-004"
+   },
+   {
+    "qty": 4,
+    "name": "Minomon",
+    "id": "BT3-004"
+   },
+   {
+    "qty": 3,
+    "name": "Argomon",
+    "id": "BT2-042"
+   },
+   {
+    "qty": 4,
+    "name": "Goblimon",
+    "id": "BT1-064"
+   },
+   {
+    "qty": 3,
+    "name": "Lalamon",
+    "id": "BT4-052"
+   },
+   {
+    "qty": 4,
+    "name": "Palmon",
+    "id": "ST4-04"
+   },
+   {
+    "qty": 4,
+    "name": "Vegiemon",
+    "id": "BT1-071"
+   },
+   {
+    "qty": 4,
+    "name": "Kabuterimon",
+    "id": "ST4-08"
+   },
+   {
+    "qty": 3,
+    "name": "Stingmon",
+    "id": "BT3-050"
+   },
+   {
+    "qty": 3,
+    "name": "Blossomon",
+    "id": "BT3-054"
+   },
+   {
+    "qty": 2,
+    "name": "Lillymon",
+    "id": "BD1-009"
+   },
+   {
+    "qty": 1,
+    "name": "Argomon",
+    "id": "BT2-047"
+   },
+   {
+    "qty": 4,
+    "name": "Lilamon",
+    "id": "BT4-059"
+   },
+   {
+    "qty": 1,
+    "name": "BanchoLeomon",
+    "id": "BD4-006"
+   },
+   {
+    "qty": 2,
+    "name": "BanchoStingmon",
+    "id": "BT3-058"
+   },
+   {
+    "qty": 4,
+    "name": "Nidhoggmon",
+    "id": "BT4-062"
+   },
+   {
+    "qty": 2,
+    "name": "Chaosmon: Valdur Arm",
+    "id": "BT4-091"
+   },
+   {
+    "qty": 3,
+    "name": "Mimi Tachikawa",
+    "id": "BT1-089"
+   },
+   {
+    "qty": 1,
+    "name": "Hidden Potential Discovered!",
+    "id": "BT3-103"
+   },
+   {
+    "qty": 2,
+    "name": "Needle Spray",
+    "id": "ST4-15"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "ma-1004",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1004",
+  "name": "Blue Yukinamon",
+  "author": "MetaAlysion",
+  "official": true,
+  "archetype": "Beatdown",
+  "notes": [
+   "Official MetaAlysion sample build for the launch meta. A basic version of this deck comes free from the story mode.",
+   "Game plan: go Renamon, Tenkomon, Sekkamon, Yukinamon. Strip the digivolution cards from under the opponent's Digimon: Yukinamon wins battles by comparing digivolution card counts instead of DP.",
+   "Why Valner matters: Valner Dragnogh is what makes the deck work. Builds without him lose a lot of board presence, so play all four copies.",
+   "Tips: Omnimon is a free pre-registration card and a strong late-game finisher here."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Viximon",
+    "id": "BD2-001"
+   },
+   {
+    "qty": 1,
+    "name": "Gomamon",
+    "id": "ST2-02"
+   },
+   {
+    "qty": 4,
+    "name": "Gomamon",
+    "id": "P-004"
+   },
+   {
+    "qty": 4,
+    "name": "Renamon",
+    "id": "BD2-002"
+   },
+   {
+    "qty": 4,
+    "name": "Renamon",
+    "id": "SD02-02"
+   },
+   {
+    "qty": 2,
+    "name": "Grizzlymon",
+    "id": "ST2-07"
+   },
+   {
+    "qty": 2,
+    "name": "Lobomon",
+    "id": "BT4-025"
+   },
+   {
+    "qty": 2,
+    "name": "Tenkomon",
+    "id": "BD2-003"
+   },
+   {
+    "qty": 2,
+    "name": "Gorillamon",
+    "id": "BT1-037"
+   },
+   {
+    "qty": 3,
+    "name": "Tenkomon",
+    "id": "SD02-03"
+   },
+   {
+    "qty": 4,
+    "name": "Sekkamon",
+    "id": "BD2-004"
+   },
+   {
+    "qty": 3,
+    "name": "Sekkamon",
+    "id": "SD02-04"
+   },
+   {
+    "qty": 2,
+    "name": "MachGaogamon",
+    "id": "BT4-032"
+   },
+   {
+    "qty": 3,
+    "name": "Yukinamon",
+    "id": "BD2-005"
+   },
+   {
+    "qty": 4,
+    "name": "Yukinamon",
+    "id": "SD02-05"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 2,
+    "name": "Valner Dragnogh",
+    "id": "BD2-008"
+   },
+   {
+    "qty": 2,
+    "name": "Valner Dragnogh",
+    "id": "SD02-06"
+   },
+   {
+    "qty": 2,
+    "name": "Hammer Spark",
+    "id": "ST2-13"
+   },
+   {
+    "qty": 2,
+    "name": "Cocytus Breath",
+    "id": "ST2-16"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "ma-1005",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1005",
+  "name": "Red Rubeusdramon",
+  "author": "MetaAlysion",
+  "official": true,
+  "archetype": "Beatdown",
+  "notes": [
+   "Official MetaAlysion sample build for the launch meta.",
+   "Game plan: attack every turn. Gemmon into Liskmon, Reptilimon and Rubeusdramon, which digivolves cheaply, checks an extra security card and deletes small Digimon when it attacks. Kanata Hondo keeps your memory flowing.",
+   "Mulligan: you want Gemmon and Kanata Hondo in the opening hand.",
+   "Tips: keep the curve low. Too many high-level Digimon and Options will brick the digivolution line, so resist adding more finishers than the two Omnimon."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Tokomon",
+    "id": "SD01-01"
+   },
+   {
+    "qty": 3,
+    "name": "Monodramon",
+    "id": "BT1-009"
+   },
+   {
+    "qty": 2,
+    "name": "Agumon",
+    "id": "ST1-03"
+   },
+   {
+    "qty": 4,
+    "name": "Gemmon",
+    "id": "BD1-002"
+   },
+   {
+    "qty": 4,
+    "name": "Gemmon",
+    "id": "SD01-02"
+   },
+   {
+    "qty": 2,
+    "name": "Agunimon",
+    "id": "BT4-011"
+   },
+   {
+    "qty": 2,
+    "name": "Coredramon",
+    "id": "ST1-06"
+   },
+   {
+    "qty": 4,
+    "name": "Liskmon",
+    "id": "BD1-003"
+   },
+   {
+    "qty": 2,
+    "name": "DarkTyrannomon",
+    "id": "BT1-019"
+   },
+   {
+    "qty": 2,
+    "name": "Liskmon",
+    "id": "SD01-03"
+   },
+   {
+    "qty": 4,
+    "name": "Reptilimon",
+    "id": "BD1-005"
+   },
+   {
+    "qty": 3,
+    "name": "Reptilimon",
+    "id": "SD01-04"
+   },
+   {
+    "qty": 2,
+    "name": "BlitzGreymon",
+    "id": "BT3-018"
+   },
+   {
+    "qty": 4,
+    "name": "Rubeusdramon",
+    "id": "BD1-006"
+   },
+   {
+    "qty": 2,
+    "name": "Rubeusdramon",
+    "id": "SD01-05"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 4,
+    "name": "Kanata Hondo",
+    "id": "BD1-010"
+   },
+   {
+    "qty": 2,
+    "name": "Kanata Hondo",
+    "id": "SD01-06"
+   },
+   {
+    "qty": 2,
+    "name": "Crimson Impale",
+    "id": "SD01-07"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "ma-1006",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1006",
+  "name": "Purple MetalGarurumon & Plutomon",
+  "author": "MetaAlysion",
+  "official": true,
+  "archetype": "Control",
+  "notes": [
+   "Official MetaAlysion sample build for the launch meta.",
+   "Game plan: a purple recursion deck. Fill the trash with the Gabumon and Devimon lines, bring Digimon back, and use MetalGarurumon and Plutomon to cast expensive Options like Hell's Gate for free.",
+   "Mulligan: keep a Gabumon or Devimon line starter. The Options do the heavy lifting later.",
+   "Tips: if you're missing Plutomon, the deck still works with MetalGarurumon alone."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "DemiMeramon",
+    "id": "BT3-006"
+   },
+   {
+    "qty": 2,
+    "name": "DemiDevimon",
+    "id": "BT2-067"
+   },
+   {
+    "qty": 4,
+    "name": "Gabumon",
+    "id": "BT2-069"
+   },
+   {
+    "qty": 4,
+    "name": "Gabumon",
+    "id": "ST6-03"
+   },
+   {
+    "qty": 4,
+    "name": "Tapirmon",
+    "id": "BT2-070"
+   },
+   {
+    "qty": 4,
+    "name": "Garurumon",
+    "id": "BT2-073"
+   },
+   {
+    "qty": 4,
+    "name": "Devimon",
+    "id": "BT2-074"
+   },
+   {
+    "qty": 4,
+    "name": "Devimon",
+    "id": "ST6-08"
+   },
+   {
+    "qty": 4,
+    "name": "SkullMeramon",
+    "id": "BT3-085"
+   },
+   {
+    "qty": 4,
+    "name": "LadyDevimon",
+    "id": "BT3-088"
+   },
+   {
+    "qty": 4,
+    "name": "MetalGarurumon",
+    "id": "P-027"
+   },
+   {
+    "qty": 3,
+    "name": "Plutomon",
+    "id": "BT4-089"
+   },
+   {
+    "qty": 2,
+    "name": "Death Claw",
+    "id": "ST6-15"
+   },
+   {
+    "qty": 4,
+    "name": "Hell's Gate",
+    "id": "BT4-112"
+   },
+   {
+    "qty": 3,
+    "name": "Nail Bone",
+    "id": "ST6-16"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "ma-1007",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1007",
+  "name": "Omnimon",
+  "author": "Kazze",
+  "official": false,
+  "archetype": null,
+  "notes": [
+   "Best blocker deck"
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Kapurimon",
+    "id": "ST5-01"
+   },
+   {
+    "qty": 1,
+    "name": "Missimon",
+    "id": "BT4-005"
+   },
+   {
+    "qty": 4,
+    "name": "Agumon",
+    "id": "ST5-03"
+   },
+   {
+    "qty": 4,
+    "name": "Gotsumon",
+    "id": "BT2-054"
+   },
+   {
+    "qty": 4,
+    "name": "Pteromon",
+    "id": "BD3-003"
+   },
+   {
+    "qty": 2,
+    "name": "Guardromon",
+    "id": "BT2-058"
+   },
+   {
+    "qty": 4,
+    "name": "Sealsdramon",
+    "id": "BT4-067"
+   },
+   {
+    "qty": 4,
+    "name": "DarkTyrannomon",
+    "id": "ST5-08"
+   },
+   {
+    "qty": 4,
+    "name": "Andromon",
+    "id": "BT2-061"
+   },
+   {
+    "qty": 4,
+    "name": "Etemon",
+    "id": "BT3-070"
+   },
+   {
+    "qty": 2,
+    "name": "WarGreymon",
+    "id": "BT2-065"
+   },
+   {
+    "qty": 4,
+    "name": "Craniamon",
+    "id": "BT3-075"
+   },
+   {
+    "qty": 1,
+    "name": "Chaosmon",
+    "id": "BT4-090"
+   },
+   {
+    "qty": 1,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 3,
+    "name": "Joe Kido",
+    "id": "BT3-095"
+   },
+   {
+    "qty": 3,
+    "name": "Shoto Kazama (Black)",
+    "id": "BD3-008"
+   },
+   {
+    "qty": 3,
+    "name": "Tai Kamiya",
+    "id": "BT2-089"
+   },
+   {
+    "qty": 3,
+    "name": "Final Zubagon Punch",
+    "id": "BT4-109"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "ma-1009",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1009",
+  "name": "Red Blitz",
+  "author": "Jaysyn Black",
+  "official": false,
+  "archetype": "Greymon Engine",
+  "notes": [],
+  "cards": [
+   {
+    "qty": 2,
+    "name": "Bebydomon",
+    "id": "BT1-002"
+   },
+   {
+    "qty": 1,
+    "name": "Sakuttomon",
+    "id": "BT4-001"
+   },
+   {
+    "qty": 2,
+    "name": "Yokomon",
+    "id": "BT1-001"
+   },
+   {
+    "qty": 4,
+    "name": "Agumon",
+    "id": "BT3-007"
+   },
+   {
+    "qty": 2,
+    "name": "Agumon",
+    "id": "BT1-010"
+   },
+   {
+    "qty": 4,
+    "name": "Agumon",
+    "id": "ST1-03"
+   },
+   {
+    "qty": 2,
+    "name": "Agumon Expert",
+    "id": "BT1-011"
+   },
+   {
+    "qty": 2,
+    "name": "Greymon",
+    "id": "BT1-015"
+   },
+   {
+    "qty": 2,
+    "name": "GeoGreymon",
+    "id": "BT4-012"
+   },
+   {
+    "qty": 4,
+    "name": "Greymon",
+    "id": "ST1-07"
+   },
+   {
+    "qty": 2,
+    "name": "BurningGreymon",
+    "id": "BT4-013"
+   },
+   {
+    "qty": 4,
+    "name": "MetalGreymon",
+    "id": "BT1-021"
+   },
+   {
+    "qty": 4,
+    "name": "MetalGreymon: Alterous Mode",
+    "id": "BD3-002"
+   },
+   {
+    "qty": 3,
+    "name": "BlitzGreymon",
+    "id": "BT3-018"
+   },
+   {
+    "qty": 2,
+    "name": "WarGreymon",
+    "id": "BT1-025"
+   },
+   {
+    "qty": 1,
+    "name": "WarGreymon",
+    "id": "ST1-11"
+   },
+   {
+    "qty": 1,
+    "name": "RagnaLoardmon",
+    "id": "BT3-019"
+   },
+   {
+    "qty": 1,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 1,
+    "name": "Omnimon Alter-S",
+    "id": "BT3-112"
+   },
+   {
+    "qty": 2,
+    "name": "Marcus Damon",
+    "id": "BT4-092"
+   },
+   {
+    "qty": 2,
+    "name": "Tai Kamiya",
+    "id": "BT1-085"
+   },
+   {
+    "qty": 2,
+    "name": "Gravity Crush",
+    "id": "BT1-090"
+   },
+   {
+    "qty": 1,
+    "name": "Heir of Dragons",
+    "id": "BT4-099"
+   },
+   {
+    "qty": 2,
+    "name": "Radiation Blade",
+    "id": "BT2-092"
+   },
+   {
+    "qty": 2,
+    "name": "Scrap Claw",
+    "id": "BT1-091"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "ma-1014",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1014",
+  "name": "Imperialdramon Basic",
+  "author": "Rafa Iba",
+  "official": false,
+  "archetype": "Blue jamming spam",
+  "notes": [
+   "Basic imperialdramon"
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "DemiVeemon",
+    "id": "BT3-002"
+   },
+   {
+    "qty": 1,
+    "name": "Upamon",
+    "id": "BT1-003"
+   },
+   {
+    "qty": 2,
+    "name": "Elecmon",
+    "id": "BT1-028"
+   },
+   {
+    "qty": 4,
+    "name": "Strabimon",
+    "id": "BT4-023"
+   },
+   {
+    "qty": 4,
+    "name": "Veemon",
+    "id": "BT2-021"
+   },
+   {
+    "qty": 4,
+    "name": "Veemon",
+    "id": "BT3-021"
+   },
+   {
+    "qty": 4,
+    "name": "Tobiumon",
+    "id": "BT4-024"
+   },
+   {
+    "qty": 2,
+    "name": "Lobomon",
+    "id": "BT4-025"
+   },
+   {
+    "qty": 4,
+    "name": "Gorillamon",
+    "id": "BT1-037"
+   },
+   {
+    "qty": 4,
+    "name": "Paildramon",
+    "id": "BT3-027"
+   },
+   {
+    "qty": 4,
+    "name": "Dinobeemon",
+    "id": "BT3-055"
+   },
+   {
+    "qty": 4,
+    "name": "Imperialdramon Dragon Mode",
+    "id": "BT3-031"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 2,
+    "name": "Matt Ishida",
+    "id": "ST2-12"
+   },
+   {
+    "qty": 3,
+    "name": "Davis Motomiya",
+    "id": "BT3-093"
+   },
+   {
+    "qty": 4,
+    "name": "Hammer Spark",
+    "id": "ST2-13"
+   },
+   {
+    "qty": 3,
+    "name": "Cocytus Breath",
+    "id": "ST2-16"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "ma-1018",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1018",
+  "name": "Yellow ShineGreymon",
+  "author": "MetaAlysion",
+  "official": true,
+  "archetype": "Control",
+  "notes": [
+   "Official MetaAlysion sample build, based on the most-played community list: stack yellow Tamers, then let ShineGreymon turn every one of them into removal.",
+   "Game plan: get yellow Tamers out early (T.K., Kari and Tai), climb Agumon → GeoGreymon → RizeGreymon (which plays a Tamer for free) and digivolve into ShineGreymon: each Tamer it suspends gives an opponent's Digimon -4000 DP. Piddomon and Angewomon hold the board in the meantime, and WarGreymon closes the game.",
+   "Mulligan: keep hands with a Tamer and a level 3.",
+   "Tips: Glorious Burst costs 1 less for every yellow Tamer in play. Against fast aggro, Lightning Paw or Purge Shine are good swaps for the second Glorious Burst."
+  ],
+  "cards": [
+   {
+    "qty": 1,
+    "name": "Koromon",
+    "id": "BT4-003"
+   },
+   {
+    "qty": 4,
+    "name": "Nyaromon",
+    "id": "BT2-003"
+   },
+   {
+    "qty": 3,
+    "name": "Agumon",
+    "id": "BT2-033"
+   },
+   {
+    "qty": 2,
+    "name": "Labramon",
+    "id": "BT1-049"
+   },
+   {
+    "qty": 3,
+    "name": "Lopmon",
+    "id": "BT3-034"
+   },
+   {
+    "qty": 3,
+    "name": "Salamon",
+    "id": "BT3-033"
+   },
+   {
+    "qty": 2,
+    "name": "Lucemon",
+    "id": "BT4-115"
+   },
+   {
+    "qty": 4,
+    "name": "Reppamon",
+    "id": "BT1-051"
+   },
+   {
+    "qty": 4,
+    "name": "GeoGreymon",
+    "id": "BT2-035"
+   },
+   {
+    "qty": 4,
+    "name": "Piddomon",
+    "id": "BT4-042"
+   },
+   {
+    "qty": 4,
+    "name": "Angewomon",
+    "id": "BT3-039"
+   },
+   {
+    "qty": 4,
+    "name": "RizeGreymon",
+    "id": "BT2-038"
+   },
+   {
+    "qty": 4,
+    "name": "ShineGreymon",
+    "id": "BT2-041"
+   },
+   {
+    "qty": 2,
+    "name": "WarGreymon",
+    "id": "BT4-048"
+   },
+   {
+    "qty": 3,
+    "name": "Kari Kamiya",
+    "id": "BT2-087"
+   },
+   {
+    "qty": 2,
+    "name": "Tai Kamiya",
+    "id": "BT4-094"
+   },
+   {
+    "qty": 4,
+    "name": "T.K. Takaishi",
+    "id": "BT1-087"
+   },
+   {
+    "qty": 2,
+    "name": "Glorious Burst",
+    "id": "BT2-099"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "ma-1019",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1019",
+  "name": "Green HerculesKabuterimon",
+  "author": "MetaAlysion",
+  "official": true,
+  "archetype": "Beatdown",
+  "notes": [
+   "Official MetaAlysion sample build, based on the most-played community list: the aggressive side of green, with the same cost reduction as Nidhoggmon.",
+   "Game plan: suspend the opponent's Digimon with Tentomon and the green suspend effects, digivolve cheaply with Argomon and Hidden Potential Discovered! while Mimi keeps your memory up, and break through with HerculesKabuterimon and its Piercing. Nidhoggmon and Chaosmon are the late-game answers to big boards.",
+   "Mulligan: keep hands with Palmon (ST4-04), Goblimon or Tentomon and a level 4.",
+   "Tips: suspend first, attack second. BT1-081 HerculesKabuterimon is a good alternative if you want a version that keeps removing small Digimon turn after turn."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Argomon",
+    "id": "BT2-004"
+   },
+   {
+    "qty": 1,
+    "name": "Minomon",
+    "id": "BT3-004"
+   },
+   {
+    "qty": 2,
+    "name": "Argomon",
+    "id": "BT2-042"
+   },
+   {
+    "qty": 4,
+    "name": "Goblimon",
+    "id": "BT1-064"
+   },
+   {
+    "qty": 4,
+    "name": "Palmon",
+    "id": "ST4-04"
+   },
+   {
+    "qty": 2,
+    "name": "Tentomon",
+    "id": "ST4-03"
+   },
+   {
+    "qty": 2,
+    "name": "Terriermon",
+    "id": "BT3-046"
+   },
+   {
+    "qty": 2,
+    "name": "Roachmon",
+    "id": "BT4-053"
+   },
+   {
+    "qty": 2,
+    "name": "Gargomon",
+    "id": "BT3-048"
+   },
+   {
+    "qty": 4,
+    "name": "Kabuterimon",
+    "id": "ST4-08"
+   },
+   {
+    "qty": 3,
+    "name": "Togemon",
+    "id": "BT1-074"
+   },
+   {
+    "qty": 2,
+    "name": "Lillymon",
+    "id": "BD1-009"
+   },
+   {
+    "qty": 3,
+    "name": "MegaKabuterimon",
+    "id": "BT1-076"
+   },
+   {
+    "qty": 3,
+    "name": "MegaKabuterimon",
+    "id": "ST4-11"
+   },
+   {
+    "qty": 1,
+    "name": "Okuwamon",
+    "id": "BT1-077"
+   },
+   {
+    "qty": 2,
+    "name": "Cherrymon",
+    "id": "BT2-048"
+   },
+   {
+    "qty": 2,
+    "name": "BanchoStingmon",
+    "id": "BT3-058"
+   },
+   {
+    "qty": 4,
+    "name": "HerculesKabuterimon",
+    "id": "ST4-13"
+   },
+   {
+    "qty": 2,
+    "name": "Nidhoggmon",
+    "id": "BT4-062"
+   },
+   {
+    "qty": 2,
+    "name": "Chaosmon",
+    "id": "BT4-090"
+   },
+   {
+    "qty": 3,
+    "name": "Mimi Tachikawa",
+    "id": "BT1-089"
+   },
+   {
+    "qty": 1,
+    "name": "Hidden Potential Discovered!",
+    "id": "BT3-103"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "ma-1020",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1020",
+  "name": "Green BanchoLeomon",
+  "author": "MetaAlysion",
+  "official": true,
+  "archetype": "Control",
+  "notes": [
+   "Official MetaAlysion sample build, based on the most-played community list for the BD-04 Leomon deck: Digimon that come back when they're deleted, and memory every turn.",
+   "Game plan: Liollmon (BD4-003) finds Shishiko Sakigake and a Leomon. Shishiko gains memory every turn you have a Leomon or [Boss] Digimon. BanchoLeomon suspends a Digimon and sends one with 5000 DP or less to the bottom of the deck both when it digivolves and when it's deleted, and Bancho's Pride lets you reuse that. Chaosmon is the finisher.",
+   "Mulligan: the ideal opening hand has Liollmon (BD4-003) and Shishiko.",
+   "Tips: trading is good for you, since deleted Leomon give memory and often come back. Palmon (BT1-067) is a good swap for Terriermon, and Ken Ichijoji can replace 1 or 2 Shishiko."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Frimon",
+    "id": "BD4-001"
+   },
+   {
+    "qty": 3,
+    "name": "Goblimon",
+    "id": "BT1-064"
+   },
+   {
+    "qty": 4,
+    "name": "Liollmon",
+    "id": "BD4-003"
+   },
+   {
+    "qty": 4,
+    "name": "Palmon",
+    "id": "ST4-04"
+   },
+   {
+    "qty": 2,
+    "name": "Terriermon",
+    "id": "BT3-046"
+   },
+   {
+    "qty": 2,
+    "name": "Gargomon",
+    "id": "BT3-048"
+   },
+   {
+    "qty": 4,
+    "name": "Leomon",
+    "id": "BD4-004"
+   },
+   {
+    "qty": 2,
+    "name": "Leomon",
+    "id": "BT4-055"
+   },
+   {
+    "qty": 2,
+    "name": "Kabuterimon",
+    "id": "ST4-08"
+   },
+   {
+    "qty": 2,
+    "name": "Blossomon",
+    "id": "BT3-054"
+   },
+   {
+    "qty": 4,
+    "name": "GrapLeomon",
+    "id": "BT4-057"
+   },
+   {
+    "qty": 1,
+    "name": "Argomon",
+    "id": "BT2-047"
+   },
+   {
+    "qty": 2,
+    "name": "GrapLeomon",
+    "id": "BD4-005"
+   },
+   {
+    "qty": 4,
+    "name": "BanchoLeomon",
+    "id": "BD4-006"
+   },
+   {
+    "qty": 3,
+    "name": "BanchoStingmon",
+    "id": "BT3-058"
+   },
+   {
+    "qty": 2,
+    "name": "Chaosmon",
+    "id": "BT4-090"
+   },
+   {
+    "qty": 1,
+    "name": "Chaosmon: Valdur Arm",
+    "id": "BT4-091"
+   },
+   {
+    "qty": 4,
+    "name": "Shishiko Sakigake",
+    "id": "BD4-008"
+   },
+   {
+    "qty": 1,
+    "name": "Hidden Potential Discovered!",
+    "id": "BT3-103"
+   },
+   {
+    "qty": 3,
+    "name": "Bancho's Pride",
+    "id": "BD4-009"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "ma-1021",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1021",
+  "name": "Blue/Green Imperialdramon",
+  "author": "MetaAlysion",
+  "official": true,
+  "archetype": "Aggro",
+  "notes": [
+   "Official MetaAlysion sample build, based on the most-played community list: fast blue pressure with Davis, then Imperialdramon and Omnimon to finish.",
+   "Game plan: attack from turn one with cheap level 3s (Veemon, Elecmon, Strabimon), digivolve into ExVeemon, then Paildramon and Dinobeemon, which keep attacking safely with Jamming. Imperialdramon Dragon Mode and Omnimon close the game with repeated attacks.",
+   "Mulligan: keep hands with Veemon (BT3-021) or Strabimon. Davis and Paildramon are next. Death Parade Blaster and Positron Laser clear blockers before the big attacks.",
+   "Tips: this is an aggro deck: count the opponent's security every turn and keep attacking. Lobomon digivolves from Davis, so a Tamer is never a dead draw."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "DemiVeemon",
+    "id": "BT3-002"
+   },
+   {
+    "qty": 4,
+    "name": "Elecmon",
+    "id": "BT1-028"
+   },
+   {
+    "qty": 3,
+    "name": "Strabimon",
+    "id": "BT4-023"
+   },
+   {
+    "qty": 4,
+    "name": "Veemon",
+    "id": "BT3-021"
+   },
+   {
+    "qty": 4,
+    "name": "ExVeemon",
+    "id": "BT3-025"
+   },
+   {
+    "qty": 2,
+    "name": "Lobomon",
+    "id": "BT4-025"
+   },
+   {
+    "qty": 4,
+    "name": "Gorillamon",
+    "id": "BT1-037"
+   },
+   {
+    "qty": 1,
+    "name": "Beowolfmon",
+    "id": "BT4-030"
+   },
+   {
+    "qty": 4,
+    "name": "Paildramon",
+    "id": "BT3-027"
+   },
+   {
+    "qty": 4,
+    "name": "Dinobeemon",
+    "id": "BT3-055"
+   },
+   {
+    "qty": 4,
+    "name": "Imperialdramon Dragon Mode",
+    "id": "BT3-031"
+   },
+   {
+    "qty": 3,
+    "name": "Imperialdramon Dragon Mode",
+    "id": "BT3-111"
+   },
+   {
+    "qty": 1,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 4,
+    "name": "Davis Motomiya",
+    "id": "BT3-093"
+   },
+   {
+    "qty": 4,
+    "name": "Death Parade Blaster",
+    "id": "BT3-100"
+   },
+   {
+    "qty": 2,
+    "name": "Positron Laser",
+    "id": "BT3-104"
+   },
+   {
+    "qty": 2,
+    "name": "Cocytus Breath",
+    "id": "ST2-16"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "ma-1022",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1022",
+  "name": "Diaboromon",
+  "author": "MetaAlysion",
+  "official": true,
+  "archetype": "Swarm",
+  "notes": [
+   "Official MetaAlysion sample build, based on the most-played community list: fill the board with Diaboromon, then break security all at once.",
+   "Game plan: play several Keramon and Kurisarimon (each extra copy draws or gains memory), digivolve through Infermon into Diaboromon (BT2-082) and grow the number of Diaboromon with its tokens and Spreading Despair. Diaboromon (P-016) gets +1 security attack for every Diaboromon on your side, tokens included.",
+   "Mulligan: keep hands with Keramon (BT2-053) and Kurisarimon (BT2-059). ToyAgumon is the next best.",
+   "Tips: don't attack with your first Diaboromon too early. Build the board first, then swing with P-016 for a big turn. Millenniummon is the late-game backup."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Tsumemon",
+    "id": "BT2-006"
+   },
+   {
+    "qty": 3,
+    "name": "Hagurumon",
+    "id": "BT2-052"
+   },
+   {
+    "qty": 4,
+    "name": "Keramon",
+    "id": "BT2-053"
+   },
+   {
+    "qty": 2,
+    "name": "Keramon",
+    "id": "P-013"
+   },
+   {
+    "qty": 4,
+    "name": "ToyAgumon",
+    "id": "BT2-055"
+   },
+   {
+    "qty": 2,
+    "name": "Numemon",
+    "id": "BT2-056"
+   },
+   {
+    "qty": 4,
+    "name": "Kurisarimon",
+    "id": "P-014"
+   },
+   {
+    "qty": 4,
+    "name": "Kurisarimon",
+    "id": "BT2-059"
+   },
+   {
+    "qty": 2,
+    "name": "Tankmon",
+    "id": "BT3-067"
+   },
+   {
+    "qty": 2,
+    "name": "Andromon",
+    "id": "BD2-006"
+   },
+   {
+    "qty": 3,
+    "name": "GrandGalemon",
+    "id": "BD3-005"
+   },
+   {
+    "qty": 4,
+    "name": "Infermon",
+    "id": "BT2-062"
+   },
+   {
+    "qty": 3,
+    "name": "Diaboromon",
+    "id": "P-016"
+   },
+   {
+    "qty": 2,
+    "name": "Machinedramon",
+    "id": "BT2-066"
+   },
+   {
+    "qty": 3,
+    "name": "Diaboromon",
+    "id": "BT2-082"
+   },
+   {
+    "qty": 2,
+    "name": "Millenniummon",
+    "id": "BT2-083"
+   },
+   {
+    "qty": 2,
+    "name": "Izzy Izumi",
+    "id": "BT4-096"
+   },
+   {
+    "qty": 4,
+    "name": "Spreading Despair",
+    "id": "BD2-010"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "ma-1023",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1023",
+  "name": "Blue/Green Rookie Rush",
+  "author": "MetaAlysion",
+  "official": true,
+  "archetype": "Aggro",
+  "notes": [
+   "Official MetaAlysion sample build, based on the most-played community list: the cheapest deck in the tier list. A low curve, lots of attacks, and the game ends before the opponent's big Digimon arrive.",
+   "Game plan: play level 3s every turn and attack right away. Veemon (BT3-021) has Jamming, Elecmon, Aruraumon, Liollmon and Otamamon hit hard for their cost, and ExVeemon and Lobomon keep the pressure on. Puppetmon stops the opponent from unsuspending, so your last attacks get through.",
+   "Mulligan: keep any hand with 2 or more level 3s.",
+   "Tips: almost every card here is a common or uncommon, so it's the easiest deck to craft. The BushiAgumon version (with Rush) is a popular alternative: swap in BT4-038 for some of the vanilla level 3s."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Upamon",
+    "id": "BT1-003"
+   },
+   {
+    "qty": 4,
+    "name": "Aruraumon",
+    "id": "BT3-044"
+   },
+   {
+    "qty": 4,
+    "name": "Elecmon",
+    "id": "BT1-028"
+   },
+   {
+    "qty": 3,
+    "name": "Falcomon",
+    "id": "BT4-036"
+   },
+   {
+    "qty": 4,
+    "name": "Gomamon",
+    "id": "ST2-02"
+   },
+   {
+    "qty": 4,
+    "name": "Liollmon",
+    "id": "BT4-050"
+   },
+   {
+    "qty": 3,
+    "name": "Otamamon",
+    "id": "BT4-007"
+   },
+   {
+    "qty": 3,
+    "name": "Gabumon",
+    "id": "BT1-029"
+   },
+   {
+    "qty": 4,
+    "name": "Veemon",
+    "id": "BT3-021"
+   },
+   {
+    "qty": 4,
+    "name": "ExVeemon",
+    "id": "BT3-025"
+   },
+   {
+    "qty": 2,
+    "name": "Lobomon",
+    "id": "BT4-025"
+   },
+   {
+    "qty": 4,
+    "name": "Puppetmon",
+    "id": "BT2-049"
+   },
+   {
+    "qty": 3,
+    "name": "Davis Motomiya",
+    "id": "BT3-093"
+   },
+   {
+    "qty": 4,
+    "name": "Hammer Spark",
+    "id": "ST2-13"
+   },
+   {
+    "qty": 2,
+    "name": "Needle Spray",
+    "id": "ST4-15"
+   },
+   {
+    "qty": 2,
+    "name": "Aqua Viper",
+    "id": "BT4-102"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "ma-1024",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1024",
+  "name": "Red & Blue Omnimon",
+  "author": "MetaAlysion",
+  "official": true,
+  "archetype": "Midrange",
+  "notes": [
+   "Official MetaAlysion sample build, based on the most-played community list. This is the red version, the cheaper and more popular one.",
+   "Game plan: build a red level 6 (Phoenixmon or Volcanicdramon) through Greymon, DarkTyrannomon and the big red level 5s, then digivolve into Omnimon or Omnimon Alter-S. It deletes every opponent's Digimon that shares a name with the one you pick, and can unsuspend by returning a level 6 to your hand. Gaia Force deletes any threat.",
+   "Mulligan: keep hands with a level 3 and a level 4.",
+   "Tips: Tai Kamiya (BT1-085), WarGreymon (BT1-025) and MetalGreymon (BT1-114) are the usual upgrades. The blue version swaps the red line for Gabumon → MachGaogamon → MetalGarurumon with Davis."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Gigimon",
+    "id": "BT2-001"
+   },
+   {
+    "qty": 2,
+    "name": "Biyomon",
+    "id": "ST1-02"
+   },
+   {
+    "qty": 4,
+    "name": "Monodramon",
+    "id": "BT1-009"
+   },
+   {
+    "qty": 4,
+    "name": "Agumon",
+    "id": "ST1-03"
+   },
+   {
+    "qty": 3,
+    "name": "Biyomon",
+    "id": "BT2-010"
+   },
+   {
+    "qty": 2,
+    "name": "Guilmon",
+    "id": "BT2-009"
+   },
+   {
+    "qty": 3,
+    "name": "Coredramon",
+    "id": "ST1-06"
+   },
+   {
+    "qty": 4,
+    "name": "Greymon",
+    "id": "ST1-07"
+   },
+   {
+    "qty": 4,
+    "name": "DarkTyrannomon",
+    "id": "BT1-019"
+   },
+   {
+    "qty": 4,
+    "name": "Groundramon",
+    "id": "BT1-020"
+   },
+   {
+    "qty": 4,
+    "name": "Lavogaritamon",
+    "id": "BT2-016"
+   },
+   {
+    "qty": 1,
+    "name": "SkullGreymon",
+    "id": "BT1-023"
+   },
+   {
+    "qty": 4,
+    "name": "Phoenixmon",
+    "id": "ST1-10"
+   },
+   {
+    "qty": 1,
+    "name": "Volcanicdramon",
+    "id": "BT2-018"
+   },
+   {
+    "qty": 4,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon Alter-S",
+    "id": "BT3-112"
+   },
+   {
+    "qty": 4,
+    "name": "Gaia Force",
+    "id": "ST1-16"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "ma-1076",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/1076",
+  "name": "Cres Wolf",
+  "author": "Caveman",
+  "official": false,
+  "archetype": "Tempo",
+  "notes": [
+   "This deck uses the other Infermon that is a shop promo but it is not on here for some reason.I have been toying with this but have a good win rate. the strategy here is efficient trades and hitting with WereGarurumon early and often. The level 4s either give reboot or just efficient digimon. You use CresGarurumon to gain board control and have cards like machinedramon, the orders, infermon to keep the board from getting away from you. Millenniummon is a game ender and huge removal and MetalMamemon is there if it starts as a security. Izzy and WereGarurumon help check for CresGarurumon triggers. Just about every card serves multiple purposes and it runs smooth.Please give me some feedback I'm still grinding up the ladder"
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Kapurimon",
+    "id": "BT2-005"
+   },
+   {
+    "qty": 1,
+    "name": "Tsumemon",
+    "id": "BT2-006"
+   },
+   {
+    "qty": 4,
+    "name": "Gotsumon",
+    "id": "BT2-054"
+   },
+   {
+    "qty": 2,
+    "name": "Keramon",
+    "id": "P-013"
+   },
+   {
+    "qty": 4,
+    "name": "ToyAgumon",
+    "id": "BT2-055"
+   },
+   {
+    "qty": 2,
+    "name": "ToyAgumon",
+    "id": "ST5-04"
+   },
+   {
+    "qty": 2,
+    "name": "Greymon",
+    "id": "BT2-057"
+   },
+   {
+    "qty": 2,
+    "name": "Kurisarimon",
+    "id": "P-014"
+   },
+   {
+    "qty": 4,
+    "name": "Blimpmon",
+    "id": "BT4-069"
+   },
+   {
+    "qty": 4,
+    "name": "DarkTyrannomon",
+    "id": "ST5-08"
+   },
+   {
+    "qty": 1,
+    "name": "Infermon",
+    "id": "BT2-062"
+   },
+   {
+    "qty": 4,
+    "name": "Megadramon",
+    "id": "ST5-11"
+   },
+   {
+    "qty": 1,
+    "name": "MetalMamemon",
+    "id": "BT3-071"
+   },
+   {
+    "qty": 4,
+    "name": "WereGarurumon: Sagittarius Mode",
+    "id": "BD3-006"
+   },
+   {
+    "qty": 4,
+    "name": "CresGarurumon",
+    "id": "BT3-073"
+   },
+   {
+    "qty": 2,
+    "name": "Machinedramon",
+    "id": "BT2-066"
+   },
+   {
+    "qty": 1,
+    "name": "Millenniummon",
+    "id": "BT2-083"
+   },
+   {
+    "qty": 4,
+    "name": "Izzy Izumi",
+    "id": "BT4-096"
+   },
+   {
+    "qty": 2,
+    "name": "Laser Eye",
+    "id": "ST5-15"
+   },
+   {
+    "qty": 3,
+    "name": "Looking Back on the Good Times",
+    "id": "BT3-107"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "ma-2",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/2",
+  "name": "Deck do touka",
+  "author": "Luis Gustavo",
+  "official": false,
+  "archetype": null,
+  "notes": [],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Tokomon",
+    "id": "BD1-001"
+   },
+   {
+    "qty": 1,
+    "name": "Gemmon",
+    "id": "BD1-002"
+   },
+   {
+    "qty": 4,
+    "name": "Liollmon",
+    "id": "BD4-003"
+   },
+   {
+    "qty": 4,
+    "name": "Renamon",
+    "id": "BD2-002"
+   },
+   {
+    "qty": 4,
+    "name": "Leomon",
+    "id": "BD4-004"
+   },
+   {
+    "qty": 1,
+    "name": "Liskmon",
+    "id": "BD1-003"
+   },
+   {
+    "qty": 4,
+    "name": "Mikemon",
+    "id": "BD1-007"
+   },
+   {
+    "qty": 4,
+    "name": "Tenkomon",
+    "id": "BD2-003"
+   },
+   {
+    "qty": 4,
+    "name": "Garudamon",
+    "id": "BD4-002"
+   },
+   {
+    "qty": 4,
+    "name": "Sekkamon",
+    "id": "BD2-004"
+   },
+   {
+    "qty": 4,
+    "name": "GrapLeomon",
+    "id": "BD4-005"
+   },
+   {
+    "qty": 4,
+    "name": "BanchoLeomon",
+    "id": "BD4-006"
+   },
+   {
+    "qty": 4,
+    "name": "Yukinamon",
+    "id": "BD2-005"
+   },
+   {
+    "qty": 4,
+    "name": "Kanata Hondo",
+    "id": "BD1-010"
+   },
+   {
+    "qty": 4,
+    "name": "Valner Dragnogh",
+    "id": "BD2-008"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "ma-3",
+  "source": "MetaAlysion",
+  "url": "https://metaalysion.com/decks/3",
+  "name": "Red Yellow Tamers",
+  "author": "LyK9-Rock",
+  "official": false,
+  "archetype": "Greymon",
+  "notes": [],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Agumon",
+    "id": "BT2-033"
+   },
+   {
+    "qty": 4,
+    "name": "Patamon",
+    "id": "BT1-048"
+   },
+   {
+    "qty": 4,
+    "name": "GeoGreymon",
+    "id": "BT2-035"
+   },
+   {
+    "qty": 4,
+    "name": "Agunimon",
+    "id": "BT4-011"
+   },
+   {
+    "qty": 4,
+    "name": "BurningGreymon",
+    "id": "BT4-013"
+   },
+   {
+    "qty": 4,
+    "name": "RizeGreymon",
+    "id": "BT2-038"
+   },
+   {
+    "qty": 4,
+    "name": "RizeGreymon",
+    "id": "BT4-017"
+   },
+   {
+    "qty": 2,
+    "name": "WarGrowlmon",
+    "id": "BT2-017"
+   },
+   {
+    "qty": 2,
+    "name": "Gallantmon",
+    "id": "BT2-020"
+   },
+   {
+    "qty": 2,
+    "name": "ShineGreymon",
+    "id": "BT2-041"
+   },
+   {
+    "qty": 2,
+    "name": "ShineGreymon",
+    "id": "BT4-020"
+   },
+   {
+    "qty": 2,
+    "name": "T.K. Takaishi",
+    "id": "ST3-12"
+   },
+   {
+    "qty": 2,
+    "name": "Kari Kamiya",
+    "id": "BT2-087"
+   },
+   {
+    "qty": 2,
+    "name": "Sora Takenouchi",
+    "id": "BT2-084"
+   },
+   {
+    "qty": 2,
+    "name": "Tai Kamiya",
+    "id": "BT4-094"
+   },
+   {
+    "qty": 2,
+    "name": "Marcus Damon",
+    "id": "BT4-092"
+   },
+   {
+    "qty": 2,
+    "name": "T.K. Takaishi",
+    "id": "BT1-087"
+   },
+   {
+    "qty": 2,
+    "name": "Tai Kamiya",
+    "id": "BT1-085"
+   }
+  ],
+  "total": 50
+ },
+ {
+  "id": "sb-black-d-brigade-deck-guide-commandramon-swarm-and-darkdramon-rush",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/black-d-brigade-deck-guide-commandramon-swarm-and-darkdramon-rush",
+  "name": "Black D-Brigade",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "Black D-Brigade combines aggressive Commandramon attacks, board swarming and efficient trash recycling to maintain constant offensive pressure. With Tankdramon generating additional attackers and Darkdramon providing powerful Rush finishers, this affordable strategy offers a competitive alternative to traditional Rookie Rush decks in Digimon Alysion."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Black D-Brigade Deck Guide – Commandramon Swarm & Darkdramon Rush</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Black D-Brigade Deck Guide – Commandramon Swarm & Darkdramon Rush<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">Black D-Brigade combines aggressive Commandramon attacks, board swarming and efficient trash recycling to maintain constant offensive pressure. With Tankdramon generating additional attackers and Darkdramon providing powerful Rush finishers, this affordable strategy offers a competitive alternative to traditional Rookie Rush decks in Digimon Alysion.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->December 2, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview Agumon (×4)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/ST5-03.webp\" alt=\"Agumon",
+    "id": "ST5-03"
+   },
+   {
+    "qty": 4,
+    "name": "Commandramon",
+    "id": "BT3-059"
+   },
+   {
+    "qty": 4,
+    "name": "Commandramon",
+    "id": "BT4-063"
+   },
+   {
+    "qty": 4,
+    "name": "Commandramon",
+    "id": "ST5-05"
+   },
+   {
+    "qty": 4,
+    "name": "Hagurumon",
+    "id": "BT2-052"
+   },
+   {
+    "qty": 2,
+    "name": "Jazamon",
+    "id": "ST5-02"
+   },
+   {
+    "qty": 2,
+    "name": "Baboongamon",
+    "id": "BT4-068"
+   },
+   {
+    "qty": 2,
+    "name": "Numemon",
+    "id": "BT2-056"
+   },
+   {
+    "qty": 4,
+    "name": "Sealsdramon",
+    "id": "BT4-067"
+   },
+   {
+    "qty": 3,
+    "name": "Andromon",
+    "id": "BT2-061"
+   },
+   {
+    "qty": 4,
+    "name": "Tankdramon",
+    "id": "BT4-071"
+   },
+   {
+    "qty": 4,
+    "name": "Darkdramon",
+    "id": "BT4-074"
+   },
+   {
+    "qty": 1,
+    "name": "WarGreymon",
+    "id": "BT2-065"
+   },
+   {
+    "qty": 2,
+    "name": "Chaosmon",
+    "id": "BT4-090"
+   },
+   {
+    "qty": 4,
+    "name": "Izzy Izumi",
+    "id": "BT4-096"
+   },
+   {
+    "qty": 2,
+    "name": "Dark Side Attack",
+    "id": "ST5-16"
+   },
+   {
+    "qty": 4,
+    "name": "Missimon",
+    "id": "BT4-005"
+   },
+   {
+    "qty": 1,
+    "name": "Kapurimon",
+    "id": "ST5-01"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "sb-black-zephagamon-deck-guide-blocker-and-board-control",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/black-zephagamon-deck-guide-blocker-and-board-control",
+  "name": "Black Zephagamon",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100239477",
+  "notes": [
+   "This Black Zephagamon deck combines powerful Blockers, free Digimon, DP boosts and strong board control. Featuring Craniamon, BlitzGreymon and Omnimon Alter-S, this defensive strategy allows you to protect your board while building towards powerful late-game plays."
+  ],
+  "cards": [
+   {
+    "qty": 3,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Black Zephagamon Deck Guide – Blocker & Board Control</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Black Zephagamon Deck Guide – Blocker & Board Control<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">This Black Zephagamon deck combines powerful Blockers, free Digimon, DP boosts and strong board control. Featuring Craniamon, BlitzGreymon and Omnimon Alter-S, this defensive strategy allows you to protect your board while building towards powerful late-game plays.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->November 29, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview Commandramon (×3)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/BT3-059.webp\" alt=\"Commandramon",
+    "id": "BT3-059"
+   },
+   {
+    "qty": 4,
+    "name": "Gotsumon",
+    "id": "BT2-054"
+   },
+   {
+    "qty": 4,
+    "name": "Pteromon",
+    "id": "BD3-003"
+   },
+   {
+    "qty": 2,
+    "name": "Agumon",
+    "id": "ST5-03"
+   },
+   {
+    "qty": 2,
+    "name": "Kurisarimon",
+    "id": "P-014"
+   },
+   {
+    "qty": 1,
+    "name": "Guardromon",
+    "id": "BT2-058"
+   },
+   {
+    "qty": 3,
+    "name": "Tankmon",
+    "id": "BT3-067"
+   },
+   {
+    "qty": 4,
+    "name": "DarkTyrannomon",
+    "id": "ST5-08"
+   },
+   {
+    "qty": 1,
+    "name": "Andromon",
+    "id": "BT2-061"
+   },
+   {
+    "qty": 3,
+    "name": "GrandGalemon",
+    "id": "BD3-005"
+   },
+   {
+    "qty": 2,
+    "name": "Andromon",
+    "id": "BD2-006"
+   },
+   {
+    "qty": 2,
+    "name": "Gogmamon",
+    "id": "BT4-072"
+   },
+   {
+    "qty": 2,
+    "name": "BlitzGreymon",
+    "id": "BT3-018"
+   },
+   {
+    "qty": 4,
+    "name": "Zephagamon",
+    "id": "BD3-007"
+   },
+   {
+    "qty": 2,
+    "name": "Craniamon",
+    "id": "BT3-075"
+   },
+   {
+    "qty": 1,
+    "name": "Chaosmon",
+    "id": "BT4-090"
+   },
+   {
+    "qty": 1,
+    "name": "Omnimon Alter-S",
+    "id": "BT3-112"
+   },
+   {
+    "qty": 3,
+    "name": "Shoto Kazama (Black)",
+    "id": "BD3-008"
+   },
+   {
+    "qty": 2,
+    "name": "Tai Kamiya",
+    "id": "BT2-089"
+   },
+   {
+    "qty": 2,
+    "name": "Final Zubagon Punch",
+    "id": "BT4-109"
+   },
+   {
+    "qty": 2,
+    "name": "Dark Side Attack",
+    "id": "ST5-16"
+   },
+   {
+    "qty": 4,
+    "name": "Fluffymon",
+    "id": "BD3-001"
+   },
+   {
+    "qty": 1,
+    "name": "Kapurimon",
+    "id": "ST5-01"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "sb-blue-green-imperialdramon-deck-guide",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/blue-green-imperialdramon-deck-guide",
+  "name": "Blue-Green Imperialdramon",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100117037",
+  "notes": [
+   "This Blue-Green Imperialdramon deck combines Jamming, multiple attacks and efficient digivolution to overwhelm opponents with constant security pressure. Featuring Paildramon, Dinobeemon and both versions of Imperialdramon Dragon Mode, this deck offers an aggressive and flexible strategy for Ranked in Digimon Alysion."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Blue-Green Imperialdramon Deck Guide – Jamming & Multiple Attacks</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Blue-Green Imperialdramon Deck Guide – Jamming & Multiple Attacks<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">This Blue-Green Imperialdramon deck combines Jamming, multiple attacks and efficient digivolution to overwhelm opponents with constant security pressure. Featuring Paildramon, Dinobeemon and both versions of Imperialdramon Dragon Mode, this deck offers an aggressive and flexible strategy for Ranked in Digimon Alysion.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->November 29, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview Veemon (×4)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/BT3-021.webp\" alt=\"Veemon",
+    "id": "BT3-021"
+   },
+   {
+    "qty": 4,
+    "name": "Gabumon",
+    "id": "BT1-029"
+   },
+   {
+    "qty": 4,
+    "name": "Gomamon",
+    "id": "BT1-030"
+   },
+   {
+    "qty": 2,
+    "name": "Lobomon",
+    "id": "BT4-025"
+   },
+   {
+    "qty": 3,
+    "name": "ExVeemon",
+    "id": "BT3-025"
+   },
+   {
+    "qty": 4,
+    "name": "Gorillamon",
+    "id": "BT1-037"
+   },
+   {
+    "qty": 2,
+    "name": "Grizzlymon",
+    "id": "ST2-07"
+   },
+   {
+    "qty": 3,
+    "name": "Tenkomon",
+    "id": "SD02-03"
+   },
+   {
+    "qty": 4,
+    "name": "Paildramon",
+    "id": "BT3-027"
+   },
+   {
+    "qty": 3,
+    "name": "Dinobeemon",
+    "id": "BT3-055"
+   },
+   {
+    "qty": 3,
+    "name": "Imperialdramon Dragon Mode",
+    "id": "BT3-031"
+   },
+   {
+    "qty": 2,
+    "name": "Imperialdramon Dragon Mode",
+    "id": "BT3-111"
+   },
+   {
+    "qty": 4,
+    "name": "Davis Motomiya",
+    "id": "BT3-093"
+   },
+   {
+    "qty": 4,
+    "name": "Hammer Spark",
+    "id": "ST2-13"
+   },
+   {
+    "qty": 2,
+    "name": "Pale Death",
+    "id": "SD02-07"
+   },
+   {
+    "qty": 2,
+    "name": "Cocytus Breath",
+    "id": "ST2-16"
+   },
+   {
+    "qty": 4,
+    "name": "DemiVeemon",
+    "id": "BT3-002"
+   },
+   {
+    "qty": 1,
+    "name": "DemiVeemon",
+    "id": "BT2-002"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "sb-blue-green-rookie-rush-deck-guide",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/blue-green-rookie-rush-deck-guide",
+  "name": "Blue-Green Rookie Rush",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100117246",
+  "notes": [
+   "This Blue-Green Rookie Rush deck focuses on overwhelming opponents with inexpensive Digimon, multiple attacks and constant security pressure. Featuring ExVeemon, Puppetmon and SkullGreymon, this aggressive budget-friendly deck offers a completely different approach to the Digimon Alysion meta."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Blue-Green Rookie Rush Deck Guide</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Blue-Green Rookie Rush Deck Guide<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">This Blue-Green Rookie Rush deck focuses on overwhelming opponents with inexpensive Digimon, multiple attacks and constant security pressure. Featuring ExVeemon, Puppetmon and SkullGreymon, this aggressive budget-friendly deck offers a completely different approach to the Digimon Alysion meta.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->November 28, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview Armadillomon (×4)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/BT1-027.webp\" alt=\"Armadillomon",
+    "id": "BT1-027"
+   },
+   {
+    "qty": 4,
+    "name": "Aruraumon",
+    "id": "BT3-044"
+   },
+   {
+    "qty": 3,
+    "name": "Elecmon",
+    "id": "BT1-028"
+   },
+   {
+    "qty": 2,
+    "name": "Floramon",
+    "id": "ST4-02"
+   },
+   {
+    "qty": 3,
+    "name": "Gabumon",
+    "id": "BT1-029"
+   },
+   {
+    "qty": 3,
+    "name": "Gomamon",
+    "id": "ST2-02"
+   },
+   {
+    "qty": 4,
+    "name": "Liollmon",
+    "id": "BT4-050"
+   },
+   {
+    "qty": 2,
+    "name": "Mushroomon",
+    "id": "BT1-065"
+   },
+   {
+    "qty": 4,
+    "name": "ExVeemon",
+    "id": "BT3-025"
+   },
+   {
+    "qty": 4,
+    "name": "Gorillamon",
+    "id": "BT1-037"
+   },
+   {
+    "qty": 2,
+    "name": "SkullGreymon",
+    "id": "BT1-023"
+   },
+   {
+    "qty": 2,
+    "name": "Puppetmon",
+    "id": "BT2-049"
+   },
+   {
+    "qty": 1,
+    "name": "Davis Motomiya",
+    "id": "BT3-093"
+   },
+   {
+    "qty": 2,
+    "name": "Cocytus Breath",
+    "id": "ST2-16"
+   },
+   {
+    "qty": 2,
+    "name": "Flower Cannon",
+    "id": "BT1-110"
+   },
+   {
+    "qty": 4,
+    "name": "Hammer Spark",
+    "id": "ST2-13"
+   },
+   {
+    "qty": 4,
+    "name": "Veemon",
+    "id": "BT3-021"
+   },
+   {
+    "qty": 3,
+    "name": "DemiVeemon",
+    "id": "BT3-002"
+   },
+   {
+    "qty": 2,
+    "name": "Upamon",
+    "id": "BT1-003"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "sb-blue-yukinamon-and-omnimon-deck-guide-master-rank-control",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/blue-yukinamon-and-omnimon-deck-guide-master-rank-control",
+  "name": "Blue Yukinamon & Omnimon",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "Blue Yukinamon and Omnimon combine digivolution card removal, powerful battle manipulation and efficient memory generation. Based on a Season 1 Master Rank decklist, this strategy upgrades the blue Renamon starter deck with both Yukinamon versions, Omnimon, Hybrid finishers and additional board control."
+  ],
+  "cards": [
+   {
+    "qty": 2,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Blue Yukinamon & Omnimon Deck Guide – Master Rank Control</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Blue Yukinamon & Omnimon Deck Guide – Master Rank Control<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">Blue Yukinamon and Omnimon combine digivolution card removal, powerful battle manipulation and efficient memory generation. Based on a Season 1 Master Rank decklist, this strategy upgrades the blue Renamon starter deck with both Yukinamon versions, Omnimon, Hybrid finishers and additional board control.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->December 2, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview Gomamon (×2)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/P-004.png\" alt=\"Gomamon",
+    "id": "P-004"
+   },
+   {
+    "qty": 1,
+    "name": "Monmon",
+    "id": "BT1-031"
+   },
+   {
+    "qty": 4,
+    "name": "Renamon",
+    "id": "BD2-002"
+   },
+   {
+    "qty": 4,
+    "name": "Renamon",
+    "id": "SD02-02"
+   },
+   {
+    "qty": 2,
+    "name": "Lobomon",
+    "id": "BT4-025"
+   },
+   {
+    "qty": 4,
+    "name": "Tenkomon",
+    "id": "BD2-003"
+   },
+   {
+    "qty": 4,
+    "name": "Tenkomon",
+    "id": "SD02-03"
+   },
+   {
+    "qty": 4,
+    "name": "Sekkamon",
+    "id": "BD2-004"
+   },
+   {
+    "qty": 4,
+    "name": "Sekkamon",
+    "id": "SD02-04"
+   },
+   {
+    "qty": 1,
+    "name": "Shakkoumon",
+    "id": "BT3-040"
+   },
+   {
+    "qty": 2,
+    "name": "Yukinamon",
+    "id": "BD2-005"
+   },
+   {
+    "qty": 4,
+    "name": "Yukinamon",
+    "id": "SD02-05"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 3,
+    "name": "Valner Dragnogh",
+    "id": "BD2-008"
+   },
+   {
+    "qty": 3,
+    "name": "Valner Dragnogh",
+    "id": "SD02-06"
+   },
+   {
+    "qty": 4,
+    "name": "Hammer Spark",
+    "id": "ST2-13"
+   },
+   {
+    "qty": 2,
+    "name": "Cocytus Breath",
+    "id": "ST2-16"
+   },
+   {
+    "qty": 2,
+    "name": "Viximon",
+    "id": "BD2-001"
+   },
+   {
+    "qty": 3,
+    "name": "Viximon",
+    "id": "SD02-01"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "sb-green-ceresmon-deck-guide-digisorption-and-board-control",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/green-ceresmon-deck-guide-digisorption-and-board-control",
+  "name": "Green Ceresmon",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "Green Ceresmon turns opposing Digimon into resources for its own digivolutions. By combining Digisorption, suspension effects and powerful attackers like MegaGargomon and BanchoStingmon, this deck can develop its board efficiently while controlling the opponent's Digimon and applying consistent security pressure."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Green Ceresmon Deck Guide – Digisorption & Board Control</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Green Ceresmon Deck Guide – Digisorption & Board Control<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">Green Ceresmon turns opposing Digimon into resources for its own digivolutions. By combining Digisorption, suspension effects and powerful attackers like MegaGargomon and BanchoStingmon, this deck can develop its board efficiently while controlling the opponent's Digimon and applying consistent security pressure.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->December 2, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview Agumon (×4)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/BT2-043.webp\" alt=\"Agumon",
+    "id": "BT2-043"
+   },
+   {
+    "qty": 4,
+    "name": "Argomon",
+    "id": "BT2-042"
+   },
+   {
+    "qty": 4,
+    "name": "Goblimon",
+    "id": "BT1-064"
+   },
+   {
+    "qty": 2,
+    "name": "Terriermon",
+    "id": "BT3-046"
+   },
+   {
+    "qty": 3,
+    "name": "Argomon",
+    "id": "BT2-045"
+   },
+   {
+    "qty": 3,
+    "name": "Gargomon",
+    "id": "BT3-048"
+   },
+   {
+    "qty": 3,
+    "name": "Kabuterimon",
+    "id": "BT1-073"
+   },
+   {
+    "qty": 4,
+    "name": "Vegiemon",
+    "id": "BT1-071"
+   },
+   {
+    "qty": 4,
+    "name": "Blossomon",
+    "id": "BT3-054"
+   },
+   {
+    "qty": 4,
+    "name": "MetalTyrannomon",
+    "id": "BT2-046"
+   },
+   {
+    "qty": 1,
+    "name": "Rapidmon",
+    "id": "BT3-052"
+   },
+   {
+    "qty": 2,
+    "name": "BanchoStingmon",
+    "id": "BT3-058"
+   },
+   {
+    "qty": 4,
+    "name": "Ceresmon",
+    "id": "BT3-056"
+   },
+   {
+    "qty": 2,
+    "name": "MegaGargomon",
+    "id": "BT3-057"
+   },
+   {
+    "qty": 2,
+    "name": "Mimi Tachikawa",
+    "id": "BT1-089"
+   },
+   {
+    "qty": 4,
+    "name": "Flower Cannon",
+    "id": "BT1-110"
+   },
+   {
+    "qty": 4,
+    "name": "Argomon",
+    "id": "BT2-004"
+   },
+   {
+    "qty": 1,
+    "name": "Minomon",
+    "id": "BT3-004"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "sb-green-grankuwagamon-otk-deck-guide-one-turn-kill-strategy",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/green-grankuwagamon-otk-deck-guide-one-turn-kill-strategy",
+  "name": "Green GranKuwagamon OTK",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "This Green GranKuwagamon deck combines fast digivolution, powerful Digi-Burst effects and Chaosmon's Piercing attacks to potentially clear your opponent's entire security in a single turn. With Nidhoggmon as an alternative board control option, this deck has more than one way to win."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Green GranKuwagamon OTK Deck Guide – One Turn Kill Strategy</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Green GranKuwagamon OTK Deck Guide – One Turn Kill Strategy<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">This Green GranKuwagamon deck combines fast digivolution, powerful Digi-Burst effects and Chaosmon's Piercing attacks to potentially clear your opponent's entire security in a single turn. With Nidhoggmon as an alternative board control option, this deck has more than one way to win.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->November 27, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview Goblimon (×4)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/BT1-064.webp\" alt=\"Goblimon",
+    "id": "BT1-064"
+   },
+   {
+    "qty": 4,
+    "name": "Lalamon",
+    "id": "BT4-052"
+   },
+   {
+    "qty": 2,
+    "name": "Terriermon",
+    "id": "BT3-046"
+   },
+   {
+    "qty": 4,
+    "name": "Tentomon",
+    "id": "ST4-03"
+   },
+   {
+    "qty": 2,
+    "name": "Roachmon",
+    "id": "BT4-053"
+   },
+   {
+    "qty": 4,
+    "name": "Vegiemon",
+    "id": "BT1-071"
+   },
+   {
+    "qty": 2,
+    "name": "Togemon",
+    "id": "BT1-074"
+   },
+   {
+    "qty": 4,
+    "name": "Kabuterimon",
+    "id": "ST4-08"
+   },
+   {
+    "qty": 4,
+    "name": "Blossomon",
+    "id": "BT3-054"
+   },
+   {
+    "qty": 2,
+    "name": "Lilamon",
+    "id": "BT4-059"
+   },
+   {
+    "qty": 1,
+    "name": "Argomon",
+    "id": "BT2-047"
+   },
+   {
+    "qty": 2,
+    "name": "Cherrymon",
+    "id": "BT2-048"
+   },
+   {
+    "qty": 4,
+    "name": "GranKuwagamon",
+    "id": "P-025"
+   },
+   {
+    "qty": 3,
+    "name": "Nidhoggmon",
+    "id": "BT4-062"
+   },
+   {
+    "qty": 3,
+    "name": "Chaosmon",
+    "id": "BT4-090"
+   },
+   {
+    "qty": 2,
+    "name": "Mimi Tachikawa",
+    "id": "BT1-089"
+   },
+   {
+    "qty": 1,
+    "name": "Hidden Potential Discovered!",
+    "id": "BT3-103"
+   },
+   {
+    "qty": 2,
+    "name": "Needle Spray",
+    "id": "ST4-15"
+   },
+   {
+    "qty": 4,
+    "name": "Minomon",
+    "id": "BT3-004"
+   },
+   {
+    "qty": 1,
+    "name": "Motimon",
+    "id": "ST4-01"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "sb-green-nidhoggmon-deck-guide-master-rank-board-control",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/green-nidhoggmon-deck-guide-master-rank-board-control",
+  "name": "Green Nidhoggmon",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100089907",
+  "notes": [
+   "Green Nidhoggmon combines efficient digivolution, suspension effects and powerful board removal to control the opponent's Digimon. Based on a Season 1 Master Rank decklist, this strategy utilizes Nidhoggmon, MegaGargomon, Lilamon and both Chaosmon variants to dismantle opposing boards and create powerful finishing opportunities."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Green Nidhoggmon Deck Guide – Master Rank Board Control</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Green Nidhoggmon Deck Guide – Master Rank Board Control<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">Green Nidhoggmon combines efficient digivolution, suspension effects and powerful board removal to control the opponent's Digimon. Based on a Season 1 Master Rank decklist, this strategy utilizes Nidhoggmon, MegaGargomon, Lilamon and both Chaosmon variants to dismantle opposing boards and create powerful finishing opportunities.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->December 2, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview Argomon (×4)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/BT2-042.webp\" alt=\"Argomon",
+    "id": "BT2-042"
+   },
+   {
+    "qty": 2,
+    "name": "Goblimon",
+    "id": "BT1-064"
+   },
+   {
+    "qty": 4,
+    "name": "Lalamon",
+    "id": "BT4-052"
+   },
+   {
+    "qty": 4,
+    "name": "Tentomon",
+    "id": "ST4-03"
+   },
+   {
+    "qty": 4,
+    "name": "Kabuterimon",
+    "id": "ST4-08"
+   },
+   {
+    "qty": 1,
+    "name": "Stingmon",
+    "id": "BT3-050"
+   },
+   {
+    "qty": 4,
+    "name": "Vegiemon",
+    "id": "BT1-071"
+   },
+   {
+    "qty": 2,
+    "name": "Woodmon",
+    "id": "BT1-072"
+   },
+   {
+    "qty": 1,
+    "name": "Argomon",
+    "id": "BT2-047"
+   },
+   {
+    "qty": 4,
+    "name": "Blossomon",
+    "id": "BT3-054"
+   },
+   {
+    "qty": 4,
+    "name": "Lilamon",
+    "id": "BT4-059"
+   },
+   {
+    "qty": 4,
+    "name": "MegaGargomon",
+    "id": "BT3-057"
+   },
+   {
+    "qty": 4,
+    "name": "Nidhoggmon",
+    "id": "BT4-062"
+   },
+   {
+    "qty": 1,
+    "name": "Chaosmon",
+    "id": "BT4-090"
+   },
+   {
+    "qty": 2,
+    "name": "Chaosmon: Valdur Arm",
+    "id": "BT4-091"
+   },
+   {
+    "qty": 4,
+    "name": "Mimi Tachikawa",
+    "id": "BT1-089"
+   },
+   {
+    "qty": 1,
+    "name": "Hidden Potential Discovered!",
+    "id": "BT3-103"
+   },
+   {
+    "qty": 2,
+    "name": "Minomon",
+    "id": "BT3-004"
+   },
+   {
+    "qty": 3,
+    "name": "Motimon",
+    "id": "ST4-01"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "sb-purple-anubismon-and-mastemon-deck-guide-rush-and-trash-recursion",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/purple-anubismon-and-mastemon-deck-guide-rush-and-trash-recursion",
+  "name": "Purple Anubismon & Mastemon",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "Purple Anubismon and Mastemon combine trash recursion, immediate Rush attacks and direct security removal to create powerful offensive turns. With Lucemon providing additional recovery and Millenniummon offering late-game board control, this deck turns previously discarded Digimon into valuable resources and unexpected finishing opportunities."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Purple Anubismon & Mastemon Deck Guide – Rush & Trash Recursion</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Purple Anubismon & Mastemon Deck Guide – Rush & Trash Recursion<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">Purple Anubismon and Mastemon combine trash recursion, immediate Rush attacks and direct security removal to create powerful offensive turns. With Lucemon providing additional recovery and Millenniummon offering late-game board control, this deck turns previously discarded Digimon into valuable resources and unexpected finishing opportunities.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->December 2, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview DemiDevimon (×4)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/BT2-067.webp\" alt=\"DemiDevimon",
+    "id": "BT2-067"
+   },
+   {
+    "qty": 4,
+    "name": "Gabumon",
+    "id": "BT2-069"
+   },
+   {
+    "qty": 3,
+    "name": "Gabumon",
+    "id": "ST6-03"
+   },
+   {
+    "qty": 3,
+    "name": "Labramon",
+    "id": "BT4-079"
+   },
+   {
+    "qty": 2,
+    "name": "Lucemon",
+    "id": "BT4-115"
+   },
+   {
+    "qty": 3,
+    "name": "Devimon",
+    "id": "BT2-074"
+   },
+   {
+    "qty": 4,
+    "name": "Devimon",
+    "id": "ST6-08"
+   },
+   {
+    "qty": 3,
+    "name": "Meramon",
+    "id": "BT3-083"
+   },
+   {
+    "qty": 4,
+    "name": "LadyDevimon",
+    "id": "BT3-088"
+   },
+   {
+    "qty": 4,
+    "name": "SkullMeramon",
+    "id": "BT3-085"
+   },
+   {
+    "qty": 4,
+    "name": "Anubismon",
+    "id": "BT4-087"
+   },
+   {
+    "qty": 4,
+    "name": "Mastemon",
+    "id": "BT3-090"
+   },
+   {
+    "qty": 2,
+    "name": "Millenniummon",
+    "id": "BT2-083"
+   },
+   {
+    "qty": 1,
+    "name": "Matt Ishida",
+    "id": "BT2-090"
+   },
+   {
+    "qty": 1,
+    "name": "Mimi Tachikawa",
+    "id": "BT3-096"
+   },
+   {
+    "qty": 4,
+    "name": "Jack Raid",
+    "id": "BT4-111"
+   },
+   {
+    "qty": 4,
+    "name": "DemiMeramon",
+    "id": "BT3-006"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "sb-purple-beelzemon-deck-guide-warp-digivolution-and-trash-control",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/purple-beelzemon-deck-guide-warp-digivolution-and-trash-control",
+  "name": "Purple Beelzemon",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "Purple Beelzemon combines aggressive Level 3 Digimon, trash recursion and powerful warp digivolution effects to bypass traditional evolution lines. With Impmon transforming directly into Beelzemon, alongside Piedmon, Kimeramon and Millenniummon, this deck offers a flexible strategy built around turning discarded cards and deleted Digimon into valuable resources."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Purple Beelzemon Deck Guide – Warp Digivolution & Trash Control</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Purple Beelzemon Deck Guide – Warp Digivolution & Trash Control<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">Purple Beelzemon combines aggressive Level 3 Digimon, trash recursion and powerful warp digivolution effects to bypass traditional evolution lines. With Impmon transforming directly into Beelzemon, alongside Piedmon, Kimeramon and Millenniummon, this deck offers a flexible strategy built around turning discarded cards and deleted Digimon into valuable resources.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->December 2, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview DemiDevimon (×4)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/BT2-067.webp\" alt=\"DemiDevimon",
+    "id": "BT2-067"
+   },
+   {
+    "qty": 4,
+    "name": "Gabumon",
+    "id": "BT2-069"
+   },
+   {
+    "qty": 4,
+    "name": "Impmon",
+    "id": "BT2-068"
+   },
+   {
+    "qty": 4,
+    "name": "Tapirmon",
+    "id": "BT2-070"
+   },
+   {
+    "qty": 2,
+    "name": "Tsukaimon",
+    "id": "BT3-079"
+   },
+   {
+    "qty": 4,
+    "name": "Devimon",
+    "id": "BT2-074"
+   },
+   {
+    "qty": 4,
+    "name": "Vilemon",
+    "id": "BT2-072"
+   },
+   {
+    "qty": 4,
+    "name": "Kimeramon",
+    "id": "BT2-077"
+   },
+   {
+    "qty": 4,
+    "name": "Beelzemon",
+    "id": "BT2-111"
+   },
+   {
+    "qty": 2,
+    "name": "Piedmon",
+    "id": "BT2-080"
+   },
+   {
+    "qty": 2,
+    "name": "Volcanicdramon",
+    "id": "BT2-018"
+   },
+   {
+    "qty": 2,
+    "name": "Millenniummon",
+    "id": "BT2-083"
+   },
+   {
+    "qty": 2,
+    "name": "Matt Ishida",
+    "id": "BT2-090"
+   },
+   {
+    "qty": 1,
+    "name": "Heat Viper",
+    "id": "BT2-109"
+   },
+   {
+    "qty": 4,
+    "name": "Night Raid",
+    "id": "BT2-108"
+   },
+   {
+    "qty": 3,
+    "name": "Trump Sword",
+    "id": "BT2-110"
+   },
+   {
+    "qty": 4,
+    "name": "Pagumon",
+    "id": "BT2-007"
+   },
+   {
+    "qty": 1,
+    "name": "Yaamon",
+    "id": "BT2-008"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "sb-purple-plutomon-and-lilithmon-deck-guide-trash-and-option-control",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/purple-plutomon-and-lilithmon-deck-guide-trash-and-option-control",
+  "name": "Purple Plutomon & Lilithmon",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "Purple Plutomon and Lilithmon combine powerful Option Cards, trash recursion and memory generation to create explosive combo turns. With the Cerberusmon engine, blue support cards and multiple ways to recover resources, this deck offers a flexible control strategy that becomes increasingly dangerous as the game progresses."
+  ],
+  "cards": [
+   {
+    "qty": 2,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Purple Plutomon & Lilithmon Deck Guide – Trash & Option Control</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Purple Plutomon & Lilithmon Deck Guide – Trash & Option Control<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">Purple Plutomon and Lilithmon combine powerful Option Cards, trash recursion and memory generation to create explosive combo turns. With the Cerberusmon engine, blue support cards and multiple ways to recover resources, this deck offers a flexible control strategy that becomes increasingly dangerous as the game progresses.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->December 2, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview Gabumon (×2)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/BT1-029.webp\" alt=\"Gabumon",
+    "id": "BT1-029"
+   },
+   {
+    "qty": 4,
+    "name": "Veemon",
+    "id": "BT3-021"
+   },
+   {
+    "qty": 4,
+    "name": "Raremon",
+    "id": "BT3-084"
+   },
+   {
+    "qty": 4,
+    "name": "Cerberusmon",
+    "id": "BT4-083"
+   },
+   {
+    "qty": 4,
+    "name": "Cerberusmon: Werewolf Mode",
+    "id": "BT4-086"
+   },
+   {
+    "qty": 4,
+    "name": "LadyDevimon",
+    "id": "BT3-088"
+   },
+   {
+    "qty": 2,
+    "name": "Lilithmon",
+    "id": "BT3-091"
+   },
+   {
+    "qty": 1,
+    "name": "Magnadramon",
+    "id": "BT2-039"
+   },
+   {
+    "qty": 4,
+    "name": "Plutomon",
+    "id": "BT4-089"
+   },
+   {
+    "qty": 2,
+    "name": "Matt Ishida",
+    "id": "BT2-090"
+   },
+   {
+    "qty": 4,
+    "name": "Hammer Spark",
+    "id": "ST2-13"
+   },
+   {
+    "qty": 3,
+    "name": "Hell's Gate",
+    "id": "BT4-112"
+   },
+   {
+    "qty": 4,
+    "name": "Jack Raid",
+    "id": "BT4-111"
+   },
+   {
+    "qty": 4,
+    "name": "Kaiser Nail",
+    "id": "ST2-15"
+   },
+   {
+    "qty": 4,
+    "name": "Necrophobia",
+    "id": "BT3-110"
+   },
+   {
+    "qty": 1,
+    "name": "DemiVeemon",
+    "id": "BT2-002"
+   },
+   {
+    "qty": 4,
+    "name": "DemiVeemon",
+    "id": "BT3-002"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "sb-red-ancientgreymon-deck-guide-hybrid-and-security-attack-strategy",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/red-ancientgreymon-deck-guide-hybrid-and-security-attack-strategy",
+  "name": "Red AncientGreymon",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "Red AncientGreymon combines Hybrid Digimon, Tamer digivolution and powerful Security Attack effects to generate explosive offensive turns. With AncientGreymon as the main attacker and Aldamon, BlitzGreymon and Omnimon Alter-S providing additional pressure and board control, this deck offers a flexible and aggressive strategy for Ranked."
+  ],
+  "cards": [
+   {
+    "qty": 2,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Red AncientGreymon Deck Guide – Hybrid & Security Attack Strategy</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Red AncientGreymon Deck Guide – Hybrid & Security Attack Strategy<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">Red AncientGreymon combines Hybrid Digimon, Tamer digivolution and powerful Security Attack effects to generate explosive offensive turns. With AncientGreymon as the main attacker and Aldamon, BlitzGreymon and Omnimon Alter-S providing additional pressure and board control, this deck offers a flexible and aggressive strategy for Ranked.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->December 2, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview Agumon (×2)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/P-009.png\" alt=\"Agumon",
+    "id": "P-009"
+   },
+   {
+    "qty": 4,
+    "name": "Agumon",
+    "id": "ST1-03"
+   },
+   {
+    "qty": 4,
+    "name": "Flamemon",
+    "id": "BT4-009"
+   },
+   {
+    "qty": 2,
+    "name": "Monodramon",
+    "id": "BT1-009"
+   },
+   {
+    "qty": 4,
+    "name": "Agunimon",
+    "id": "BT4-011"
+   },
+   {
+    "qty": 4,
+    "name": "BurningGreymon",
+    "id": "BT4-013"
+   },
+   {
+    "qty": 2,
+    "name": "Coredramon",
+    "id": "ST1-06"
+   },
+   {
+    "qty": 4,
+    "name": "Aldamon",
+    "id": "BT4-016"
+   },
+   {
+    "qty": 4,
+    "name": "MetalGreymon",
+    "id": "ST1-09"
+   },
+   {
+    "qty": 4,
+    "name": "AncientGreymon",
+    "id": "BT4-113"
+   },
+   {
+    "qty": 2,
+    "name": "BlitzGreymon",
+    "id": "BT3-018"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon Alter-S",
+    "id": "BT3-112"
+   },
+   {
+    "qty": 2,
+    "name": "Tai Kamiya",
+    "id": "ST1-12"
+   },
+   {
+    "qty": 3,
+    "name": "Tai Kamiya",
+    "id": "BT1-085"
+   },
+   {
+    "qty": 2,
+    "name": "A Delicate Plan",
+    "id": "BT3-097"
+   },
+   {
+    "qty": 3,
+    "name": "Atomic Inferno",
+    "id": "BT4-098"
+   },
+   {
+    "qty": 2,
+    "name": "Gaia Force",
+    "id": "ST1-16"
+   },
+   {
+    "qty": 4,
+    "name": "Gigimon",
+    "id": "BT2-001"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "sb-red-gallantmon-deck-guide-security-destruction-and-board-control",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/red-gallantmon-deck-guide-security-destruction-and-board-control",
+  "name": "Red Gallantmon",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "Red Gallantmon combines powerful security pressure, direct deletion effects and strong Tamer synergy. The deck becomes increasingly dangerous as your opponent's trash fills up, while Omnimon, Volcanicdramon and Gaia Force provide additional ways to control the board."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Red Gallantmon Deck Guide – Security Destruction & Board Control</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Red Gallantmon Deck Guide – Security Destruction & Board Control<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">Red Gallantmon combines powerful security pressure, direct deletion effects and strong Tamer synergy. The deck becomes increasingly dangerous as your opponent's trash fills up, while Omnimon, Volcanicdramon and Gaia Force provide additional ways to control the board.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->December 2, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview Agumon (×4)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/ST1-03.webp\" alt=\"Agumon",
+    "id": "ST1-03"
+   },
+   {
+    "qty": 3,
+    "name": "Biyomon",
+    "id": "BT2-010"
+   },
+   {
+    "qty": 4,
+    "name": "Guilmon",
+    "id": "BT2-009"
+   },
+   {
+    "qty": 2,
+    "name": "Monodramon",
+    "id": "BT1-009"
+   },
+   {
+    "qty": 4,
+    "name": "Coredramon",
+    "id": "ST1-06"
+   },
+   {
+    "qty": 3,
+    "name": "Greymon",
+    "id": "ST1-07"
+   },
+   {
+    "qty": 4,
+    "name": "Growlmon",
+    "id": "BT2-013"
+   },
+   {
+    "qty": 2,
+    "name": "MetalGreymon",
+    "id": "ST1-09"
+   },
+   {
+    "qty": 3,
+    "name": "RizeGreymon",
+    "id": "BT4-017"
+   },
+   {
+    "qty": 4,
+    "name": "WarGrowlmon",
+    "id": "BT2-017"
+   },
+   {
+    "qty": 4,
+    "name": "Gallantmon",
+    "id": "BT2-020"
+   },
+   {
+    "qty": 2,
+    "name": "Volcanicdramon",
+    "id": "BT2-018"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 2,
+    "name": "Tai Kamiya",
+    "id": "ST1-12"
+   },
+   {
+    "qty": 3,
+    "name": "Tai Kamiya",
+    "id": "BT1-085"
+   },
+   {
+    "qty": 4,
+    "name": "Gaia Force",
+    "id": "ST1-16"
+   },
+   {
+    "qty": 4,
+    "name": "Gigimon",
+    "id": "BT2-001"
+   },
+   {
+    "qty": 1,
+    "name": "Koromon",
+    "id": "ST1-01"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "sb-red-rubeusdramon-deck-guide-deletion-and-security-pressure",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/red-rubeusdramon-deck-guide-deletion-and-security-pressure",
+  "name": "Red Rubeusdramon",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100091025",
+  "notes": [
+   "Red Rubeusdramon combines the Alysion-exclusive Gemmon evolution line with powerful deletion effects, Kanata Hondo support and consistent security pressure. By increasing its DP deletion limits and removing opposing Digimon throughout the game, this deck can control the board before finishing matches with Rubeusdramon or Omnimon."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Red Rubeusdramon Deck Guide – Deletion & Security Pressure</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Red Rubeusdramon Deck Guide – Deletion & Security Pressure<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">Red Rubeusdramon combines the Alysion-exclusive Gemmon evolution line with powerful deletion effects, Kanata Hondo support and consistent security pressure. By increasing its DP deletion limits and removing opposing Digimon throughout the game, this deck can control the board before finishing matches with Rubeusdramon or Omnimon.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->December 2, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview Gemmon (×4)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/sd01-02-gemmon.webp\" alt=\"Gemmon",
+    "id": "SD01-02"
+   },
+   {
+    "qty": 4,
+    "name": "Gemmon",
+    "id": "BD1-002"
+   },
+   {
+    "qty": 4,
+    "name": "Monodramon",
+    "id": "BT1-009"
+   },
+   {
+    "qty": 3,
+    "name": "Coredramon",
+    "id": "ST1-06"
+   },
+   {
+    "qty": 2,
+    "name": "DarkTyrannomon",
+    "id": "BT1-019"
+   },
+   {
+    "qty": 4,
+    "name": "Liskmon",
+    "id": "BD1-003"
+   },
+   {
+    "qty": 3,
+    "name": "Liskmon",
+    "id": "SD01-03"
+   },
+   {
+    "qty": 4,
+    "name": "Reptilimon",
+    "id": "BD1-005"
+   },
+   {
+    "qty": 4,
+    "name": "Reptilimon",
+    "id": "SD01-04"
+   },
+   {
+    "qty": 1,
+    "name": "Volcdramon",
+    "id": "BT4-015"
+   },
+   {
+    "qty": 4,
+    "name": "Rubeusdramon",
+    "id": "BD1-006"
+   },
+   {
+    "qty": 3,
+    "name": "Rubeusdramon",
+    "id": "SD01-05"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 3,
+    "name": "Kanata Hondo",
+    "id": "BD1-010"
+   },
+   {
+    "qty": 3,
+    "name": "Kanata Hondo",
+    "id": "SD01-06"
+   },
+   {
+    "qty": 2,
+    "name": "Gaia Force",
+    "id": "ST1-16"
+   },
+   {
+    "qty": 4,
+    "name": "Tokomon",
+    "id": "BD1-001"
+   },
+   {
+    "qty": 1,
+    "name": "Tokomon",
+    "id": "SD01-01"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "sb-yellow-security-control-deck-guide-recovery-and-removal-strategy",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/yellow-security-control-deck-guide-recovery-and-removal-strategy",
+  "name": "Yellow Security Control",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100092471",
+  "notes": [
+   "Yellow Security Control combines powerful recovery effects, defensive Digimon and removal Options to outlast opponents. With Magnadramon, MagnaAngemon and Lucemon restoring security, alongside Gaia Force and Chaosmon: Valdur Arm controlling the board, this deck offers a defensive strategy focused on long-term resource advantage."
+  ],
+  "cards": [
+   {
+    "qty": 2,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Yellow Security Control Deck Guide – Recovery & Removal Strategy</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Yellow Security Control Deck Guide – Recovery & Removal Strategy<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">Yellow Security Control combines powerful recovery effects, defensive Digimon and removal Options to outlast opponents. With Magnadramon, MagnaAngemon and Lucemon restoring security, alongside Gaia Force and Chaosmon: Valdur Arm controlling the board, this deck offers a defensive strategy focused on long-term resource advantage.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->December 2, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview Lucemon (×2)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/BT4-115.png\" alt=\"Lucemon",
+    "id": "BT4-115"
+   },
+   {
+    "qty": 4,
+    "name": "Patamon",
+    "id": "ST3-04"
+   },
+   {
+    "qty": 4,
+    "name": "Salamon",
+    "id": "BT2-034"
+   },
+   {
+    "qty": 4,
+    "name": "Turuiemon",
+    "id": "BT3-037"
+   },
+   {
+    "qty": 3,
+    "name": "Unimon",
+    "id": "ST3-07"
+   },
+   {
+    "qty": 4,
+    "name": "MagnaAngemon",
+    "id": "BT1-060"
+   },
+   {
+    "qty": 2,
+    "name": "MagnaAngemon",
+    "id": "ST3-08"
+   },
+   {
+    "qty": 4,
+    "name": "Magnadramon",
+    "id": "BT2-039"
+   },
+   {
+    "qty": 2,
+    "name": "Seraphimon",
+    "id": "BT1-063"
+   },
+   {
+    "qty": 2,
+    "name": "Chaosmon: Valdur Arm",
+    "id": "BT4-091"
+   },
+   {
+    "qty": 2,
+    "name": "Kari Kamiya",
+    "id": "BT2-087"
+   },
+   {
+    "qty": 3,
+    "name": "T.K. Takaishi",
+    "id": "BT1-087"
+   },
+   {
+    "qty": 2,
+    "name": "Tai Kamiya",
+    "id": "BT1-085"
+   },
+   {
+    "qty": 3,
+    "name": "EDEN's Javelin",
+    "id": "BT2-098"
+   },
+   {
+    "qty": 4,
+    "name": "Gaia Force",
+    "id": "ST1-16"
+   },
+   {
+    "qty": 3,
+    "name": "Holy Wave",
+    "id": "BT1-107"
+   },
+   {
+    "qty": 2,
+    "name": "Tactical Retreat!",
+    "id": "BT4-105"
+   },
+   {
+    "qty": 1,
+    "name": "Cupimon",
+    "id": "BT1-006"
+   },
+   {
+    "qty": 4,
+    "name": "Upamon",
+    "id": "BT3-003"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "sb-yellow-wargreymon-deck-guide",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/yellow-wargreymon-deck-guide",
+  "name": "Yellow WarGreymon",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100117562",
+  "notes": [
+   "My Yellow WarGreymon deck for Digimon Alysion combines powerful DP reduction, security manipulation, recovery and multiple attacks. Featuring WarGreymon, Angewomon, Lucemon and Chaosmon: Valdur Arm, this build turns your own security into an offensive resource while maintaining control of the board."
+  ],
+  "cards": [
+   {
+    "qty": 2,
+    "name": "simbozz.gg logo\" class=\"w-full h-full object-cover\"/></span><span class=\"text-gradient\">simbozz.gg</span></a><div class=\"relative hidden md:block\"><button class=\"inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/60 backdrop-blur text-xs font-semibold hover:border-electric/60 transition\"><span class=\"text-muted-foreground\">Game:</span><span class=\"text-cyan-neon\">Digimon Alysion</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 opacity-70\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><nav class=\"hidden lg:flex items-center gap-6 text-sm text-muted-foreground\"><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/news\">News</a><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/guides\">Guides</a><a class=\"hover:text-foreground transition active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><div class=\"relative\"><button class=\"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-auto p-0 hover:bg-transparent font-normal text-muted-foreground hover:text-foreground\" aria-expanded=\"false\" aria-controls=\"digimon-desktop-tools\">Tools <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down size-3.5 transition\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button></div><a class=\"hover:text-foreground transition\" href=\"/digimon-alysion/cards\">Card Database</a></nav><div class=\"flex items-center gap-2\"><a href=\"https://discord.com/servers/simbozz-1025757387996549140\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-gradient-primary text-primary-foreground text-sm font-semibold shadow-glow-blue hover:scale-105 transition\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-message-circle size-4\" aria-hidden=\"true\"><path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"></path></svg> <!-- -->Discord</a><button class=\"lg:hidden size-10 rounded-lg border border-border bg-card/60 grid place-items-center hover:border-electric/60 transition\" aria-label=\"Toggle menu\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-menu size-5\" aria-hidden=\"true\"><path d=\"M4 5h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 19h16\"></path></svg></button></div></div></header><section class=\"px-6 pt-12 pb-8 md:pt-16\"><div class=\"mx-auto max-w-7xl\"><div class=\"mb-6\"><nav aria-label=\"Breadcrumb\" class=\"text-xs text-muted-foreground\"><span><a class=\"hover:text-foreground\" href=\"/\">Home</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion\" data-status=\"active\" aria-current=\"page\">Digimon Alysion Hub</a><span class=\"mx-2\">/</span></span><span><a class=\"hover:text-foreground active\" href=\"/digimon-alysion/decks\" data-status=\"active\" aria-current=\"page\">Decks</a><span class=\"mx-2\">/</span></span><span><span class=\"text-foreground\">Yellow WarGreymon Deck Guide – Security & DP Control</span></span></nav></div><div class=\"text-center\"><h1 class=\"text-4xl md:text-5xl font-bold tracking-tight\">Yellow WarGreymon Deck Guide – Security & DP Control<!-- --> <span class=\"text-gradient\"></span></h1><p class=\"mt-4 text-muted-foreground max-w-2xl mx-auto\">My Yellow WarGreymon deck for Digimon Alysion combines powerful DP reduction, security manipulation, recovery and multiple attacks. Featuring WarGreymon, Angewomon, Lucemon and Chaosmon: Valdur Arm, this build turns your own security into an offensive resource while maintaining control of the board.</p></div></div></section><article class=\"px-6 pb-16\"><div class=\"mx-auto max-w-5xl space-y-10\"><p class=\"text-center text-xs text-muted-foreground\">Published <!-- -->November 27, 2026</p><section class=\"rounded-2xl border border-border bg-card/40 p-5 md:p-6 space-y-8\"><h2 class=\"font-display text-2xl font-bold\">Decklist</h2><div><h3 class=\"font-display text-lg font-bold mb-3\">Main Deck<!-- --> <span class=\"text-sm font-normal text-muted-foreground\">(<!-- -->50<!-- -->)</span></h3><div class=\"grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-6 gap-3\"><div class=\"space-y-1\"><button type=\"button\" aria-label=\"Preview Salamon (×2)\" class=\"relative block w-full rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric/70 hover:-translate-y-0.5 transition\"><img src=\"https://assets.simbozz.gg/Digimon_Alysion/ST3-02.webp\" alt=\"Salamon",
+    "id": "ST3-02"
+   },
+   {
+    "qty": 4,
+    "name": "Salamon",
+    "id": "BT3-033"
+   },
+   {
+    "qty": 3,
+    "name": "Labramon",
+    "id": "BT1-049"
+   },
+   {
+    "qty": 4,
+    "name": "Salamon",
+    "id": "BT2-034"
+   },
+   {
+    "qty": 2,
+    "name": "BushiAgumon",
+    "id": "BT4-038"
+   },
+   {
+    "qty": 1,
+    "name": "Lucemon",
+    "id": "BT4-115"
+   },
+   {
+    "qty": 4,
+    "name": "Unimon",
+    "id": "ST3-07"
+   },
+   {
+    "qty": 4,
+    "name": "Piddomon",
+    "id": "BT4-042"
+   },
+   {
+    "qty": 3,
+    "name": "Turuiemon",
+    "id": "BT3-037"
+   },
+   {
+    "qty": 4,
+    "name": "Angewomon",
+    "id": "BT3-039"
+   },
+   {
+    "qty": 2,
+    "name": "Garudamon",
+    "id": "BD4-002"
+   },
+   {
+    "qty": 3,
+    "name": "WarGrowlmon",
+    "id": "BT4-046"
+   },
+   {
+    "qty": 2,
+    "name": "Magnadramon",
+    "id": "BT2-039"
+   },
+   {
+    "qty": 1,
+    "name": "SlashAngemon",
+    "id": "BT1-062"
+   },
+   {
+    "qty": 4,
+    "name": "WarGreymon",
+    "id": "BT4-048"
+   },
+   {
+    "qty": 2,
+    "name": "Chaosmon: Valdur Arm",
+    "id": "BT4-091"
+   },
+   {
+    "qty": 3,
+    "name": "T.K. Takaishi",
+    "id": "BT1-087"
+   },
+   {
+    "qty": 2,
+    "name": "Blinding Ray",
+    "id": "BT4-104"
+   },
+   {
+    "qty": 4,
+    "name": "Koromon",
+    "id": "BT4-003"
+   },
+   {
+    "qty": 1,
+    "name": "Upamon",
+    "id": "BT3-003"
+   }
+  ],
+  "total": 55
+ }
+]

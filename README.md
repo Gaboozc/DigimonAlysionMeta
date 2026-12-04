@@ -1,0 +1,54 @@
+# Alysion Meta
+
+Web estática para seguir el meta de **Digimon Alysion** (el juego de cartas digital de Bandai Namco para móvil, lanzado el 25/11/2026).
+
+- **Meta**: tier list de consenso a partir de 5 fuentes de la comunidad, comparativa por fuente, resultados de torneo, peso de cada color y cartas más jugadas.
+- **Mazos**: 29 arquetipos con plan de juego, puntos fuertes y débiles, cartas clave, sobres prioritarios, códigos de mazo y listas completas (curva, colores, coste en CP).
+- **Cartas**: base de datos de las 655 cartas, con búsqueda por texto de efecto y filtros por color, tipo, nivel, rareza, set y sobre.
+- **Sobres**: probabilidades de cada sobre BD-01 a BD-04, qué mazos necesitan cada uno y qué cartas del meta contiene.
+- **Guía**: construcción de mazos, costes de creación (CP), consejos F2P y metodología.
+
+## Uso
+
+No necesita compilación ni dependencias. Abre `index.html` en el navegador, o sírvelo como sitio estático:
+
+```bash
+python3 -m http.server 8000   # y abre http://localhost:8000
+```
+
+Funciona igual en GitHub Pages (Settings → Pages → rama y carpeta raíz).
+
+## Estructura
+
+| Ruta | Contenido |
+| --- | --- |
+| `index.html`, `assets/` | La web (HTML, CSS y JS sin dependencias). |
+| `data/meta.json` | **Editado a mano.** Fuentes, tiers por fuente, arquetipos, torneos y reglas. |
+| `data/cards.json`, `packs.json`, `decks.json` | Generados a partir de las fuentes. |
+| `data/bundle.js` | Todo lo anterior en un solo archivo que carga la web. |
+| `scripts/` | Descarga y procesado de datos. |
+
+## Actualizar los datos
+
+```bash
+scripts/scrape.sh /tmp/alysion-raw                    # descarga páginas (lento a propósito)
+python3 -I scripts/build_data.py /tmp/alysion-raw data # cartas, sobres y listas
+python3 -I scripts/bundle.py data                      # genera data/bundle.js
+```
+
+Para cambiar la tier list solo hay que editar `data/meta.json` (el tier de cada fuente en `tiers`) y volver a ejecutar `scripts/bundle.py`. El bundle avisa si un mazo no encaja en ningún arquetipo o si una carta clave no existe.
+
+### Cómo se calcula el consenso
+
+Cada tier se convierte en puntos (S=5, A=4, B=3, C=2, D=1). La puntuación es una media con una fuente neutra extra de 3 puntos, para que un mazo valorado por una sola web no supere a uno con consenso amplio. Tier final: S ≥ 4,3 · A ≥ 3,6 · B ≥ 3,0 · C ≥ 2,5 · D por debajo.
+
+## Fuentes
+
+- [MetaAlysion](https://metaalysion.com): base de datos de cartas, sobres, listas y tier list (28/11/2026).
+- [simbozz.gg](https://simbozz.gg/news/digimon-alysion-tier-list-december-2026): tier list y guías con listas de Master Rank (02/12/2026).
+- [Game8](https://game8.co/games/Digimon-Alysion/archives/557342): tier list con códigos de mazo (diciembre 2026).
+- [digimonalysiondecks.com](https://digimonalysiondecks.com): win rates simulados.
+- [digimonalysion.com](https://digimonalysion.com): resultados de LDCC Shardbreaker #1 (01/12/2026).
+- [Web oficial](https://digimon-alysion.com/en/).
+
+Proyecto fan no oficial, sin relación con Bandai Namco. Las imágenes de las cartas se enlazan desde MetaAlysion, digimoncard.io y simbozz.gg, y pertenecen a sus propietarios.
