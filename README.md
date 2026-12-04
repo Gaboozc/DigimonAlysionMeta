@@ -1,5 +1,7 @@
 # Alysion Meta
 
+**Web publicada:** https://gaboozc.github.io/DigimonAlysionMeta/
+
 Web estática para seguir el meta de **Digimon Alysion** (el juego de cartas digital de Bandai Namco para móvil, lanzado el 25/11/2026).
 
 - **Meta**: tier list de consenso a partir de 5 fuentes de la comunidad, comparativa por fuente, resultados de torneo, peso de cada color y cartas más jugadas.
