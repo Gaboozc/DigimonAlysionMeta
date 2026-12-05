@@ -92,7 +92,7 @@
   }
   function cardTile(id, { qty, badge, caption } = {}) {
     const c = cardById.get(id);
-    const btn = h("button", { class: "card", type: "button", "aria-label": `${c ? c.name : id} (${id})`, onclick: () => openCard(id) },
+    const btn = h("button", { class: "card", type: "button", "data-card": id, "aria-label": `${c ? c.name : id} (${id})`, onclick: (e) => openCard(id, navListFor(e.currentTarget)) },
       cardImg(id, c ? `${c.name} (${id})` : id),
       qty ? h("span", { class: "qty" }, `×${qty}`) : null,
       badge ? h("span", { class: "badge" }, badge) : null);
@@ -164,13 +164,48 @@
   }
 
   // ---------- modal de carta ----------
-  function openCard(id) {
+  // Navegación entre cartas: la lista de la que se abrió la carta (resultado de búsqueda, lista de mazo, sobre…).
+  const cardNav = { ids: [], i: 0 };
+  function navListFor(el) {
+    const grid = el.closest(".cardgrid");
+    if (grid && grid.navIds) return grid.navIds;
+    const scope = el.closest("section.panel, .decklayout") || grid || el.parentElement;
+    return [...new Set([...scope.querySelectorAll(".card[data-card]")].map((b) => b.dataset.card))];
+  }
+  function stepCard(d) {
+    const n = cardNav.ids.length;
+    if (n < 2 || !modal.open) return;
+    cardNav.i = (cardNav.i + d + n) % n;
+    showCard(cardNav.ids[cardNav.i]);
+  }
+  function openCard(id, list) {
+    cardNav.ids = list && list.includes(id) ? list : [id];
+    cardNav.i = cardNav.ids.indexOf(id);
+    showCard(id);
+  }
+  function navBar() {
+    const n = cardNav.ids.length;
+    const close = h("button", { class: "btn", type: "button", onclick: () => modal.close(), "aria-label": "Cerrar" }, "✕");
+    if (n < 2) return h("div", { class: "modalnav" }, h("span", { class: "spacer" }), close);
+    return h("div", { class: "modalnav" },
+      h("button", { class: "btn", type: "button", onclick: () => stepCard(-1), "aria-label": "Carta anterior" }, "‹ Anterior"),
+      h("span", { class: "small muted navcount" }, `${cardNav.i + 1} / ${n}`),
+      h("button", { class: "btn", type: "button", onclick: () => stepCard(1), "aria-label": "Carta siguiente" }, "Siguiente ›"),
+      h("span", { class: "spacer" }), close);
+  }
+  function preloadNeighbours() {
+    const n = cardNav.ids.length;
+    if (n < 2) return;
+    for (const d of [1, -1]) { const nid = cardNav.ids[(cardNav.i + d + n) % n]; const im = new Image(); im.referrerPolicy = "no-referrer"; im.src = imgUrl(nid); }
+  }
+  function showCard(id) {
     const c = cardById.get(id);
     modal.replaceChildren();
-    const close = h("button", { class: "btn close", type: "button", onclick: () => modal.close(), "aria-label": "Cerrar" }, "✕");
+    const close = navBar();
     if (!c) {
-      modal.append(h("div", { class: "modal" }, close, cardImg(id), h("div", null, h("h2", null, id), h("p", { class: "muted" }, "Esta carta no está en la base de datos importada."))));
-      modal.showModal();
+      modal.append(close, h("div", { class: "modal" }, cardImg(id), h("div", null, h("h2", null, id), h("p", { class: "muted" }, "Esta carta no está en la base de datos importada."))));
+      if (!modal.open) modal.showModal();
+      modal.scrollTop = 0;
       return;
     }
     const u = DB.usage[id];
@@ -180,7 +215,7 @@
       ["DP", c.dp ? fmt(c.dp) : "—"], ["Crear", c.craft ? `${fmt(c.craft)} CP` : "—"],
       ...c.digivolve.map((d, i) => [`Digievolución${c.digivolve.length > 1 ? " " + (i + 1) : ""}`, `${d.cost} desde ${d.from}`]),
     ];
-    modal.append(h("div", { class: "modal", style: "position:relative" }, close,
+    modal.append(close, h("div", { class: "modal" },
       h("div", null, cardImg(id, c.name), c.altArt ? h("p", { class: "small faint", style: "margin-top:8px" }, "También disponible en arte alternativo premium.") : null),
       h("div", null,
         h("p", { class: "muted small", style: "margin:0" }, `${c.id}${(c.packs || []).length ? " · " + c.packs.join(", ") : ""}`),
@@ -195,9 +230,25 @@
           h("div", { class: "row" }, u.archetypes.map((aid) => archById.get(aid)).filter(Boolean).map((a) => h("a", { class: "pill", href: `#/mazo/${a.id}`, onclick: () => modal.close() }, a.name))))
           : h("p", { class: "muted small" }, "No aparece en ninguna de las listas del meta recopiladas."),
         h("p", { class: "small" }, h("a", { href: `https://metaalysion.com/cards/${encodeURIComponent(c.id)}`, target: "_blank", rel: "noopener" }, "Ver en MetaAlysion ↗")))));
-    modal.showModal();
+    if (!modal.open) modal.showModal();
+    modal.scrollTop = 0;
+    preloadNeighbours();
   }
   modal.addEventListener("click", (e) => { if (e.target === modal) modal.close(); });
+  document.addEventListener("keydown", (e) => {
+    if (!modal.open || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.key === "ArrowLeft") { e.preventDefault(); stepCard(-1); }
+    else if (e.key === "ArrowRight") { e.preventDefault(); stepCard(1); }
+  });
+  // Deslizar a izquierda/derecha en móvil.
+  let touch = null;
+  modal.addEventListener("touchstart", (e) => { if (e.touches.length === 1) touch = { x: e.touches[0].clientX, y: e.touches[0].clientY }; }, { passive: true });
+  modal.addEventListener("touchend", (e) => {
+    if (!touch) return;
+    const dx = e.changedTouches[0].clientX - touch.x, dy = e.changedTouches[0].clientY - touch.y;
+    touch = null;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) stepCard(dx < 0 ? 1 : -1);
+  }, { passive: true });
 
   // ---------- vista: Meta ----------
   function viewMeta() {
@@ -436,6 +487,7 @@
     };
     const draw = () => {
       count.textContent = `${result.length} cartas`;
+      grid.navIds = result.map((c) => c.id); // en el modal se puede recorrer todo el resultado, no solo lo mostrado
       grid.replaceChildren(...result.slice(0, shown).map((c) => cardTile(c.id, {
         badge: DB.usage[c.id] ? `★ ${DB.usage[c.id].decks}` : null,
         caption: `${c.id} · ${RARITY_SHORT[c.rarity] || c.rarity || ""}`,

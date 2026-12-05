@@ -279,3 +279,11 @@ ul.clean li { margin-bottom: 4px; }
 .packart.thumb.cardcover { height: 64px; }
 .packart.big.cardcover { height: 154px; }
 @media (max-width: 560px) { .packart.big.cardcover { height: 112px; } }
+/* Barra de navegación del modal (anterior / siguiente / cerrar), fija arriba al hacer scroll */
+.modalnav {
+  position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 8px;
+  padding: 10px 14px; background: rgba(17, 21, 31, .94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
+}
+.modalnav .navcount { min-width: 56px; text-align: center; font-variant-numeric: tabular-nums; }
+.modal .fallback, .modal img { touch-action: pan-y; }
+@media (max-width: 720px) { .modalnav .btn { padding: 9px 14px; } }
