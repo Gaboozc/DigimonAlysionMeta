@@ -53,4 +53,4 @@ Cada tier se convierte en puntos (S=5, A=4, B=3, C=2, D=1). La puntuación es un
 - [digimonalysion.com](https://digimonalysion.com): resultados de LDCC Shardbreaker #1 (01/12/2026).
 - [Web oficial](https://digimon-alysion.com/en/).
 
-Proyecto fan no oficial, sin relación con Bandai Namco. Las imágenes de las cartas se enlazan desde MetaAlysion, digimoncard.io y simbozz.gg, y pertenecen a sus propietarios.
+Proyecto fan no oficial, sin relación con Bandai Namco. Las imágenes de las cartas se enlazan desde MetaAlysion, digimoncard.io y simbozz.gg, y pertenecen a sus propietarios. Las portadas de los sobres BD-01 a BD-04 (`assets/packs/`) son recortes de una imagen promocional publicada por simbozz.gg.

@@ -123,17 +123,35 @@
   const packByCode = new Map(DB.packs.map((p) => [p.code, p]));
   const KIND_ES = { booster: "Sobre", starter: "Mazo de inicio", entry: "Mazo de entrada" };
   const ALYSION_STARTERS = { SD01: "Mazo de inicio de ALYSION SD-01 (Gemmon)", SD02: "Mazo de inicio de ALYSION SD-02 (Yukinamon)" };
+  // Portada del sobre: arte real para BD-01..04; para mazos ST/EN, su carta de portada (el Digimon de más nivel).
+  const PACK_ART = { "BD-01": "assets/packs/BD-01.webp", "BD-02": "assets/packs/BD-02.webp", "BD-03": "assets/packs/BD-03.webp", "BD-04": "assets/packs/BD-04.webp" };
+  function packCover(p) {
+    let best = null;
+    for (const id of p.cards) {
+      const c = cardById.get(id);
+      if (c && c.type === "Digimon" && (!best || (c.level || 0) > (best.level || 0))) best = c;
+    }
+    return best ? best.id : p.cards[0];
+  }
+  function packArt(p, cls) {
+    const alt = `${p.code} · ${p.name}`;
+    const inner = PACK_ART[p.code]
+      ? h("img", { src: PACK_ART[p.code], alt, loading: "lazy", decoding: "async" })
+      : cardImg(packCover(p), alt);
+    return h("span", { class: `packart ${cls || ""}${PACK_ART[p.code] ? "" : " cardcover"}`, title: alt }, inner);
+  }
   function whereToGet(c) {
     const items = (c.packs || []).map((code) => {
       const p = packByCode.get(code);
       if (!p) return h("li", null, code);
+      const art = h("a", { href: `#/sobres/${encodeURIComponent(code)}`, onclick: () => modal.close(), tabindex: "-1", "aria-hidden": "true" }, packArt(p, "thumb"));
       const link = h("a", { href: `#/sobres/${encodeURIComponent(code)}`, onclick: () => modal.close() }, `${KIND_ES[p.kind] || "Sobre"} ${code} · ${p.name}`);
-      if (p.kind !== "booster") return h("li", null, link, h("div", { class: "small muted" }, "Viene fija en ese mazo; no sale en los sobres."));
+      if (p.kind !== "booster") return h("li", { class: "packli" }, art, h("div", null, link, h("div", { class: "small muted" }, "Viene fija en ese mazo; no sale en los sobres.")));
       const rate = p.rates.find((r) => r.rarity === c.rarity);
       const pct = rate ? parseFloat(rate.perCardPack) : NaN;
-      return h("li", null, link,
+      return h("li", { class: "packli" }, art, h("div", null, link,
         h("div", { class: "small muted" }, `${RARITY_ES[c.rarity] || c.rarity || "Rareza desconocida"}`,
-          Number.isFinite(pct) && pct > 0 ? ` · ${rate.perCardPack} por sobre (≈ 1 de cada ${Math.round(100 / pct)} sobres)` : ""));
+          Number.isFinite(pct) && pct > 0 ? ` · ${rate.perCardPack} por sobre (≈ 1 de cada ${Math.round(100 / pct)} sobres)` : "")));
     });
     const set = c.id.split("-")[0];
     if (!items.length) {
@@ -467,8 +485,9 @@
       const highValue = metaCards.filter(([id]) => ["Rare", "Super Rare", "Secret Rare"].includes((cardById.get(id) || {}).rarity));
       const archs = meta.archetypes.filter((a) => a.packs.includes(p.code)).sort((x, y) => y.score - x.score);
       return h("section", { class: "panel", id: p.code },
-        h("div", { class: "row" }, h("h2", { style: "margin:0" }, `${p.code} · ${p.name}`), h("span", { class: "spacer" }), h("span", { class: "pill" }, `${p.cards.length} cartas`)),
-        PACK_ES[p.code] || p.description ? h("p", { class: "muted", style: "margin-top:8px" }, PACK_ES[p.code] || p.description) : null,
+        h("div", { class: "packhead" }, packArt(p, "big"), h("div", null,
+          h("div", { class: "row" }, h("h2", { style: "margin:0" }, `${p.code} · ${p.name}`), h("span", { class: "spacer" }), h("span", { class: "pill" }, `${p.cards.length} cartas`)),
+          PACK_ES[p.code] || p.description ? h("p", { class: "muted", style: "margin-top:8px" }, PACK_ES[p.code] || p.description) : null)),
         archs.length ? h("p", { class: "small" }, "Mazos que lo necesitan: ", archs.map((a) => h("a", { class: "pill", href: `#/mazo/${a.id}`, style: "margin:2px" }, tierBadge(a.tier), a.name))) : null,
         p.rates.length ? h("div", { class: "tablewrap", style: "margin:12px 0" }, h("table", null,
           h("thead", null, h("tr", null, ["Rareza", "Cartas", "Por hueco", "Carta concreta / hueco", "Carta concreta / sobre"].map((t) => h("th", null, t)))),

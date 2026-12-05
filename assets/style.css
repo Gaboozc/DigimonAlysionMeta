@@ -266,3 +266,16 @@ ul.clean li { margin-bottom: 4px; }
 .effect.where li { margin-bottom: 6px; }
 .effect.where a { font-weight: 700; }
 #app section.panel[id] { scroll-margin-top: 80px; }
+/* Portadas de sobre */
+.packart { display: block; flex: none; border-radius: 8px; overflow: hidden; background: #0b1020; box-shadow: 0 2px 8px rgba(0,0,0,.4); }
+.packart img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.packart .fallback { width: 100%; height: 100%; }
+.packart.thumb { width: 46px; height: 92px; border-radius: 5px; }
+.packart.big { width: 110px; height: 220px; }
+.effect.where .packli { display: flex; gap: 10px; align-items: center; }
+.packhead { display: flex; gap: 14px; align-items: flex-start; }
+.packhead > div { flex: 1; min-width: 0; }
+@media (max-width: 560px) { .packart.big { width: 80px; height: 160px; } }
+.packart.thumb.cardcover { height: 64px; }
+.packart.big.cardcover { height: 154px; }
+@media (max-width: 560px) { .packart.big.cardcover { height: 112px; } }
