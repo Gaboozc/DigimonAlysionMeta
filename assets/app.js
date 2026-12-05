@@ -119,6 +119,32 @@
   }
   const cssColor = (c) => `var(--${String(c).toLowerCase()})`;
 
+  // ---------- dónde conseguir una carta ----------
+  const packByCode = new Map(DB.packs.map((p) => [p.code, p]));
+  const KIND_ES = { booster: "Sobre", starter: "Mazo de inicio", entry: "Mazo de entrada" };
+  const ALYSION_STARTERS = { SD01: "Mazo de inicio de ALYSION SD-01 (Gemmon)", SD02: "Mazo de inicio de ALYSION SD-02 (Yukinamon)" };
+  function whereToGet(c) {
+    const items = (c.packs || []).map((code) => {
+      const p = packByCode.get(code);
+      if (!p) return h("li", null, code);
+      const link = h("a", { href: `#/sobres/${encodeURIComponent(code)}`, onclick: () => modal.close() }, `${KIND_ES[p.kind] || "Sobre"} ${code} · ${p.name}`);
+      if (p.kind !== "booster") return h("li", null, link, h("div", { class: "small muted" }, "Viene fija en ese mazo; no sale en los sobres."));
+      const rate = p.rates.find((r) => r.rarity === c.rarity);
+      const pct = rate ? parseFloat(rate.perCardPack) : NaN;
+      return h("li", null, link,
+        h("div", { class: "small muted" }, `${RARITY_ES[c.rarity] || c.rarity || "Rareza desconocida"}`,
+          Number.isFinite(pct) && pct > 0 ? ` · ${rate.perCardPack} por sobre (≈ 1 de cada ${Math.round(100 / pct)} sobres)` : ""));
+    });
+    const set = c.id.split("-")[0];
+    if (!items.length) {
+      items.push(h("li", null, ALYSION_STARTERS[set] ? `${ALYSION_STARTERS[set]}. No sale en los sobres.`
+        : set === "P" ? "Carta promocional: no sale en los sobres BD-01 a BD-04." : "No aparece en ningún sobre ni mazo de inicio registrado."));
+    }
+    return h("div", { class: "effect where" }, h("h4", null, "Dónde conseguirla"),
+      h("ul", { class: "clean" }, items),
+      c.craft ? h("p", { class: "small muted", style: "margin:6px 0 0" }, `También puedes crearla por ${fmt(c.craft)} CP.`) : null);
+  }
+
   // ---------- modal de carta ----------
   function openCard(id) {
     const c = cardById.get(id);
@@ -139,10 +165,11 @@
     modal.append(h("div", { class: "modal", style: "position:relative" }, close,
       h("div", null, cardImg(id, c.name), c.altArt ? h("p", { class: "small faint", style: "margin-top:8px" }, "También disponible en arte alternativo premium.") : null),
       h("div", null,
-        h("p", { class: "muted small", style: "margin:0" }, `${c.id} · ${(c.packs || []).join(", ") || "Sin sobre"}`),
+        h("p", { class: "muted small", style: "margin:0" }, `${c.id}${(c.packs || []).length ? " · " + c.packs.join(", ") : ""}`),
         h("h2", { style: "margin:.2em 0 .3em" }, c.name),
         h("div", { class: "row" }, dots(c.colors), c.colors.map((x) => COLOR_ES[x] || x).join(" / "), c.traits.map((t) => h("span", { class: "pill" }, t))),
         h("div", { class: "kv" }, kv.map(([k, v]) => h("div", null, h("span", null, k), h("b", null, v)))),
+        whereToGet(c),
         Object.keys(c.effects).length ? Object.entries(c.effects).map(([t, p]) => effectBlock(t, p))
           : h("div", { class: "effect" }, h("h4", null, "Efecto"), h("p", { class: "muted" }, "Sin efecto (carta vanilla).")),
         u ? h("div", { class: "effect" }, h("h4", null, "Uso en el meta"),
@@ -499,8 +526,16 @@
     const route = location.hash.split("/").slice(0, 2).join("/");
     if (modal.open) modal.close();
     render();
-    if (route !== lastRoute) window.scrollTo(0, 0);
+    const [name, arg] = location.hash.replace(/^#\/?/, "").split("/");
+    const target = name === "sobres" && arg && document.getElementById(decodeURIComponent(arg));
+    if (target) target.scrollIntoView({ block: "start" });
+    else if (route !== lastRoute) window.scrollTo(0, 0);
     lastRoute = route;
   });
   render();
+  { // enlace directo a un sobre al cargar la página
+    const [name, arg] = location.hash.replace(/^#\/?/, "").split("/");
+    const target = name === "sobres" && arg && document.getElementById(decodeURIComponent(arg));
+    if (target) target.scrollIntoView({ block: "start" });
+  }
 })();

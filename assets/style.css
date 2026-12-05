@@ -261,3 +261,8 @@ ul.clean li { margin-bottom: 4px; }
   .filters .wide { grid-column: auto; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+.effect.where { border-color: rgba(245, 165, 36, .45); }
+.effect.where li { margin-bottom: 6px; }
+.effect.where a { font-weight: 700; }
+#app section.panel[id] { scroll-margin-top: 80px; }
