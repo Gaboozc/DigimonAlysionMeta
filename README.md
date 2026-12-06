@@ -8,6 +8,7 @@ Web estática para seguir el meta de **Digimon Alysion** (el juego de cartas dig
 - **Mazos**: 29 arquetipos con plan de juego, puntos fuertes y débiles, cartas clave, sobres prioritarios, códigos de mazo y listas completas (curva, colores, coste en CP).
 - **Cartas**: base de datos de las 655 cartas, con búsqueda por texto de efecto y filtros por color, tipo, nivel, rareza, set y sobre.
 - **Sobres**: probabilidades de cada sobre BD-01 a BD-04, qué mazos necesitan cada uno y qué cartas del meta contiene.
+- **Tienda**: qué vende la tienda del juego (mazos ST/EN por 250 DigiGems, las 27 cartas promo por monedas y las cartas restringidas), con su tier y misión de desbloqueo.
 - **Guía**: construcción de mazos, costes de creación (CP), consejos F2P y metodología.
 
 ## Uso
@@ -25,7 +26,7 @@ Funciona igual en GitHub Pages (Settings → Pages → rama y carpeta raíz).
 | Ruta | Contenido |
 | --- | --- |
 | `index.html`, `assets/` | La web (HTML, CSS y JS sin dependencias). |
-| `data/meta.json` | **Editado a mano.** Fuentes, tiers por fuente, arquetipos, torneos y reglas. |
+| `data/meta.json` | **Editado a mano.** Fuentes, tiers por fuente, arquetipos, torneos, reglas y Tienda (`shop`). |
 | `data/cards.json`, `packs.json`, `decks.json` | Generados a partir de las fuentes. |
 | `data/bundle.js` | Todo lo anterior en un solo archivo que carga la web. |
 | `scripts/` | Descarga y procesado de datos. |

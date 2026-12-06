@@ -140,13 +140,16 @@
       : cardImg(packCover(p), alt);
     return h("span", { class: `packart ${cls || ""}${PACK_ART[p.code] ? "" : " cardcover"}`, title: alt }, inner);
   }
+  const SHOP = meta.shop || {};
+  const shopTag = () => h("span", { class: "shoptag" }, "Tienda");
   function whereToGet(c) {
     const items = (c.packs || []).map((code) => {
       const p = packByCode.get(code);
       if (!p) return h("li", null, code);
       const art = h("a", { href: `#/sobres/${encodeURIComponent(code)}`, onclick: () => modal.close(), tabindex: "-1", "aria-hidden": "true" }, packArt(p, "thumb"));
       const link = h("a", { href: `#/sobres/${encodeURIComponent(code)}`, onclick: () => modal.close() }, `${KIND_ES[p.kind] || "Sobre"} ${code} · ${p.name}`);
-      if (p.kind !== "booster") return h("li", { class: "packli" }, art, h("div", null, link, h("div", { class: "small muted" }, "Viene fija en ese mazo; no sale en los sobres.")));
+      if (p.kind !== "booster") return h("li", { class: "packli" }, art, h("div", null, shopTag(), link,
+        h("div", { class: "small muted" }, `Se compra en la Tienda: llave del mazo por ${SHOP.deckPrice || "250 DigiGems"}; recibes el mazo al completar su misión.${p.kind === "starter" ? " No sale en los sobres." : ""}`)));
       const rate = p.rates.find((r) => r.rarity === c.rarity);
       const pct = rate ? parseFloat(rate.perCardPack) : NaN;
       return h("li", { class: "packli" }, art, h("div", null, link,
@@ -154,9 +157,21 @@
           Number.isFinite(pct) && pct > 0 ? ` · ${rate.perCardPack} por sobre (≈ 1 de cada ${Math.round(100 / pct)} sobres)` : "")));
     });
     const set = c.id.split("-")[0];
+    const shopLink = (text) => h("a", { href: "#/tienda", onclick: () => modal.close() }, text);
+    const shopIcon = () => h("a", { href: "#/tienda", onclick: () => modal.close(), tabindex: "-1", "aria-hidden": "true" }, h("span", { class: "packart thumb shopicon" }, "🛒"));
+    if (set === "P") {
+      const also = (SHOP.promoAlsoIn || {})[c.id];
+      items.push(h("li", { class: "packli" }, shopIcon(), h("div", null, shopTag(), shopLink("Carta promo de la Tienda"),
+        h("div", { class: "small muted" }, `Se compra con monedas (${SHOP.promoPrice || "desde 500 monedas por copia"}). No sale en sobres ni se puede crear con CP.`,
+          also ? ` También viene en el mazo de entrada ${also}.` : ""))));
+    }
+    if ((SHOP.restricted || []).includes(c.id)) {
+      items.push(h("li", { class: "packli" }, shopIcon(), h("div", null, shopTag(), shopLink("También a la venta en la Tienda"),
+        h("div", { class: "small muted" }, SHOP.restrictedNote || "Carta restringida: 1 copia por cuenta, por monedas."))));
+    }
     if (!items.length) {
-      items.push(h("li", null, ALYSION_STARTERS[set] ? `${ALYSION_STARTERS[set]}. No sale en los sobres.`
-        : set === "P" ? "Carta promocional: no sale en los sobres BD-01 a BD-04." : "No aparece en ningún sobre ni mazo de inicio registrado."));
+      items.push(h("li", null, ALYSION_STARTERS[set] ? `${ALYSION_STARTERS[set]}: se consigue gratis en el Modo Historia. No sale en los sobres.`
+        : "No aparece en ningún sobre ni mazo de inicio registrado."));
     }
     return h("div", { class: "effect where" }, h("h4", null, "Dónde conseguirla"),
       h("ul", { class: "clean" }, items),
@@ -559,6 +574,42 @@
     ];
   }
 
+  // ---------- vista: Tienda ----------
+  function viewShop() {
+    const starters = DB.packs.filter((p) => p.kind === "starter");
+    const promos = DB.cards.filter((c) => c.id.startsWith("P-")).map((c) => c.id);
+    const deckRow = (code, name, extra, tier) => {
+      const p = packByCode.get(code);
+      return h("div", { class: "shopdeck" },
+        p ? h("a", { href: `#/sobres/${encodeURIComponent(code)}`, "aria-hidden": "true", tabindex: "-1" }, packArt(p, "thumb")) : h("span", { class: "packart thumb shopicon" }, "🃏"),
+        h("div", null,
+          h("div", { class: "row", style: "gap:6px" }, tier ? tierBadge(tier) : null,
+            p ? h("a", { href: `#/sobres/${encodeURIComponent(code)}` }, h("b", null, `${code} · ${name}`)) : h("b", null, `${code} · ${name}`)),
+          h("div", { class: "small muted" }, extra)));
+    };
+    return [
+      h("h1", null, "Tienda"),
+      h("p", { class: "muted" }, SHOP.where || ""),
+      h("div", { class: "panel" }, h("h3", null, "Qué se puede comprar"), h("ul", { class: "clean" }, (SHOP.sells || []).map((t) => h("li", null, t)))),
+      h("h2", null, `Mazos de inicio (ST) · ${SHOP.deckPrice || "250 DigiGems"} cada uno`),
+      h("p", { class: "muted" }, SHOP.deckHow || ""),
+      h("div", { class: "grid cols-3" }, starters.map((p) => deckRow(p.code, p.name, `${p.cards.length} cartas distintas · cartas exclusivas (no salen en sobres)`, (SHOP.starterTiers || {})[p.code]))),
+      h("h2", null, `Mazos de entrada (EN) · ${SHOP.deckPrice || "250 DigiGems"} cada uno`),
+      h("p", { class: "muted" }, SHOP.entryNote || ""),
+      h("div", { class: "grid cols-3" }, (SHOP.entryDecks || []).map((d) => deckRow(d.code, d.name, `Misión para desbloquearlo: ${d.mission}`, d.tier))),
+      h("p", { class: "small faint" }, "Tier de los mazos ST y EN según Game8. ", SHOP.storyDecks || ""),
+      h("h2", null, `Cartas promo · ${SHOP.promoPrice || "desde 500 monedas por copia"}`),
+      h("p", { class: "muted" }, "Solo se consiguen en la Tienda, con monedas: no salen en sobres ni se pueden crear con CP. ★ = número de listas del meta que la usan."),
+      h("div", { class: "cardgrid small" }, promos.map((id) => cardTile(id, { badge: DB.usage[id] ? `★ ${DB.usage[id].decks}` : null, caption: id }))),
+      (SHOP.restricted || []).length ? [
+        h("h2", null, "Cartas restringidas"),
+        h("p", { class: "muted" }, SHOP.restrictedNote || ""),
+        h("div", { class: "cardgrid small" }, SHOP.restricted.map((id) => cardTile(id, { caption: id })))] : null,
+      h("p", { class: "small faint", style: "margin-top:18px" }, `Datos de la Tienda actualizados el ${SHOP.updated || "—"}. Fuentes: `,
+        (SHOP.sources || []).map((src, i) => [i ? " · " : "", h("a", { href: src.url, target: "_blank", rel: "noopener" }, src.name)])),
+    ];
+  }
+
   // ---------- vista: Guía ----------
   function viewGuide() {
     const r = meta.rules;
@@ -584,7 +635,7 @@
   }
 
   // ---------- enrutador ----------
-  const routes = { meta: viewMeta, mazos: viewDecks, mazo: viewDeck, lista: viewCommunityDeck, cartas: viewCards, sobres: viewPacks, guia: viewGuide };
+  const routes = { meta: viewMeta, mazos: viewDecks, mazo: viewDeck, lista: viewCommunityDeck, cartas: viewCards, sobres: viewPacks, tienda: viewShop, guia: viewGuide };
   function render() {
     const [name, arg] = location.hash.replace(/^#\/?/, "").split("/");
     const view = routes[name] || viewMeta;

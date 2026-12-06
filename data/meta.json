@@ -1357,7 +1357,7 @@
       "Secret Rare": 2400
     },
     "dismantle": "Solo se obtienen CP al desmontar a partir de la 5ª copia de una carta (bloqueo de playset).",
-    "starters": "Los mazos de inicio (ST) y de entrada (EN) se desbloquean con llaves de Deck Mission o 250 DigiGems; sus cartas no salen en sobres.",
+    "starters": "Los mazos de inicio (ST) y de entrada (EN) se compran en la Tienda: una llave de misiones por 250 DigiGems; al completar su misión recibes el mazo. Las cartas de los ST no salen en sobres.",
     "f2p": [
       "WarGreymon BT4-048 se regala en el bonus de login (día 4): el mejor mazo top para F2P.",
       "Omnimon BT1-084 y MetalGarurumon BT1-044 vienen del pre-registro.",
@@ -1366,5 +1366,116 @@
       "Concentra tus aperturas en un solo sobre para llegar antes a la 5ª copia y generar CP.",
       "Comprar un Starter Deck físico ST-25/ST-26 da un ticket BD-04 en la app."
     ]
+  },
+  "shop": {
+    "updated": "2026-12-06",
+    "sources": [
+      {
+        "name": "Game8 · Shop Guide",
+        "url": "https://game8.co/games/Digimon-Alysion/archives/632354"
+      },
+      {
+        "name": "Game8 · Best Things to Spend Coins and DigiGems On",
+        "url": "https://game8.co/games/Digimon-Alysion/archives/642519"
+      },
+      {
+        "name": "Game8 · How to Buy Starter and Entry Decks",
+        "url": "https://game8.co/games/Digimon-Alysion/archives/638681"
+      },
+      {
+        "name": "Game8 · Card Banlist",
+        "url": "https://game8.co/games/Digimon-Alysion/archives/638252"
+      },
+      {
+        "name": "MetaAlysion (cartas marcadas como «Shop card»)",
+        "url": "https://metaalysion.com"
+      }
+    ],
+    "where": "Botón Tienda (Shop), abajo a la derecha de la pantalla de inicio. Las categorías están en las pestañas de la izquierda.",
+    "sells": [
+      "Mazos de inicio (ST) y de entrada (EN), como llaves de misiones de mazo: 250 DigiGems cada uno.",
+      "Cartas promo (P-001 a P-027): se pagan con monedas, desde 500 por copia. No salen en sobres ni se pueden crear con CP.",
+      "Cartas restringidas: 1 copia por cuenta, por monedas (es el máximo que se puede llevar en un mazo).",
+      "Pase de batalla premium: 750 DigiGems, o 1.700 DigiGems con 20.000 de EXP del pase y 1 Upgrade Chip.",
+      "Fundas (sleeves) y paquetes de DigiGems."
+    ],
+    "deckPrice": "250 DigiGems",
+    "deckHow": "Compra la llave en Tienda → Deck Missions Unlock Key. Luego ve a Misiones diarias → Deck Mission, completa la misión del mazo (vale cualquier modo, incluido Entrenamiento) y reclámalo.",
+    "starterTiers": {
+      "ST-01": "S",
+      "ST-05": "S",
+      "ST-04": "A",
+      "ST-06": "A",
+      "ST-02": "B",
+      "ST-03": "B"
+    },
+    "entryDecks": [
+      {
+        "code": "EN-01",
+        "name": "Gallantmon",
+        "mission": "Participar en 1 combate",
+        "tier": "B"
+      },
+      {
+        "code": "EN-02",
+        "name": "Biyomon",
+        "mission": "Eclosionar 1 Digi-Huevo",
+        "tier": "B"
+      },
+      {
+        "code": "EN-03",
+        "name": "UlforceVeedramon",
+        "mission": "Robar 1 carta",
+        "tier": "A"
+      },
+      {
+        "code": "EN-04",
+        "name": "Imperialdramon",
+        "mission": "Cambiar la mano inicial (mulligan)",
+        "tier": "A"
+      },
+      {
+        "code": "EN-05",
+        "name": "Gomamon",
+        "mission": "Quedarte la mano inicial",
+        "tier": "B"
+      },
+      {
+        "code": "EN-06",
+        "name": "ShineGreymon",
+        "mission": "Participar en 1 combate",
+        "tier": "S"
+      },
+      {
+        "code": "EN-07",
+        "name": "Palmon",
+        "mission": "Robar 1 carta",
+        "tier": "A"
+      },
+      {
+        "code": "EN-08",
+        "name": "Devimon & Myotismon",
+        "mission": "Digievolucionar 1 Digimon",
+        "tier": "B"
+      },
+      {
+        "code": "EN-09",
+        "name": "Diaboromon",
+        "mission": "Pagar 1 o más de memoria",
+        "tier": "B"
+      }
+    ],
+    "entryNote": "Los mazos de entrada no traen cartas exclusivas (salvo algunas promo): sirven como base para arquetipos. Solo tenemos la lista completa de EN-01 y EN-03.",
+    "promoPrice": "desde 500 monedas por copia",
+    "promoAlsoIn": {
+      "P-010": "EN-06",
+      "P-016": "EN-09"
+    },
+    "restricted": [
+      "BT2-047",
+      "BT3-103"
+    ],
+    "restrictedNote": "Carta restringida (máx. 1 copia por mazo). La Tienda vende 1 copia por cuenta, por monedas.",
+    "storyDecks": "SD-01 (Gemmon) y SD-02 (Renamon/Yukinamon) se consiguen gratis en el Modo Historia."
   }
 }

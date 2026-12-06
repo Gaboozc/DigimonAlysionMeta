@@ -287,3 +287,9 @@ ul.clean li { margin-bottom: 4px; }
 .modalnav .navcount { min-width: 56px; text-align: center; font-variant-numeric: tabular-nums; }
 .modal .fallback, .modal img { touch-action: pan-y; }
 @media (max-width: 720px) { .modalnav .btn { padding: 9px 14px; } }
+/* Tienda */
+.shoptag { display: inline-block; margin-right: 6px; padding: 0 7px; border-radius: 5px; background: #2fbf71; color: #08140d; font-size: .7rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; vertical-align: 2px; }
+.packart.shopicon { display: grid; place-items: center; height: 64px; font-size: 1.5rem; background: linear-gradient(160deg, #1f3a2b, #0b1020); }
+.shopdeck { display: flex; gap: 12px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
+.shopdeck .packart.thumb { width: 46px; height: 64px; }
+.shopdeck .packart.thumb:not(.cardcover):not(.shopicon) { height: 92px; }
