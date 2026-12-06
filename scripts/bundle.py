@@ -13,6 +13,37 @@ load = lambda n: json.load(open(os.path.join(D, n), encoding="utf-8"))
 cards, packs, decks, meta = load("cards.json"), load("packs.json"), load("decks.json"), load("meta.json")
 byId = {c["id"]: c for c in cards}
 
+# Mazos de entrada (EN) con lista en meta.json (shop.entryDecks[].list): sustituyen a los de packs.json,
+# que para EN-01/EN-03 traían los mazos físicos ST-7/ST-8, no los del juego.
+packByCode = {p["code"]: p for p in packs}
+for d in meta.get("shop", {}).get("entryDecks", []):
+    lst = d.get("list")
+    if not lst:
+        continue
+    code, rows = d["code"], lst["main"] + lst["eggs"]
+    bad = [cid for cid, _ in rows if cid not in byId]
+    if bad:
+        print(f"{code}: cartas que no están en la base: {bad}")
+    ids = list(dict.fromkeys(cid for cid, _ in rows if cid in byId))
+    old = packByCode.get(code)
+    for c in cards:
+        if code in c.get("packs", []):
+            c["packs"] = [x for x in c["packs"] if x != code]
+    for cid in ids:
+        byId[cid].setdefault("packs", [])
+        if code not in byId[cid]["packs"]:
+            byId[cid]["packs"].append(code)
+    pack = {"code": code, "name": d["name"], "kind": "entry", "description": old["description"] if old else "",
+            "info": old["info"] if old else "", "rates": [], "cards": ids,
+            "list": [{"id": cid, "qty": q} for cid, q in rows], "source": d.get("source", "")}
+    if old:
+        packs[packs.index(old)] = pack
+    else:
+        packs.append(pack)
+    packByCode[code] = pack
+    print(f"{code}: {sum(q for _, q in lst['main'])} + {sum(q for _, q in lst['eggs'])} huevos, {len(ids)} cartas distintas")
+packs.sort(key=lambda p: (["booster", "starter", "entry"].index(p["kind"]), p["code"]))
+
 # Sobres prioritarios de cada arquetipo: los que contienen sus cartas clave,
 # ordenados por el valor en CP de esas cartas (lo más caro de conseguir primero).
 for a in meta["archetypes"]:

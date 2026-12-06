@@ -1414,25 +1414,382 @@
         "code": "EN-01",
         "name": "Gallantmon",
         "mission": "Participar en 1 combate",
-        "tier": "B"
+        "tier": "B",
+        "list": {
+          "main": [
+            [
+              "ST1-03",
+              4
+            ],
+            [
+              "BT1-010",
+              2
+            ],
+            [
+              "BT1-012",
+              2
+            ],
+            [
+              "BT1-019",
+              2
+            ],
+            [
+              "BT2-020",
+              2
+            ],
+            [
+              "BT4-012",
+              3
+            ],
+            [
+              "ST1-07",
+              2
+            ],
+            [
+              "BT1-020",
+              2
+            ],
+            [
+              "BT2-013",
+              4
+            ],
+            [
+              "BT2-009",
+              4
+            ],
+            [
+              "BT2-016",
+              2
+            ],
+            [
+              "BT1-009",
+              2
+            ],
+            [
+              "ST1-10",
+              2
+            ],
+            [
+              "BT2-092",
+              2
+            ],
+            [
+              "ST1-13",
+              1
+            ],
+            [
+              "BT2-093",
+              2
+            ],
+            [
+              "BT2-084",
+              2
+            ],
+            [
+              "BT1-085",
+              2
+            ],
+            [
+              "ST1-12",
+              2
+            ],
+            [
+              "BT4-019",
+              2
+            ],
+            [
+              "BT4-015",
+              2
+            ],
+            [
+              "BT2-017",
+              2
+            ]
+          ],
+          "eggs": [
+            [
+              "BT2-001",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/641847"
       },
       {
         "code": "EN-02",
         "name": "Biyomon",
         "mission": "Eclosionar 1 Digi-Huevo",
-        "tier": "B"
+        "tier": "B",
+        "list": {
+          "main": [
+            [
+              "ST1-05",
+              2
+            ],
+            [
+              "BT1-017",
+              4
+            ],
+            [
+              "BT2-012",
+              4
+            ],
+            [
+              "P-002",
+              4
+            ],
+            [
+              "ST1-02",
+              4
+            ],
+            [
+              "BT2-010",
+              2
+            ],
+            [
+              "BT1-012",
+              4
+            ],
+            [
+              "BT1-022",
+              2
+            ],
+            [
+              "BT2-015",
+              3
+            ],
+            [
+              "ST1-08",
+              3
+            ],
+            [
+              "BT1-014",
+              2
+            ],
+            [
+              "BT1-094",
+              2
+            ],
+            [
+              "BT2-019",
+              2
+            ],
+            [
+              "ST1-10",
+              4
+            ],
+            [
+              "ST1-13",
+              2
+            ],
+            [
+              "BT2-084",
+              4
+            ],
+            [
+              "BT1-085",
+              2
+            ]
+          ],
+          "eggs": [
+            [
+              "BT1-001",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/642550"
       },
       {
         "code": "EN-03",
         "name": "UlforceVeedramon",
         "mission": "Robar 1 carta",
-        "tier": "A"
+        "tier": "A",
+        "list": {
+          "main": [
+            [
+              "BT2-028",
+              4
+            ],
+            [
+              "BT3-028",
+              2
+            ],
+            [
+              "BT1-028",
+              2
+            ],
+            [
+              "BT1-029",
+              4
+            ],
+            [
+              "BT4-025",
+              2
+            ],
+            [
+              "BT4-032",
+              2
+            ],
+            [
+              "BT1-086",
+              2
+            ],
+            [
+              "BT2-086",
+              4
+            ],
+            [
+              "P-012",
+              4
+            ],
+            [
+              "BT2-096",
+              2
+            ],
+            [
+              "BT2-032",
+              2
+            ],
+            [
+              "BT1-098",
+              2
+            ],
+            [
+              "BT2-026",
+              4
+            ],
+            [
+              "P-011",
+              4
+            ],
+            [
+              "BT3-021",
+              2
+            ],
+            [
+              "BT2-021",
+              4
+            ],
+            [
+              "BT4-033",
+              4
+            ]
+          ],
+          "eggs": [
+            [
+              "BT2-002",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/641441"
       },
       {
         "code": "EN-04",
         "name": "Imperialdramon",
         "mission": "Cambiar la mano inicial (mulligan)",
-        "tier": "A"
+        "tier": "A",
+        "list": {
+          "main": [
+            [
+              "BT1-027",
+              2
+            ],
+            [
+              "BT3-093",
+              2
+            ],
+            [
+              "BT3-100",
+              2
+            ],
+            [
+              "BT3-055",
+              2
+            ],
+            [
+              "BT1-028",
+              2
+            ],
+            [
+              "BT3-025",
+              2
+            ],
+            [
+              "BT1-032",
+              2
+            ],
+            [
+              "BT1-029",
+              2
+            ],
+            [
+              "BT1-036",
+              2
+            ],
+            [
+              "BT1-037",
+              2
+            ],
+            [
+              "BT3-031",
+              2
+            ],
+            [
+              "BT1-035",
+              2
+            ],
+            [
+              "BT3-027",
+              2
+            ],
+            [
+              "BT3-020",
+              2
+            ],
+            [
+              "BT3-104",
+              3
+            ],
+            [
+              "BT2-049",
+              2
+            ],
+            [
+              "BT2-026",
+              4
+            ],
+            [
+              "BT3-021",
+              2
+            ],
+            [
+              "BT2-021",
+              4
+            ],
+            [
+              "ST2-08",
+              2
+            ],
+            [
+              "BT3-047",
+              3
+            ],
+            [
+              "BT2-027",
+              2
+            ]
+          ],
+          "eggs": [
+            [
+              "BT2-002",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/641938",
+        "listNote": "Game8 no indica las copias de Veemon BT2-021; se ponen 4 según su texto, con lo que salen 50. El texto nombra los Digi-Huevos como BT3-002 y la lista como BT2-002 (las dos son DemiVeemon)."
       },
       {
         "code": "EN-05",
@@ -1465,7 +1822,7 @@
         "tier": "B"
       }
     ],
-    "entryNote": "Los mazos de entrada no traen cartas exclusivas (salvo algunas promo): sirven como base para arquetipos. Solo tenemos la lista completa de EN-01 y EN-03.",
+    "entryNote": "Los mazos de entrada se construyen con cartas de los sobres, de los mazos de inicio y algunas promo. Listas de EN-01 a EN-04 según Game8; de EN-05 a EN-09 aún no hay una lista completa en fuentes accesibles.",
     "promoPrice": "desde 500 monedas por copia",
     "promoAlsoIn": {
       "P-010": "EN-06",

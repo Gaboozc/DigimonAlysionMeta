@@ -148,7 +148,8 @@
       if (!p) return h("li", null, code);
       const art = h("a", { href: `#/sobres/${encodeURIComponent(code)}`, onclick: () => modal.close(), tabindex: "-1", "aria-hidden": "true" }, packArt(p, "thumb"));
       const link = h("a", { href: `#/sobres/${encodeURIComponent(code)}`, onclick: () => modal.close() }, `${KIND_ES[p.kind] || "Sobre"} ${code} · ${p.name}`);
-      if (p.kind !== "booster") return h("li", { class: "packli" }, art, h("div", null, shopTag(), link,
+      const inList = p.list ? p.list.find((l) => l.id === c.id) : null;
+      if (p.kind !== "booster") return h("li", { class: "packli" }, art, h("div", null, shopTag(), link, inList ? h("span", { class: "small muted" }, ` · ×${inList.qty} en el mazo`) : null,
         h("div", { class: "small muted" }, `Se compra en la Tienda: llave del mazo por ${SHOP.deckPrice || "250 DigiGems"}; recibes el mazo al completar su misión.${p.kind === "starter" ? " No sale en los sobres." : ""}`)));
       const rate = p.rates.find((r) => r.rarity === c.rarity);
       const pct = rate ? parseFloat(rate.perCardPack) : NaN;
@@ -542,6 +543,12 @@
     ];
   }
 
+  // "50 + 4 Digi-Huevos" para una lista con copias.
+  function listCount(list) {
+    let main = 0, eggs = 0;
+    for (const l of list) ((cardById.get(l.id) || {}).type === "Digi-Egg" ? (eggs += l.qty) : (main += l.qty));
+    return eggs ? `${main} + ${eggs} Digi-Huevos` : `${main} cartas`;
+  }
   // ---------- vista: Sobres ----------
   function viewPacks() {
     const boosters = DB.packs.filter((p) => p.kind === "booster");
@@ -553,7 +560,7 @@
       const archs = meta.archetypes.filter((a) => a.packs.includes(p.code)).sort((x, y) => y.score - x.score);
       return h("section", { class: "panel", id: p.code },
         h("div", { class: "packhead" }, packArt(p, "big"), h("div", null,
-          h("div", { class: "row" }, h("h2", { style: "margin:0" }, `${p.code} · ${p.name}`), h("span", { class: "spacer" }), h("span", { class: "pill" }, `${p.cards.length} cartas`)),
+          h("div", { class: "row" }, h("h2", { style: "margin:0" }, `${p.code} · ${p.name}`), h("span", { class: "spacer" }), h("span", { class: "pill" }, p.list ? listCount(p.list) : `${p.cards.length} cartas`)),
           PACK_ES[p.code] || p.description ? h("p", { class: "muted", style: "margin-top:8px" }, PACK_ES[p.code] || p.description) : null)),
         archs.length ? h("p", { class: "small" }, "Mazos que lo necesitan: ", archs.map((a) => h("a", { class: "pill", href: `#/mazo/${a.id}`, style: "margin:2px" }, tierBadge(a.tier), a.name))) : null,
         p.rates.length ? h("div", { class: "tablewrap", style: "margin:12px 0" }, h("table", null,
@@ -561,8 +568,9 @@
           h("tbody", null, p.rates.map((r) => h("tr", null, h("td", null, RARITY_ES[r.rarity] || r.rarity), h("td", null, r.count), h("td", null, r.slot), h("td", null, r.perCardSlot), h("td", null, r.perCardPack)))))) : null,
         highValue.length ? [h("div", { class: "group-title" }, `Raras, SR y SEC del meta (${highValue.length})`),
           h("div", { class: "cardgrid small" }, highValue.map(([id, u]) => cardTile(id, { badge: `${u.decks}`, caption: RARITY_SHORT[cardById.get(id).rarity] })))] : null,
-        h("details", { style: "margin-top:10px" }, h("summary", { class: "muted", style: "cursor:pointer" }, `Ver las ${p.cards.length} cartas`),
-          h("div", { class: "cardgrid small", style: "margin-top:10px" }, p.cards.map((id) => cardTile(id)))));
+        h("details", { style: "margin-top:10px" }, h("summary", { class: "muted", style: "cursor:pointer" }, p.list ? `Ver la lista (${p.cards.length} cartas distintas)` : `Ver las ${p.cards.length} cartas`),
+          h("div", { class: "cardgrid small", style: "margin-top:10px" }, p.list ? p.list.map((l) => cardTile(l.id, { qty: l.qty })) : p.cards.map((id) => cardTile(id))),
+          p.source ? h("p", { class: "small faint", style: "margin:8px 0 0" }, "Lista según ", h("a", { href: p.source, target: "_blank", rel: "noopener" }, "Game8"), ".") : null));
     };
     return [
       h("h1", null, "Sobres y mazos de inicio"),
@@ -596,7 +604,7 @@
       h("div", { class: "grid cols-3" }, starters.map((p) => deckRow(p.code, p.name, `${p.cards.length} cartas distintas · cartas exclusivas (no salen en sobres)`, (SHOP.starterTiers || {})[p.code]))),
       h("h2", null, `Mazos de entrada (EN) · ${SHOP.deckPrice || "250 DigiGems"} cada uno`),
       h("p", { class: "muted" }, SHOP.entryNote || ""),
-      h("div", { class: "grid cols-3" }, (SHOP.entryDecks || []).map((d) => deckRow(d.code, d.name, `Misión para desbloquearlo: ${d.mission}`, d.tier))),
+      h("div", { class: "grid cols-3" }, (SHOP.entryDecks || []).map((d) => deckRow(d.code, d.name, [`Misión para desbloquearlo: ${d.mission}`, h("br"), d.list ? "Lista completa: 50 cartas + 4 Digi-Huevos" : "Lista de cartas pendiente"], d.tier))),
       h("p", { class: "small faint" }, "Tier de los mazos ST y EN según Game8. ", SHOP.storyDecks || ""),
       h("h2", null, `Cartas promo · ${SHOP.promoPrice || "desde 500 monedas por copia"}`),
       h("p", { class: "muted" }, "Solo se consiguen en la Tienda, con monedas: no salen en sobres ni se pueden crear con CP. ★ = número de listas del meta que la usan."),
