@@ -2050,6 +2050,48 @@
           "No le dejes 4+ de memoria mientras tenga a T.K. Takaishi (BT1-087).",
           "Cuando baje a 1–2 de seguridad, deja de intercambiar y busca el letal en ancho.",
           "Guarda tu pila principal en la zona de crianza (inmune a -DP) hasta el turno en que amenaces el letal."
+        ],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/yellow-wargreymon-deck-guide"
+        },
+        "notes": [
+          {
+            "vs": [
+              "rookie-rush",
+              "d-brigade",
+              "imperialdramon"
+            ],
+            "verdict": "",
+            "text": "Contra agresivos vigila tu seguridad: Blockers, el Security Attack -2 de Angewomon y la recuperación importan. No uses WarGreymon o Blinding Ray si te deja expuesto.",
+            "label": "Mazos agresivos"
+          },
+          {
+            "vs": [
+              "omnimon",
+              "rubeusdramon",
+              "gallantmon"
+            ],
+            "verdict": "+",
+            "text": "Contra Digimon grandes el -DP brilla: WarGrowlmon, SlashAngemon, WarGreymon y Chaosmon: Valdur Arm. Combina reducciones sobre un mismo objetivo.",
+            "label": "Mazos con Digimon grandes"
+          },
+          {
+            "vs": [
+              "yukinamon",
+              "nidhoggmon"
+            ],
+            "verdict": "",
+            "text": "Contra control no lo apuestes todo a una pila; Angewomon genera Digimon extra como atacantes alternativos.",
+            "label": "Mazos de control"
+          },
+          {
+            "vs": [
+              "zephagamon"
+            ],
+            "verdict": "+",
+            "text": "Contra muchos Blockers, el -DP los elimina y abre tus ataques extra; BushiAgumon brilla después."
+          }
         ]
       },
       {
@@ -2080,6 +2122,68 @@
         "plan": [
           "Pasa con 1–2 de memoria: con 3+ juega dos Rookies en el mismo turno.",
           "Elimina primero a Veemon con Jamming (BT3-021)."
+        ],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/blue-green-rookie-rush-deck-guide"
+        },
+        "notes": [
+          {
+            "vs": [
+              "omnimon",
+              "plutomon",
+              "beelzemon"
+            ],
+            "verdict": "+",
+            "text": "Contra mazos lentos de digievolución es donde más presiona: monta varios atacantes antes de su Lv.6 o Lv.7.",
+            "label": "Mazos lentos de digievolución"
+          },
+          {
+            "vs": [
+              "rubeusdramon",
+              "gallantmon",
+              "volcanicdramon"
+            ],
+            "verdict": "-",
+            "text": "Los mazos rojos de eliminación barren varios Digimon baratos (el Jamming no protege de efectos). Guarda cartas para rehacer el tablero.",
+            "label": "Rojos de eliminación"
+          },
+          {
+            "vs": [
+              "wargreymon",
+              "security-control",
+              "shinegreymon"
+            ],
+            "verdict": "-",
+            "text": "Los amarillos de -DP son especialmente peligrosos: eliminan Digimon de poco DP con facilidad. Presiona pronto.",
+            "label": "Amarillos de -DP"
+          },
+          {
+            "vs": [
+              "zephagamon",
+              "d-brigade"
+            ],
+            "verdict": "-",
+            "text": "Los mazos con muchos Blockers lo complican bastante; SkullGreymon y Flower Cannon son clave.",
+            "label": "Negros defensivos"
+          },
+          {
+            "vs": [
+              "yukinamon"
+            ],
+            "verdict": "",
+            "text": "Cuidado con devolver a la mano e impedir ataques; tus costes bajos ayudan a rehacer. Usa el robo y Hammer Spark."
+          },
+          {
+            "vs": [
+              "d-brigade",
+              "anubismon",
+              "cerberusmon"
+            ],
+            "verdict": "",
+            "text": "Entre mazos agresivos cuenta la seguridad de ambos: sin Blockers, a veces es mejor eliminar atacantes que chequear seguridad.",
+            "label": "Otros agresivos"
+          }
         ]
       },
       {
@@ -2087,9 +2191,7 @@
         "profile": "Muro de Blockers que se rellena solo.",
         "counters": [
           "wargreymon",
-          "herculeskabuterimon",
-          "yukinamon",
-          "rubeusdramon"
+          "yukinamon"
         ],
         "counterNote": "Barridos de -DP amarillos, Suspensión + Piercing verdes, rebote/quitar fuentes azul y eliminación roja.",
         "weakTo": [
@@ -2098,7 +2200,8 @@
           "suspend",
           "bounce",
           "strip",
-          "delete"
+          "delete",
+          "bottom"
         ],
         "tech": [
           {
@@ -2113,6 +2216,61 @@
         "plan": [
           "Niega sus Digi-Burst gratis: limpia sus Lv.4/Lv.5 antes de que baje Zephagamon.",
           "No ataques a ciegas a Blockers con Reboot: sáltalos con Piercing o -DP."
+        ],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/black-zephagamon-deck-guide-blocker-and-board-control"
+        },
+        "notes": [
+          {
+            "vs": [
+              "rookie-rush"
+            ],
+            "verdict": "+",
+            "text": "Su gran número de Blockers favorece el matchup; Omnimon Alter-S puede limpiar su tablero. Cuidado con SkullGreymon y las suspensiones."
+          },
+          {
+            "vs": [
+              "omnimon"
+            ],
+            "verdict": "+",
+            "text": "Craniamon protege a tus Blockers de los efectos de eliminación de los mazos rojos; BlitzGreymon rompe sus pilas."
+          },
+          {
+            "vs": [
+              "wargreymon"
+            ],
+            "verdict": "-",
+            "text": "Matchup difícil: el -DP se salta la protección de Craniamon. Busca DP heredado y el bonus defensivo de Tai Kamiya."
+          },
+          {
+            "vs": [
+              "grankuwagamon"
+            ],
+            "verdict": "",
+            "text": "Varios Blockers frenan su remate, pero suspensión + Piercing siguen siendo peligrosos; usa BlitzGreymon antes de su combo."
+          },
+          {
+            "vs": [
+              "nidhoggmon"
+            ],
+            "verdict": "-",
+            "text": "Amenaza seria: mandar al fondo del mazo se salta la protección de Craniamon."
+          },
+          {
+            "vs": [
+              "yukinamon"
+            ],
+            "verdict": "",
+            "text": "El azul quita fuentes, devuelve a la mano o impide atacar y bloquear; no dependas de una sola pila de Zephagamon."
+          },
+          {
+            "vs": [
+              "d-brigade"
+            ],
+            "verdict": "",
+            "text": "Partidas defensivas entre mazos negros; BlitzGreymon y Omnimon Alter-S rompen pilas. No ataques a ciegas a Blockers más grandes."
+          }
         ]
       },
       {
@@ -2122,13 +2280,118 @@
         "counterNote": "",
         "weakTo": [
           "delete",
-          "reboot"
+          "reboot",
+          "strip"
         ],
         "tech": [],
         "plan": [
           "Nidhoggmon solo afecta a Digimon SUSPENDIDOS de ≤5000 DP: mantén Blockers con Reboot sin suspender.",
           "Protege tu pila clave en la zona de crianza.",
           "Elimina su primer Lv.6 cuando haya vaciado la mano con Digi-Burst."
+        ],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/green-nidhoggmon-deck-guide-master-rank-board-control"
+        },
+        "notes": [
+          {
+            "vs": [
+              "rookie-rush"
+            ],
+            "verdict": "+",
+            "text": "Muy bueno contra muchos Digimon baratos: una digievolución a Nidhoggmon elimina a varios Lv.3. Kabuterimon y Woodmon aguantan el inicio."
+          },
+          {
+            "vs": [
+              "wargreymon"
+            ],
+            "verdict": "",
+            "text": "Monta la pila en la crianza para evitar el -DP; WarGreymon se reactiva solo. Lilamon prepara objetivos y Chaosmon: Valdur Arm es otra respuesta."
+          },
+          {
+            "vs": [
+              "grankuwagamon"
+            ],
+            "verdict": "",
+            "text": "Elimina sus Lv.5 antes del remate; MegaGargomon neutraliza y Nidhoggmon quita amenazas suspendidas."
+          },
+          {
+            "vs": [
+              "zephagamon"
+            ],
+            "verdict": "+",
+            "text": "Mandar al fondo del mazo se salta la protección de Craniamon; suspende sus Blockers con Lilamon antes de Nidhoggmon."
+          },
+          {
+            "vs": [
+              "imperialdramon"
+            ],
+            "verdict": "",
+            "text": "Castiga sus Digimon suspendidos tras atacar, pero sus reactivaciones hacen que el momento sea clave."
+          },
+          {
+            "vs": [
+              "gallantmon"
+            ],
+            "verdict": "",
+            "text": "No expongas pilas incompletas a su eliminación; el Digi-Burst llena tu basura y potencia su destrucción de seguridad."
+          },
+          {
+            "vs": [
+              "ancientgreymon"
+            ],
+            "verdict": "",
+            "text": "Controla sus pilas Híbridas; Nidhoggmon elimina a AncientGreymon si está suspendido. Sus Tamers siguen siendo atacantes."
+          },
+          {
+            "vs": [
+              "ceresmon"
+            ],
+            "verdict": "",
+            "text": "Los dos suspenden; Nidhoggmon castiga a quien suspende sus propios Digimon para la Digisorción."
+          },
+          {
+            "vs": [
+              "plutomon"
+            ],
+            "verdict": "+",
+            "text": "Al fondo del mazo no se activan sus efectos al ser eliminado y les cuesta recuperar los Digimon desde la basura."
+          },
+          {
+            "vs": [
+              "security-control"
+            ],
+            "verdict": "",
+            "text": "Partida larga por la recuperación y las Options defensivas; el Security Attack de MegaGargomon y Mimi Tachikawa ayudan."
+          },
+          {
+            "vs": [
+              "rubeusdramon"
+            ],
+            "verdict": "",
+            "text": "Su eliminación escalable amenaza pilas incompletas; desarrolla seguro y quita a Rubeusdramon pronto."
+          },
+          {
+            "vs": [
+              "beelzemon"
+            ],
+            "verdict": "+",
+            "text": "Su plan lleno de Lv.3 da buenas oportunidades a Nidhoggmon, y mandar al fondo interfiere con su recursión."
+          },
+          {
+            "vs": [
+              "yukinamon"
+            ],
+            "verdict": "-",
+            "text": "Matchup difícil: quitar fuentes impide el Digi-Burst 4 de Nidhoggmon. Monta en la crianza y actívalo nada más salir; Valdur Arm no necesita Digi-Burst."
+          },
+          {
+            "vs": [
+              "anubismon"
+            ],
+            "verdict": "+",
+            "text": "Elimina varios Digimon revividos sin activar sus efectos al ser eliminado; quita su motor de revivir."
+          }
         ]
       },
       {
@@ -2137,11 +2400,60 @@
         "counters": [],
         "counterNote": "",
         "weakTo": [
-          "blocker"
+          "blocker",
+          "minusDP"
         ],
         "tech": [],
         "plan": [
           "Con 0–1 de seguridad, nunca te quedes sin un Blocker sin suspender: los Híbridos aparecen de la nada."
+        ],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/red-ancientgreymon-deck-guide-hybrid-and-security-attack-strategy"
+        },
+        "notes": [
+          {
+            "vs": [
+              "rookie-rush"
+            ],
+            "verdict": "",
+            "text": "Mucha presión antes de que AncientGreymon esté listo; Coredramon defiende y Omnimon Alter-S limpia Digimon pequeños."
+          },
+          {
+            "vs": [
+              "wargreymon"
+            ],
+            "verdict": "-",
+            "text": "Su -DP y su reducción de Security Attack interfieren con AncientGreymon; no expongas al atacante principal y remata con Híbridos."
+          },
+          {
+            "vs": [
+              "grankuwagamon"
+            ],
+            "verdict": "",
+            "text": "Los dos quitan mucha seguridad en un turno; memoria y momento son clave. Gaia Force quita sus piezas."
+          },
+          {
+            "vs": [
+              "zephagamon"
+            ],
+            "verdict": "-",
+            "text": "Sus Blockers impiden llegar a la seguridad y Craniamon anula a Gaia Force; usa varios atacantes o De-Digivolve."
+          },
+          {
+            "vs": [
+              "imperialdramon"
+            ],
+            "verdict": "",
+            "text": "Limita sus atacantes antes de que Imperialdramon los reactive; Omnimon Alter-S resetea tableros anchos."
+          },
+          {
+            "vs": [
+              "gallantmon"
+            ],
+            "verdict": "",
+            "text": "No alargues la partida: los chequeos múltiples y los Híbridos cierran antes de que Gallantmon llegue a su máximo."
+          }
         ]
       },
       {
@@ -2150,13 +2462,927 @@
         "counters": [],
         "counterNote": "",
         "weakTo": [
-          "blocker"
+          "blocker",
+          "bottom"
         ],
         "tech": [],
         "plan": [
           "Con 0–1 de seguridad, ten siempre un Blocker sin suspender: Anubismon revive atacantes con Rush."
+        ],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/purple-anubismon-and-mastemon-deck-guide-rush-and-trash-recursion"
+        },
+        "notes": [
+          {
+            "vs": [
+              "rookie-rush"
+            ],
+            "verdict": "-",
+            "text": "Presiona mucho antes de tus Lv.6; Devimon del starter defiende, el de BT2 amenaza con Retaliation y Lucemon recupera."
+          },
+          {
+            "vs": [
+              "wargreymon"
+            ],
+            "verdict": "",
+            "text": "Su -DP amenaza a Anubismon sin batalla; saca valor inmediato al revivir. Mastemon y Millenniummon ayudan."
+          },
+          {
+            "vs": [
+              "grankuwagamon"
+            ],
+            "verdict": "",
+            "text": "Presiona para que no prepare su remate; Terriermon frena a Jack Raid y Millenniummon responde a su Lv.6."
+          },
+          {
+            "vs": [
+              "zephagamon"
+            ],
+            "verdict": "",
+            "text": "Craniamon protege sus Blockers, pero Mastemon quita seguridad sin atacar y Millenniummon (al fondo del mazo) se salta la protección."
+          },
+          {
+            "vs": [
+              "imperialdramon"
+            ],
+            "verdict": "",
+            "text": "Sus ataques repetidos bajan tu seguridad; Blockers y Lucemon para aguantar y el Rush de Anubismon para el remate sorpresa."
+          },
+          {
+            "vs": [
+              "gallantmon"
+            ],
+            "verdict": "",
+            "text": "Tu plan llena la basura y potencia su destrucción de seguridad; cuidado con Mastemon si vas bajo de seguridad."
+          },
+          {
+            "vs": [
+              "ancientgreymon"
+            ],
+            "verdict": "",
+            "text": "Quita varias seguridades en un ataque: monta defensores y ten a Lucemon listo para recuperar."
+          },
+          {
+            "vs": [
+              "ceresmon"
+            ],
+            "verdict": "",
+            "text": "Sus suspensiones exponen a tus Digimon clave; saca valor al digievolucionar y usa la Retaliation de Devimon."
+          },
+          {
+            "vs": [
+              "plutomon"
+            ],
+            "verdict": "+",
+            "text": "Los dos usan la basura, pero Anubismon tiene más ataque directo con Rush; presiona antes de su motor de Options."
+          },
+          {
+            "vs": [
+              "security-control"
+            ],
+            "verdict": "+",
+            "text": "Mastemon quita seguridad directamente sin activar efectos de seguridad defensivos; con Lucemon mantienes la tuya."
+          },
+          {
+            "vs": [
+              "rubeusdramon"
+            ],
+            "verdict": "",
+            "text": "Elimina Digimon pequeños por DP; el Rush de Anubismon saca valor antes de que los quite. Millenniummon contra sus pilas grandes."
+          },
+          {
+            "vs": [
+              "beelzemon"
+            ],
+            "verdict": "",
+            "text": "Los dos preparan la basura pronto; presiona para que no monte varias digievoluciones de Impmon."
+          },
+          {
+            "vs": [
+              "yukinamon"
+            ],
+            "verdict": "",
+            "text": "Tus Digimon revividos no tienen fuentes: objetivos fáciles para Yukinamon. Usa el Rush y Millenniummon contra su pila."
+          }
+        ]
+      },
+      {
+        "vs": "d-brigade",
+        "profile": "Enjambre de Commandramon que se reemplazan al ser eliminados, rematado con Darkdramon.",
+        "counters": [],
+        "counterNote": "",
+        "weakTo": [
+          "bottom",
+          "sweep",
+          "blocker",
+          "minusDP"
+        ],
+        "tech": [],
+        "plan": [],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/black-d-brigade-deck-guide-commandramon-swarm-and-darkdramon-rush"
+        },
+        "notes": [
+          {
+            "vs": [
+              "rookie-rush"
+            ],
+            "verdict": "",
+            "text": "Carrera de enjambres: Commandramon se reemplaza y hay Blockers; mantén tablero con Tankdramon y prepara Darkdramon antes de que cierren."
+          },
+          {
+            "vs": [
+              "wargreymon"
+            ],
+            "verdict": "-",
+            "text": "Su -DP elimina Commandramon con facilidad (aunque su reemplazo sigue activándose); presiona la seguridad antes de su combo de WarGreymon."
+          },
+          {
+            "vs": [
+              "grankuwagamon"
+            ],
+            "verdict": "",
+            "text": "Presiona pronto antes de su OTK; cuidado con Nidhoggmon (al fondo del mazo: sin efectos al eliminar) y con Terriermon."
+          },
+          {
+            "vs": [
+              "zephagamon"
+            ],
+            "verdict": "-",
+            "text": "Sus Blockers frenan a los Commandramon; mantén varios atacantes y usa Chaosmon para quitar defensores en batalla."
+          },
+          {
+            "vs": [
+              "imperialdramon"
+            ],
+            "verdict": "",
+            "text": "Sus ataques repetidos bajan tu seguridad rápido; Sealsdramon y Andromon interfieren y el Rush de Darkdramon decide la carrera."
+          },
+          {
+            "vs": [
+              "gallantmon"
+            ],
+            "verdict": "-",
+            "text": "Su eliminación en área es peligrosa para tu tablero pequeño, y llenar la basura potencia su destrucción de seguridad."
+          },
+          {
+            "vs": [
+              "ancientgreymon"
+            ],
+            "verdict": "",
+            "text": "Presiona antes de que monte su pila; los Blockers frenan sus Security Attack. Sus Tamers rojos pueden volverse Híbridos."
+          },
+          {
+            "vs": [
+              "ceresmon"
+            ],
+            "verdict": "",
+            "text": "Sus suspensiones exponen a tus Digimon pequeños; no le regales control y ten a Darkdramon como atacante alternativo."
+          },
+          {
+            "vs": [
+              "plutomon"
+            ],
+            "verdict": "",
+            "text": "Presiona antes de que monte su motor de Options desde la basura, sin exponer todo tu tablero a la eliminación."
+          },
+          {
+            "vs": [
+              "security-control"
+            ],
+            "verdict": "-",
+            "text": "Su recuperación de seguridad dificulta cerrar con atacantes baratos; mantén el flujo de Commandramon."
+          },
+          {
+            "vs": [
+              "rubeusdramon"
+            ],
+            "verdict": "-",
+            "text": "Su eliminación es peligrosa para tus Digimon de poco DP; intenta cerrar antes de que la encadene."
+          },
+          {
+            "vs": [
+              "beelzemon"
+            ],
+            "verdict": "",
+            "text": "Ambos usan Lv.3 baratos como recurso; la presión temprana y la memoria deciden."
+          },
+          {
+            "vs": [
+              "yukinamon"
+            ],
+            "verdict": "",
+            "text": "Tus Digimon jugados directamente no tienen fuentes (le dan batallas favorables a Yukinamon), pero su quitar fuentes te afecta poco. Juega ancho."
+          },
+          {
+            "vs": [
+              "anubismon"
+            ],
+            "verdict": "",
+            "text": "Los dos crean atacantes con Rush; presiona pronto y cuidado con Mastemon cuando tengas poca seguridad."
+          },
+          {
+            "vs": [
+              "nidhoggmon"
+            ],
+            "verdict": "-",
+            "text": "Una de las peores amenazas: manda al fondo del mazo a tus Digimon suspendidos, sin activar el reemplazo de Commandramon. No te sobreextiendas."
+          }
+        ]
+      },
+      {
+        "vs": "imperialdramon",
+        "profile": "Presión con Rookies con Jamming y ataques repetidos con Imperialdramon.",
+        "counters": [],
+        "counterNote": "",
+        "weakTo": [
+          "blocker",
+          "strip",
+          "minusDP",
+          "bounce"
+        ],
+        "tech": [],
+        "plan": [],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/blue-green-imperialdramon-deck-guide"
+        },
+        "notes": [
+          {
+            "vs": [
+              "rookie-rush"
+            ],
+            "verdict": "",
+            "text": "Monta tus líneas sin dejar de defenderte de la presión temprana; Imperialdramon verde elimina atacantes suspendidos con Piercing."
+          },
+          {
+            "vs": [
+              "wargreymon"
+            ],
+            "verdict": "",
+            "text": "El -DP elimina aunque tengas Jamming: reparte la presión en varios atacantes y aprovecha que Imperialdramon reactiva a todos."
+          },
+          {
+            "vs": [
+              "grankuwagamon"
+            ],
+            "verdict": "",
+            "text": "Presiona pronto y vigila su turno de remate; Cocytus Breath rompe su pila. No dejes Digimon clave suspendidos ante Nidhoggmon."
+          },
+          {
+            "vs": [
+              "zephagamon"
+            ],
+            "verdict": "-",
+            "text": "Los Blockers anulan la ventaja del Jamming (solo protege contra Digimon de seguridad); Cocytus Breath devuelve a la mano y se salta a Craniamon."
+          },
+          {
+            "vs": [
+              "plutomon",
+              "anubismon",
+              "beelzemon"
+            ],
+            "verdict": "",
+            "text": "Cuidado con la eliminación y los efectos al ser eliminado; presiona sin darles valor en la basura.",
+            "label": "Mazos morados"
+          },
+          {
+            "vs": [
+              "yukinamon"
+            ],
+            "verdict": "",
+            "text": "Protege tus heredados: perder a Paildramon reduce mucho tu ataque. Ten varios atacantes independientes."
+          }
+        ]
+      },
+      {
+        "vs": "yukinamon",
+        "profile": "Control azul: quita fuentes y gana batallas comparando cartas de digievolución.",
+        "counters": [],
+        "counterNote": "",
+        "weakTo": [
+          "minusDP",
+          "bottom",
+          "rush"
+        ],
+        "tech": [],
+        "plan": [],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/blue-yukinamon-and-omnimon-deck-guide-master-rank-control"
+        },
+        "notes": [
+          {
+            "vs": [
+              "rookie-rush"
+            ],
+            "verdict": "-",
+            "text": "Monta muchos atacantes baratos antes de que Yukinamon esté listo y no tienen fuentes que quitar; Shakkoumon reduce su presión."
+          },
+          {
+            "vs": [
+              "wargreymon"
+            ],
+            "verdict": "",
+            "text": "Su -DP elimina a Yukinamon sin batalla; quita heredados como Angewomon y usa Cocytus Breath u Omnimon contra su pila."
+          },
+          {
+            "vs": [
+              "grankuwagamon"
+            ],
+            "verdict": "+",
+            "text": "Quitar fuentes es especialmente bueno contra el Digi-Burst: deja a GranKuwagamon sin recursos para su Security Attack."
+          },
+          {
+            "vs": [
+              "zephagamon"
+            ],
+            "verdict": "+",
+            "text": "Yukinamon compara cartas de digievolución en vez de DP y Craniamon no protege en batalla; Cocytus Breath es otra salida."
+          },
+          {
+            "vs": [
+              "imperialdramon"
+            ],
+            "verdict": "",
+            "text": "Quitar a Paildramon de debajo de Imperialdramon rompe sus ataques repetidos; Shakkoumon frena a los Jamming sin fuentes."
+          },
+          {
+            "vs": [
+              "gallantmon"
+            ],
+            "verdict": "",
+            "text": "Sus efectos de eliminación amenazan tus líneas antes de que Yukinamon esté listo; quita sus heredados."
+          },
+          {
+            "vs": [
+              "ancientgreymon"
+            ],
+            "verdict": "",
+            "text": "Quitar cartas Greymon o Híbridas de debajo de AncientGreymon le resta chequeos de seguridad."
+          },
+          {
+            "vs": [
+              "ceresmon"
+            ],
+            "verdict": "",
+            "text": "Sus suspensiones te exponen a batallas malas; mantén una pila fuerte de Yukinamon y quítale fuentes."
+          },
+          {
+            "vs": [
+              "plutomon"
+            ],
+            "verdict": "",
+            "text": "Juega Digimon desde la basura (pocas fuentes que quitar); presiona y usa Cocytus Breath, que no activa sus efectos al ser eliminado."
+          },
+          {
+            "vs": [
+              "security-control"
+            ],
+            "verdict": "",
+            "text": "Su recuperación alarga la partida; usa los ataques extra de Sekkamon, Omnimon y Lobomon para cerrar."
+          },
+          {
+            "vs": [
+              "rubeusdramon"
+            ],
+            "verdict": "",
+            "text": "Quitar heredados de la pila de Gemmon reduce su daño, pero Kanata Hondo sigue apoyando sus eliminaciones."
+          },
+          {
+            "vs": [
+              "beelzemon"
+            ],
+            "verdict": "+",
+            "text": "Beelzemon sube desde Impmon con una pila pequeña: batallas favorables para Yukinamon. Cuidado con Millenniummon (al fondo del mazo)."
+          }
+        ]
+      },
+      {
+        "vs": "ceresmon",
+        "profile": "Digisorción y suspensión para controlar el tablero rival.",
+        "counters": [],
+        "counterNote": "",
+        "weakTo": [
+          "minusDP",
+          "rush"
+        ],
+        "tech": [],
+        "plan": [],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/green-ceresmon-deck-guide-digisorption-and-board-control"
+        },
+        "notes": [
+          {
+            "vs": [
+              "rookie-rush"
+            ],
+            "verdict": "-",
+            "text": "Muchos objetivos para suspender, pero te puede costar frenar varios atacantes a la vez; Flower Cannon ralentiza su presión."
+          },
+          {
+            "vs": [
+              "wargreymon"
+            ],
+            "verdict": "-",
+            "text": "Su -DP hace difícil mantener tus Lv.6; aprovecha sus Digimon suspendidos sin sobreextenderte."
+          },
+          {
+            "vs": [
+              "grankuwagamon"
+            ],
+            "verdict": "",
+            "text": "Rompe sus pilas antes del OTK; MegaGargomon frena atacantes y BanchoStingmon elimina Digimon grandes en batalla."
+          },
+          {
+            "vs": [
+              "zephagamon"
+            ],
+            "verdict": "",
+            "text": "Eliminas en batalla, donde Craniamon no protege, pero sus bonus de DP defensivo complican las batallas."
+          },
+          {
+            "vs": [
+              "imperialdramon"
+            ],
+            "verdict": "",
+            "text": "Imperialdramon reactiva a varios Digimon y desmonta tu plan de suspender: elimínalos en batalla. Terriermon frena Hammer Spark."
+          },
+          {
+            "vs": [
+              "gallantmon"
+            ],
+            "verdict": "",
+            "text": "No le des muchos ataques; tu eficiencia de memoria te deja montar más atacantes. BanchoStingmon castiga a sus Digimon de 12000+ DP."
+          },
+          {
+            "vs": [
+              "ancientgreymon"
+            ],
+            "verdict": "",
+            "text": "Rompe su pila principal antes del gran ataque; BanchoStingmon y Flower Cannon ayudan contra Digimon grandes."
+          }
+        ]
+      },
+      {
+        "vs": "grankuwagamon",
+        "profile": "OTK verde con Digi-Burst, Piercing y Chaosmon.",
+        "counters": [],
+        "counterNote": "",
+        "weakTo": [
+          "strip",
+          "delete",
+          "minusDP"
+        ],
+        "tech": [],
+        "plan": [],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/green-grankuwagamon-otk-deck-guide-one-turn-kill-strategy"
+        },
+        "notes": [
+          {
+            "vs": [
+              "rookie-rush",
+              "d-brigade",
+              "imperialdramon"
+            ],
+            "verdict": "",
+            "text": "Contra agresivos no te centres solo en el OTK: Kabuterimon y Cherrymon protegen tu seguridad y Nidhoggmon castiga tableros de Digimon pequeños.",
+            "label": "Mazos agresivos"
+          },
+          {
+            "vs": [
+              "yukinamon"
+            ],
+            "verdict": "-",
+            "text": "Cuidado con quitar fuentes: GranKuwagamon y Nidhoggmon necesitan varias cartas debajo para su Digi-Burst. Guarda la pila en la crianza."
+          },
+          {
+            "vs": [
+              "rubeusdramon",
+              "gallantmon",
+              "ancientgreymon"
+            ],
+            "verdict": "",
+            "text": "No expongas tu pila principal demasiado pronto a su eliminación; GranKuwagamon debe sobrevivir a su primer ataque para pasar a Chaosmon.",
+            "label": "Mazos rojos"
+          },
+          {
+            "vs": [
+              "zephagamon"
+            ],
+            "verdict": "",
+            "text": "Contra defensivos, Needle Spray y Lilamon controlan, Nidhoggmon elimina suspendidos sin batalla y Chaosmon ataca a Digimon sin suspender."
+          }
+        ]
+      },
+      {
+        "vs": "beelzemon",
+        "profile": "Warp desde Impmon y valor en la basura.",
+        "counters": [],
+        "counterNote": "",
+        "weakTo": [
+          "bottom",
+          "blocker"
+        ],
+        "tech": [],
+        "plan": [],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/purple-beelzemon-deck-guide-warp-digivolution-and-trash-control"
+        },
+        "notes": [
+          {
+            "vs": [
+              "rookie-rush"
+            ],
+            "verdict": "+",
+            "text": "Tienes varias formas de eliminar atacantes y sacas valor de tus propios Digimon eliminados (Heat Viper, Beelzemon, Volcanicdramon)."
+          },
+          {
+            "vs": [
+              "wargreymon"
+            ],
+            "verdict": "",
+            "text": "Su -DP elimina tus Digimon pequeños, pero Impmon, Tapirmon y Tsukaimon siguen dando valor; Millenniummon contra su pila."
+          },
+          {
+            "vs": [
+              "grankuwagamon"
+            ],
+            "verdict": "",
+            "text": "Rompe su línea antes del remate con Kimeramon y Beelzemon; Trump Sword elimina a GranKuwagamon sin suspender."
+          },
+          {
+            "vs": [
+              "zephagamon"
+            ],
+            "verdict": "-",
+            "text": "Matchup difícil: Craniamon anula a Beelzemon, Kimeramon y Trump Sword. Millenniummon (al fondo del mazo) es la respuesta."
+          },
+          {
+            "vs": [
+              "imperialdramon"
+            ],
+            "verdict": "",
+            "text": "Elimina a los atacantes con Jamming antes de su línea principal; la Retaliation de Devimon amenaza a Digimon grandes."
+          },
+          {
+            "vs": [
+              "gallantmon"
+            ],
+            "verdict": "-",
+            "text": "De los matchups más peligrosos: llenas la basura y eso potencia su destrucción de seguridad. Elimínalo antes de que ataque."
+          },
+          {
+            "vs": [
+              "ancientgreymon"
+            ],
+            "verdict": "",
+            "text": "Rompe su línea antes de los chequeos múltiples; Kimeramon contra sus Lv.5 y Vilemon para defender el turno de remate."
+          },
+          {
+            "vs": [
+              "ceresmon"
+            ],
+            "verdict": "",
+            "text": "Sus suspensiones te exponen, pero tus Digimon pequeños dan valor al ser eliminados y Devimon castiga con Retaliation."
+          },
+          {
+            "vs": [
+              "plutomon"
+            ],
+            "verdict": "",
+            "text": "Cuidado al eliminar sus Digimon (les das recursión o memoria); presiona antes de su motor de Options."
+          },
+          {
+            "vs": [
+              "security-control"
+            ],
+            "verdict": "",
+            "text": "Su recuperación dificulta cerrar con atacantes pequeños; monta a Beelzemon y Millenniummon y vigila tu mazo."
+          },
+          {
+            "vs": [
+              "rubeusdramon"
+            ],
+            "verdict": "",
+            "text": "Su eliminación quita muchos Digimon pequeños, pero Impmon, Tapirmon y Tsukaimon generan recursos al morir."
+          }
+        ]
+      },
+      {
+        "vs": "plutomon",
+        "profile": "Recursión de Options y Digimon desde la basura.",
+        "counters": [],
+        "counterNote": "",
+        "weakTo": [
+          "bottom",
+          "rush",
+          "blocker"
+        ],
+        "tech": [],
+        "plan": [],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/purple-plutomon-and-lilithmon-deck-guide-trash-and-option-control"
+        },
+        "notes": [
+          {
+            "vs": [
+              "rookie-rush"
+            ],
+            "verdict": "-",
+            "text": "Especialmente complicado por lo rápido que monta atacantes; LadyDevimon elimina Lv.3 y Magnadramon da tiempo."
+          },
+          {
+            "vs": [
+              "wargreymon"
+            ],
+            "verdict": "",
+            "text": "Hell's Gate responde a WarGreymon, pero su -DP interrumpe tu combo de Cerberusmon. Ten recursos en la basura."
+          },
+          {
+            "vs": [
+              "grankuwagamon"
+            ],
+            "verdict": "",
+            "text": "Elimina a GranKuwagamon antes de su remate; Terriermon limita la memoria de Lilithmon, Jack Raid y Hammer Spark."
+          },
+          {
+            "vs": [
+              "ceresmon"
+            ],
+            "verdict": "",
+            "text": "Monta tablero eficiente y te expone a batallas malas; Hell's Gate quita a Ceresmon, MegaGargomon o BanchoStingmon."
+          },
+          {
+            "vs": [
+              "zephagamon"
+            ],
+            "verdict": "-",
+            "text": "Craniamon impide que tus eliminaciones quiten sus Blockers: es difícil limpiar su defensa solo con Hell's Gate."
+          },
+          {
+            "vs": [
+              "imperialdramon"
+            ],
+            "verdict": "",
+            "text": "Genera muchísimos ataques en un turno; quita a los Jamming pronto. Hell's Gate responde al propio Imperialdramon."
+          },
+          {
+            "vs": [
+              "gallantmon"
+            ],
+            "verdict": "",
+            "text": "Llenar la basura mejora a Lilithmon y Jack Raid pero también su destrucción de seguridad; elimínalo antes de que ataque."
+          },
+          {
+            "vs": [
+              "ancientgreymon"
+            ],
+            "verdict": "",
+            "text": "Elimina a AncientGreymon antes de sus chequeos múltiples; Plutomon + Hell's Gate contra su Lv.6."
+          }
+        ]
+      },
+      {
+        "vs": "gallantmon",
+        "profile": "Elimina y destruye seguridad directamente; más fuerte cuanto más llena está tu basura.",
+        "counters": [],
+        "counterNote": "",
+        "weakTo": [
+          "rush",
+          "minusDP"
+        ],
+        "tech": [],
+        "plan": [],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/red-gallantmon-deck-guide-security-destruction-and-board-control"
+        },
+        "notes": [
+          {
+            "vs": [
+              "rookie-rush"
+            ],
+            "verdict": "-",
+            "text": "La presión temprana cuesta antes de montar a Gallantmon; Coredramon protege y Volcanicdramon limpia Digimon pequeños."
+          },
+          {
+            "vs": [
+              "wargreymon"
+            ],
+            "verdict": "",
+            "text": "Su destrucción directa de seguridad no activa efectos de seguridad, pero el -DP y la recuperación amarilla complican cerrar."
+          },
+          {
+            "vs": [
+              "grankuwagamon"
+            ],
+            "verdict": "",
+            "text": "Rompe sus pilas antes del combo; Gaia Force elimina a GranKuwagamon antes de que ataque."
+          },
+          {
+            "vs": [
+              "zephagamon"
+            ],
+            "verdict": "",
+            "text": "Craniamon anula la eliminación clásica, pero la destrucción de seguridad funciona al declarar el ataque aunque bloqueen."
+          },
+          {
+            "vs": [
+              "imperialdramon"
+            ],
+            "verdict": "",
+            "text": "No dejes varios Digimon con Jamming en juego; quita sus piezas antes de Imperialdramon."
+          },
+          {
+            "vs": [
+              "plutomon",
+              "anubismon",
+              "beelzemon"
+            ],
+            "verdict": "",
+            "text": "Llenan la basura rápido (más destrucción de seguridad), pero su eliminación y recursión dificultan mantener tu pila.",
+            "label": "Mazos morados"
+          }
+        ]
+      },
+      {
+        "vs": "rubeusdramon",
+        "profile": "Línea de Gemmon: eliminación escalable con Kanata Hondo y presión de seguridad.",
+        "counters": [],
+        "counterNote": "",
+        "weakTo": [
+          "blocker",
+          "minusDP"
+        ],
+        "tech": [],
+        "plan": [],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/red-rubeusdramon-deck-guide-deletion-and-security-pressure"
+        },
+        "notes": [
+          {
+            "vs": [
+              "rookie-rush"
+            ],
+            "verdict": "",
+            "text": "Liskmon y Reptilimon eliminan sus primeros atacantes, aunque quitar de uno en uno puede no bastar contra un tablero ancho."
+          },
+          {
+            "vs": [
+              "wargreymon"
+            ],
+            "verdict": "",
+            "text": "Su -DP amenaza a tus Digimon aunque tengan DP extra; Kanata Hondo es clave para llegar a eliminar a sus Digimon grandes."
+          },
+          {
+            "vs": [
+              "grankuwagamon"
+            ],
+            "verdict": "",
+            "text": "Rompe su pila antes del OTK; Gaia Force si GranKuwagamon queda fuera de tu rango de eliminación."
+          },
+          {
+            "vs": [
+              "zephagamon"
+            ],
+            "verdict": "-",
+            "text": "Craniamon es de las mayores amenazas: protege sus Blockers de tu motor de eliminación. Usa Piercing y DP extra en batalla."
+          },
+          {
+            "vs": [
+              "imperialdramon"
+            ],
+            "verdict": "",
+            "text": "Elimina a los Jamming antes de su combo; Reptilimon y Liskmon contra los pequeños y Gaia Force contra los grandes."
+          },
+          {
+            "vs": [
+              "gallantmon"
+            ],
+            "verdict": "",
+            "text": "Los dos eliminan y montan Lv.6 potentes; un buen Kanata Hondo llega a los umbrales para quitar sus amenazas."
+          },
+          {
+            "vs": [
+              "ancientgreymon"
+            ],
+            "verdict": "",
+            "text": "Rompe su pila antes del gran ataque; sus Tamers rojos pueden volverse Híbridos."
+          },
+          {
+            "vs": [
+              "ceresmon"
+            ],
+            "verdict": "",
+            "text": "Sus suspensiones te exponen; con Kanata Hondo tu eliminación llega a Digimon grandes. Cuidado con BanchoStingmon."
+          },
+          {
+            "vs": [
+              "plutomon"
+            ],
+            "verdict": "",
+            "text": "Sus Digimon ganan valor al ser eliminados: elige bien qué eliminar y presiona antes de que generen valor desde la basura."
+          },
+          {
+            "vs": [
+              "security-control"
+            ],
+            "verdict": "",
+            "text": "Tus chequeos extra compensan su recuperación, pero sus efectos de seguridad defensivos interrumpen a tus atacantes."
+          }
+        ]
+      },
+      {
+        "vs": "security-control",
+        "profile": "Recupera seguridad y controla con Gaia Force y -DP.",
+        "counters": [],
+        "counterNote": "",
+        "weakTo": [
+          "securityAttack",
+          "piercing"
+        ],
+        "tech": [],
+        "plan": [],
+        "guide": {
+          "name": "simbozz.gg",
+          "url": "https://simbozz.gg/digimon-alysion/decks/yellow-security-control-deck-guide-recovery-and-removal-strategy"
+        },
+        "notes": [
+          {
+            "vs": [
+              "rookie-rush"
+            ],
+            "verdict": "",
+            "text": "Monta atacantes antes de tu recuperación; Unimon, Salamon y los efectos de seguridad aguantan, pero Gaia Force es ineficiente contra Lv.3 baratos."
+          },
+          {
+            "vs": [
+              "wargreymon"
+            ],
+            "verdict": "",
+            "text": "Batalla larga de recuperación y -DP; sus ataques múltiples y Angewomon superan a la recuperación sola: quita su pila."
+          },
+          {
+            "vs": [
+              "grankuwagamon"
+            ],
+            "verdict": "-",
+            "text": "Puede quitar toda tu seguridad en un turno: tener 5 no basta. Usa Gaia Force y -DP antes de su remate."
+          },
+          {
+            "vs": [
+              "zephagamon"
+            ],
+            "verdict": "",
+            "text": "Partida muy larga; Craniamon anula a Gaia Force, pero Eden's Javelin y Chaosmon: Valdur Arm eliminan por -DP."
+          },
+          {
+            "vs": [
+              "imperialdramon"
+            ],
+            "verdict": "",
+            "text": "Sus ataques repetidos se comen la seguridad recuperada; tus efectos de seguridad defensivos sí frenan a los Jamming."
+          },
+          {
+            "vs": [
+              "gallantmon"
+            ],
+            "verdict": "-",
+            "text": "Especialmente peligroso: destruye seguridad sin activar sus efectos y se hace más fuerte con tu basura. Quítalo antes de que ataque."
+          },
+          {
+            "vs": [
+              "ancientgreymon"
+            ],
+            "verdict": "-",
+            "text": "Quita varias seguridades de un ataque y A Delicate Plan anula tus Options de seguridad; rompe su pila antes."
+          },
+          {
+            "vs": [
+              "ceresmon"
+            ],
+            "verdict": "",
+            "text": "Monta tablero eficiente y ataca a tus suspendidos; elimina a Ceresmon pronto y cuidado con BanchoStingmon contra Digimon grandes."
+          },
+          {
+            "vs": [
+              "plutomon"
+            ],
+            "verdict": "",
+            "text": "Los dos quieren partidas largas; su recursión y memoria complican el desgaste. Quita sus motores de combo."
+          }
         ]
       }
-    ]
+    ],
+    "guidesNote": "Notas de las guías de mazo de simbozz.gg (diciembre de 2026), resumidas. Las guías avisan de que se basan en las mecánicas de cada mazo, no en estadísticas de partidas; «ventaja» o «desventaja» solo se marca cuando la guía lo dice claramente."
   }
 }

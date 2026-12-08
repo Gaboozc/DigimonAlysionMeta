@@ -467,6 +467,8 @@
           h("h3", null, "Puntos fuertes"), h("ul", { class: "clean pros" }, a.strengths.map((s) => h("li", null, s))),
           h("h3", { style: "margin-top:12px" }, "Puntos débiles"), h("ul", { class: "clean cons" }, a.weaknesses.map((s) => h("li", null, s))))),
 
+      (() => { const mb = matchupBlock(a); return mb ? h("section", { class: "panel", style: "margin-top:14px" }, h("h3", null, "Matchups y counters"), mb) : null; })(),
+
       a.keyCards.length ? [h("h2", null, "Cartas clave"), h("div", { class: "cardgrid" }, a.keyCards.map((k) => cardTile(k, { caption: (cardById.get(k) || {}).rarity || "" })))] : null,
 
       a.deckCodes.length ? [h("h2", null, "Códigos de mazo"),
@@ -702,6 +704,68 @@
   ];
   const TOOL_LABEL = Object.fromEntries(TOOLS.map(([k, l]) => [k, l]));
   const TOOL_HELP = Object.fromEntries(TOOLS.map(([k, , d]) => [k, d]));
+  // ---------- matchups ----------
+  // meta.matchups: guía de counters de digimonalysiondecks.com (counters) y notas de las guías de mazo de simbozz.gg (notes).
+  const MU = meta.matchups || { plans: [] };
+  const planFor = new Map(MU.plans.map((p) => [p.vs, p]));
+  const MU_SRC = { dad: (MU.source && MU.source.name) || "digimonalysiondecks.com", sb: "simbozz.gg" };
+  const muCounters = new Map(), muBeats = new Map();
+  const addRel = (map, a, b, src) => {
+    if (a === b || !archById.has(a) || !archById.has(b)) return;
+    if (!map.has(a)) map.set(a, new Map());
+    const m = map.get(a);
+    if (!m.has(b)) m.set(b, new Set());
+    m.get(b).add(src);
+  };
+  for (const p of MU.plans) {
+    for (const c of p.counters || []) { addRel(muCounters, p.vs, c, "dad"); addRel(muBeats, c, p.vs, "dad"); }
+    // Solo las notas contra un mazo concreto (no las de categorías como «mazos agresivos») cuentan como counter.
+    for (const n of p.notes || []) if (!n.label) for (const o of n.vs) {
+      if (n.verdict === "-") { addRel(muCounters, p.vs, o, "sb"); addRel(muBeats, o, p.vs, "sb"); }
+      if (n.verdict === "+") { addRel(muBeats, p.vs, o, "sb"); addRel(muCounters, o, p.vs, "sb"); }
+    }
+  }
+  const archPill = (a, extra) => h("a", { class: "pill", href: `#/mazo/${a.id}`, title: extra || null }, tierBadge(a.tier), dots(a.colors), a.name);
+  function relPills(map, id) {
+    const m = map.get(id);
+    if (!m || !m.size) return null;
+    return h("div", { class: "row", style: "gap:6px" }, [...m].map(([oid, srcs]) => [archById.get(oid), srcs]).sort((x, y) => y[0].score - x[0].score)
+      .map(([a, srcs]) => archPill(a, `Según ${[...srcs].map((s) => MU_SRC[s]).join(" y ")}`)));
+  }
+  const VERDICT = { "+": ["ok", "Ventaja"], "-": ["bad", "Desventaja"], "": ["", "Neutral"] };
+  // Bloque de matchups de un arquetipo (página del mazo y editor).
+  function matchupBlock(a) {
+    const plan = planFor.get(a.id);
+    const counters = relPills(muCounters, a.id), beats = relPills(muBeats, a.id);
+    if (!plan && !counters && !beats) return null;
+    const out = [
+      h("div", { class: "group-title" }, "Le hacen counter"),
+      counters || h("p", { class: "small muted" }, "Las fuentes no señalan ningún counter claro."),
+      plan && plan.counterNote ? h("p", { class: "small muted" }, plan.counterNote) : null,
+      h("div", { class: "group-title" }, "Hace counter a"),
+      beats || h("p", { class: "small muted" }, "Las fuentes no señalan ningún matchup claramente favorable."),
+      plan && plan.weakTo.length ? h("p", { class: "small" }, "Lo que le castiga: ", plan.weakTo.map((t) => h("span", { class: "pill", title: TOOL_HELP[t] || "" }, TOOL_LABEL[t] || t))) : null,
+    ];
+    if (plan && plan.plan.length) out.push(h("details", null, h("summary", { class: "small", style: "cursor:pointer" }, `Cómo jugar contra ${a.name}`),
+      h("ul", { class: "clean small" }, plan.plan.map((x) => h("li", null, x)))));
+    if (plan && (plan.notes || []).length) {
+      out.push(h("details", { class: "munotes", open: true }, h("summary", { class: "small", style: "cursor:pointer" }, `Notas de matchup de su guía (${plan.notes.length})`),
+        h("ul", { class: "munotes-list" }, plan.notes.map((n) => {
+          const [cls, label] = VERDICT[n.verdict] || VERDICT[""];
+          const opps = n.vs.map((x) => archById.get(x)).filter(Boolean);
+          return h("li", null,
+            h("div", { class: "muhead" }, h("span", { class: `verdict ${cls}` }, label), " ",
+              n.label ? [h("b", null, n.label), h("span", { class: "faint small" }, ` (p. ej. ${opps.map((o) => o.name).join(", ")})`)]
+                : opps.map((o, i) => [i ? ", " : "", h("a", { href: `#/mazo/${o.id}` }, tierBadge(o.tier), " ", o.name)])),
+            h("p", { class: "small" }, n.text));
+        })),
+        plan.guide ? h("p", { class: "small faint" }, "Fuente: ", h("a", { href: plan.guide.url, target: "_blank", rel: "noopener" }, `guía de ${a.name} en ${plan.guide.name}`), ". ", MU.guidesNote || "") : null));
+    }
+    out.push(h("p", { class: "small faint" }, "Counters según ", h("a", { href: MU.source && MU.source.url, target: "_blank", rel: "noopener" }, MU_SRC.dad),
+      " y las guías de mazo de simbozz.gg. Pasa el ratón por un mazo para ver la fuente."));
+    return out;
+  }
+
   const KW_TOOL = { Blocker: "blocker", Piercing: "piercing", Jamming: "jamming", Rush: "rush", "Security A.": "securityAttack", Reboot: "reboot",
     Retaliation: "retaliation", Draw: "draw", "De-Digivolve": "strip", Recovery: "recovery", "Digi-Burst": "digiburst", Digisorption: "digisorption" };
   const TEXT_TOOLS = [
@@ -1153,8 +1217,6 @@
     }
 
     function matchupView(A) {
-      const MU = meta.matchups || { plans: [] };
-      const planFor = new Map(MU.plans.map((p) => [p.vs, p]));
       const best = A.similar[0];
       const match = best && best.sim >= 0.45 ? best.a : null;
       const mainColor = A.mainColors[0] && A.mainColors[0][0];
@@ -1167,35 +1229,24 @@
           : h("p", { class: "small muted" }, "No se parece a ninguna lista conocida."),
         h("p", { class: "small faint" }, "Similitud por copias compartidas con la lista más cercana de cada arquetipo."));
 
-      const plan = match && planFor.get(match.id);
       if (match) {
-        kids.push(h("div", { class: "group-title" }, `Te hacen counter (como ${match.name})`));
-        if (plan && plan.counters.length) {
-          kids.push(h("div", { class: "row", style: "gap:6px" }, plan.counters.map((id) => archById.get(id)).filter(Boolean).map((a) =>
-            h("a", { class: "pill", href: `#/mazo/${a.id}` }, tierBadge(a.tier), dots(a.colors), a.name))),
-          plan.counterNote ? h("p", { class: "small muted" }, plan.counterNote) : null);
-        }
-        if (plan) kids.push(h("p", { class: "small" }, "Lo que te castiga: ", plan.weakTo.map((t) => h("span", { class: "pill", title: TOOL_HELP[t] || "" }, TOOL_LABEL[t] || t))));
-        if ((match.weaknesses || []).length) kids.push(h("ul", { class: "clean cons small" }, match.weaknesses.map((w) => h("li", null, w))));
-        const beats = MU.plans.filter((p) => p.counters.includes(match.id)).map((p) => archById.get(p.vs)).filter(Boolean);
-        if (beats.length) kids.push(h("div", { class: "group-title" }, "Le haces counter a"),
-          h("div", { class: "row", style: "gap:6px" }, beats.map((a) => h("a", { class: "pill", href: `#/mazo/${a.id}` }, tierBadge(a.tier), dots(a.colors), a.name))));
-        if (plan) kids.push(h("details", null, h("summary", { class: "small", style: "cursor:pointer" }, "Cómo te juegan los rivales"), h("ul", { class: "clean small" }, plan.plan.map((x) => h("li", null, x)))));
+        kids.push(h("div", { class: "group-title" }, `Tu mazo juega como ${match.name}`), matchupBlock(match) || h("p", { class: "small muted" }, "Las fuentes no tienen datos de matchup para este arquetipo."));
       } else if (mainColor) {
-        // Sin arquetipo claro: por color principal.
-        const vsColor = MU.plans.filter((p) => ((archById.get(p.vs) || {}).colors || []).includes(mainColor));
-        const counterArchs = [...new Set(vsColor.flatMap((p) => p.counters))].map((id) => archById.get(id)).filter(Boolean);
+        // Sin arquetipo claro: counters de los mazos de tu color principal.
+        const ids = new Map();
+        for (const a of meta.archetypes.filter((x) => x.colors.includes(mainColor))) for (const [o, src] of muCounters.get(a.id) || []) ids.set(o, src);
+        const archs = [...ids.keys()].map((id) => archById.get(id)).filter((a) => !a.colors.includes(mainColor) || a.colors.length > 1).sort((x, y) => y.score - x.score);
         kids.push(h("div", { class: "group-title" }, `Counters habituales de los mazos ${(COLOR_ES[mainColor] || mainColor).toLowerCase()}s`),
-          counterArchs.length ? h("div", { class: "row", style: "gap:6px" }, counterArchs.map((a) => h("a", { class: "pill", href: `#/mazo/${a.id}` }, tierBadge(a.tier), dots(a.colors), a.name)))
-            : h("p", { class: "small muted" }, "La guía de matchups no recoge counters para este color."));
+          archs.length ? h("div", { class: "row", style: "gap:6px" }, archs.map((a) => archPill(a)))
+            : h("p", { class: "small muted" }, "Las fuentes no recogen counters para este color."));
       }
 
       // Tu mazo contra los mazos top: ¿tienes las herramientas que los castigan?
       const verdict = (n) => (n >= 8 ? ["ok", "Bien equipado"] : n >= 3 ? ["mid", "Algo de respuesta"] : ["bad", "Sin respuesta"]);
-      kids.push(h("div", { class: "group-title" }, "Tu mazo contra los mazos de la guía"),
+      kids.push(h("div", { class: "group-title" }, "Tu mazo contra el meta"),
         h("div", { class: "tablewrap" }, h("table", { class: "edvs" },
           h("thead", null, h("tr", null, ["Rival", "Lo que le castiga", "Tus copias", ""].map((t) => h("th", null, t)))),
-          h("tbody", null, MU.plans.map((p) => {
+          h("tbody", null, MU.plans.filter((p) => p.weakTo.length && archById.has(p.vs)).sort((x, y) => archById.get(y.vs).score - archById.get(x.vs).score).map((p) => {
             const a = archById.get(p.vs);
             if (!a) return null;
             const have = p.weakTo.map((t) => [t, A.tools[t] || 0]);

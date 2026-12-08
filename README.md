@@ -42,7 +42,7 @@ python3 -I scripts/bundle.py data                      # genera data/bundle.js
 
 Para marcar un arquetipo como **mazo en desarrollo**, añádele en `data/meta.json` un campo `outlook` con `label`, `text` y `sources`. Un arquetipo sin ningún tier en `tiers` se muestra como «Sin valorar» y no entra en la tier list. Las listas añadidas a mano van en `extraDecks` (mismo formato que `decks.json`) y se asignan al arquetipo por `deckMatch`.
 
-Los counters del editor salen de `matchups` en `data/meta.json`: por cada mazo (`vs`), los arquetipos que lo castigan (`counters`), los efectos que le hacen daño (`weakTo`, con las claves de `TOOLS` en `assets/app.js`), tech por color y el plan de juego. El bundle avisa si algún arquetipo o carta citada no existe.
+Los counters (en el editor y en la página de cada mazo) salen de `matchups` en `data/meta.json`: por cada mazo (`vs`), los arquetipos que lo castigan según digimonalysiondecks.com (`counters`), las notas de su guía de simbozz.gg (`notes`: rivales, veredicto `+`/`-`/vacío y texto; las de categorías llevan `label` y no cuentan como counter), los efectos que le hacen daño (`weakTo`, con las claves de `TOOLS` en `assets/app.js`), tech por color y el plan de juego. El bundle avisa si algún arquetipo o carta citada no existe.
 
 Para cambiar la tier list solo hay que editar `data/meta.json` (el tier de cada fuente en `tiers`) y volver a ejecutar `scripts/bundle.py`. El bundle avisa si un mazo no encaja en ningún arquetipo o si una carta clave no existe.
 

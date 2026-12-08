@@ -107,6 +107,7 @@ bad_keys = [(a["id"], k) for a in meta["archetypes"] for k in a.get("keyCards", 
 arch_ids = {a["id"] for a in meta["archetypes"]}
 bad_mu = [(p["vs"], x) for p in meta.get("matchups", {}).get("plans", [])
           for x in [p["vs"], *p.get("counters", [])] if x not in arch_ids]
+bad_mu += [(p["vs"], o) for p in meta.get("matchups", {}).get("plans", []) for n in p.get("notes", []) for o in n["vs"] if o not in arch_ids]
 bad_mu += [(p["vs"], cid) for p in meta.get("matchups", {}).get("plans", []) for t in p.get("tech", []) for cid in t["cards"] if cid not in byId]
 
 bundle = {"cards": cards, "packs": packs, "decks": decks, "meta": meta, "usage": usage}

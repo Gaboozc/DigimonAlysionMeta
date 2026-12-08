@@ -371,3 +371,14 @@ h1 .devtag { font-size: .8rem; vertical-align: 6px; }
   .edsim li { grid-template-columns: auto minmax(0, 1fr) auto 48px; }
   .edsim li .track, .edsim li > .faint { display: none; }
 }
+
+/* ---------- notas de matchup ---------- */
+.munotes { margin-top: 10px; }
+.munotes-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
+.munotes-list li { background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; }
+.munotes-list .muhead { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: .9rem; }
+.munotes-list .muhead a { color: var(--text); font-weight: 600; }
+.munotes-list .muhead .tier { min-width: 20px; height: 20px; font-size: .72rem; }
+.munotes-list p { margin: 4px 0 0; }
+.verdict { padding: 1px 8px; border-radius: 99px; background: var(--panel); border: 1px solid var(--line); color: var(--muted); }
+.verdict.ok, .verdict.mid, .verdict.bad { background: transparent; border-color: currentColor; }
