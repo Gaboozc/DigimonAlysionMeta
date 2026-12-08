@@ -425,7 +425,7 @@
           colorFn: (k) => cssColor(Object.keys(COLOR_ES).find((c) => COLOR_ES[c] === k) || "accent"),
         }),
         d.notes && d.notes.length ? h("div", null, h("div", { class: "group-title" }, d.proposal ? "Cómo funciona" : "Notas de la fuente (inglés)"), d.notes.map((n) => h("p", { class: "small muted" }, n))) : null,
-        h("div", { class: "row", style: "margin-top:10px" }, copyBtn, d.id ? h("a", { class: "btn primary", href: `#/editor/${encodeURIComponent(d.id)}` }, "Abrir en el editor") : null, d.url ? h("a", { class: "btn", href: d.url, target: "_blank", rel: "noopener" }, "Fuente ↗") : null)));
+        h("div", { class: "row", style: "margin-top:10px" }, copyBtn, d.id ? h("a", { class: "btn primary", href: d.proposal ? `#/deck/${encodeURIComponent(d.id)}` : `#/builder/${encodeURIComponent(d.id)}` }, d.proposal ? "Ver en Decks personalizados" : "Copiar al Deck Builder") : null, d.url ? h("a", { class: "btn", href: d.url, target: "_blank", rel: "noopener" }, "Fuente ↗") : null)));
   }
 
   function viewDeck(id) {
@@ -595,7 +595,7 @@
         h("details", { style: "margin-top:10px" }, h("summary", { class: "muted", style: "cursor:pointer" }, p.list ? `Ver la lista (${p.cards.length} cartas distintas)` : `Ver las ${p.cards.length} cartas`),
           h("div", { class: "cardgrid small", style: "margin-top:10px" }, p.list ? p.list.map((l) => cardTile(l.id, { qty: l.qty })) : p.cards.map((id) => cardTile(id))),
           p.source ? h("p", { class: "small faint", style: "margin:8px 0 0" }, "Lista según ", h("a", { href: p.source, target: "_blank", rel: "noopener" }, "Game8"), ".") : null,
-          p.list ? h("a", { class: "btn", href: `#/editor/pack:${p.code}`, style: "margin-top:8px" }, "Abrir en el editor") : null));
+          p.list ? h("a", { class: "btn", href: `#/builder/pack:${p.code}`, style: "margin-top:8px" }, "Copiar al Deck Builder") : null));
     };
     return [
       h("h1", null, "Sobres y mazos de inicio"),
@@ -912,7 +912,7 @@
     if (name) ed.name = name;
     edSave();
   }
-  const shareUrl = (cards) => `${location.origin}${location.pathname}#/editor/${encodeURIComponent([...cards].map(([id, q]) => `${id}:${q}`).join(","))}`;
+  const shareUrl = (cards) => `${location.origin}${location.pathname}#/builder/${encodeURIComponent([...cards].map(([id, q]) => `${id}:${q}`).join(","))}`;
   // Resumen de un mazo para las fichas de «Mis mazos».
   function deckSummary(cards) {
     let main = 0, eggs = 0, cp = 0;
@@ -949,8 +949,8 @@
   const edText = () => deckText(ed.cards);
   const edShareUrl = () => shareUrl(ed.cards);
 
-  function deckAnalysis() {
-    const rows = [...ed.cards].map(([id, qty]) => ({ id, qty, c: cardById.get(id) })).filter((r) => r.c);
+  function deckAnalysis(cards = ed.cards) {
+    const rows = [...cards].map(([id, qty]) => ({ id, qty, c: cardById.get(id) })).filter((r) => r.c);
     const main = rows.filter((r) => !isEgg(r.c)), eggs = rows.filter((r) => isEgg(r.c));
     const nMain = main.reduce((s, r) => s + r.qty, 0), nEggs = eggs.reduce((s, r) => s + r.qty, 0);
     const sum = (list, f) => list.reduce((s, r) => s + (f(r) ? r.qty : 0), 0);
@@ -1054,11 +1054,11 @@
       const pack = arg.startsWith("pack:") && packByCode.get(arg.slice(5));
       const mine = arg.startsWith("mio:") && store.decks.find((d) => d.id === arg.slice(4));
       if (mine) selectDeck(mine.id);
-      else if (deck) newDeck(deck.proposal ? deck.name : `${deck.name} (copia)`, listToMap(deck.cards), `deck:${deck.id}`);
+      else if (deck) newDeck(`${deck.name} (copia)`, listToMap(deck.cards), `deck:${deck.id}`);
       else if (pack && pack.list) newDeck(`${pack.code} ${pack.name}`, listToMap(pack.list), `pack:${pack.code}`);
       else if (arg === "nuevo") { const empty = store.decks.find((d) => !d.cards.size); empty ? selectDeck(empty.id) : newDeck("Mazo nuevo", new Map()); }
       else if (arg.includes(":")) newDeck("Mazo compartido", listToMap(arg.split(",").map((s) => s.split(":")).map(([id, q]) => ({ id, qty: Number(q) || 1 }))), `share:${arg}`);
-      history.replaceState(null, "", "#/editor");
+      history.replaceState(null, "", "#/builder");
     }
     ensureDeck();
     const openImport = pendingImport;
@@ -1161,7 +1161,7 @@
       if (!v) return;
       const deck = DB.decks.find((d) => d.id === v);
       const pack = v.startsWith("pack:") && packByCode.get(v.slice(5));
-      if (deck) newDeck(deck.proposal ? deck.name : `${deck.name} (copia)`, listToMap(deck.cards), `deck:${deck.id}`);
+      if (deck) newDeck(`${deck.name} (copia)`, listToMap(deck.cards), `deck:${deck.id}`);
       else if (pack) newDeck(`${pack.code} ${pack.name}`, listToMap(pack.list), `pack:${pack.code}`);
       render();
     } },
@@ -1175,9 +1175,32 @@
       setTimeout(() => (b.textContent = label), 1600);
     } }, label);
 
+    // El mazo se ve como un mat (cartas) o como lista de texto.
+    let deckMode = localStorage.getItem("alysion-deckmode") === "lista" ? "lista" : "mat";
+    const modeBtns = h("div", { class: "seg", role: "group", "aria-label": "Vista del mazo" }, [["mat", "Mat"], ["lista", "Lista"]].map(([m, t]) =>
+      h("button", { type: "button", "data-m": m, "aria-pressed": String(deckMode === m), onclick: () => {
+        deckMode = m;
+        try { localStorage.setItem("alysion-deckmode", m); } catch { /* bloqueado */ }
+        for (const b of modeBtns.children) b.setAttribute("aria-pressed", String(b.dataset.m === m));
+        update();
+      } }, t)));
     function deckList(A) {
-      if (!A.rows.length) return h("p", { class: "muted small" }, "Tu mazo está vacío. Añade cartas con «+» en el buscador, carga una lista del meta o importa una lista de texto.");
+      if (!A.rows.length) return h("div", { class: "mat empty" }, h("p", null, "Tu mat está vacío."), h("p", { class: "small" }, "Busca cartas a la izquierda y pulsa «+»: irán apareciendo aquí. También puedes partir de una lista del meta o importar una lista de texto."));
       const groups = [["Digi-Egg", "Digi-Huevos"], ["Digimon", "Digimon"], ["Tamer", "Tamers"], ["Option", "Options"]];
+      const ids = A.rows.map((x) => x.id);
+      if (deckMode === "mat") return h("div", { class: "mat" }, groups.map(([t, label]) => {
+        const g = A.rows.filter((r) => r.c.type === t).sort((a, b) => byCardOrder(a.id, b.id));
+        if (!g.length) return null;
+        return [h("div", { class: "group-title" }, `${label} · ${g.reduce((s, r) => s + r.qty, 0)}`),
+          h("div", { class: "matgrid" }, g.map((r) => h("div", { class: "matcard" },
+            h("button", { class: "card", type: "button", "data-card": r.id, "aria-label": `${r.c.name} (${r.id})`, onclick: () => openCard(r.id, ids) },
+              cardImg(r.id, `${r.c.name} (${r.id})`), h("span", { class: "qty" }, `×${r.qty}`),
+              RESTRICTED.has(r.id) ? h("span", { class: "badge" }, "R1") : null),
+            h("div", { class: "pickbar" },
+              h("button", { class: "btn mini", type: "button", "aria-label": `Quitar ${r.c.name}`, onclick: () => change(r.id, -1) }, "−"),
+              h("b", { class: "pq" }, r.qty),
+              h("button", { class: "btn mini", type: "button", "aria-label": `Añadir ${r.c.name}`, onclick: () => change(r.id, +1) }, "+")))))];
+      }));
       return groups.map(([t, label]) => {
         const g = A.rows.filter((r) => r.c.type === t).sort((a, b) => byCardOrder(a.id, b.id));
         if (!g.length) return null;
@@ -1368,12 +1391,13 @@
       store.decks.map((d) => h("option", { value: d.id, selected: d.id === ed.id }, `${d.name || "Sin nombre"} · ${deckSummary(d.cards).main}/50`)),
       h("option", { value: "__new" }, "＋ Mazo nuevo"));
     const deckPanel = h("aside", { class: "panel eddeck", id: "ed-deck" },
-      h("div", { class: "row mybar" }, h("a", { class: "small", href: "#/builder" }, "← Mis mazos"), mySel,
+      h("div", { class: "row mybar" }, h("a", { class: "small", href: "#/decks" }, "← Mis mazos"), mySel,
         h("button", { class: "btn mini", type: "button", title: "Duplicar este mazo", onclick: () => { newDeck(`${ed.name || "Mazo"} (copia)`, new Map(ed.cards)); render(); flash("Mazo duplicado."); } }, "⧉"),
         h("button", { class: "btn mini", type: "button", title: "Borrar este mazo", onclick: () => { if (confirm(`¿Borrar «${ed.name || "Sin nombre"}»?`)) { deleteDeck(ed.id); render(); } } }, "🗑")),
       h("div", { class: "row" }, nameIn),
-      counter,
+      h("div", { class: "row" }, counter, h("span", { class: "spacer" }), modeBtns),
       h("div", { class: "row", style: "gap:6px;margin:10px 0" },
+        h("a", { class: "btn primary", href: `#/deck/mio:${ed.id}`, title: "Ver el mazo guardado" }, "Guardar y ver"),
         deckSel,
         h("button", { class: "btn", type: "button", onclick: () => { importPanel.hidden = !importPanel.hidden; if (!importPanel.hidden) importBox.focus(); } }, "Importar"),
         copyBtn("Copiar lista", edText, "¡Copiada!"),
@@ -1384,9 +1408,9 @@
     if (openImport) { importPanel.hidden = false; setTimeout(() => importBox.focus(), 0); }
     const jump = h("button", { class: "btn primary edjump", type: "button", onclick: () => deckPanel.scrollIntoView({ block: "start" }) }, "Ver mazo ↓");
     return [
-      h("p", null, h("a", { href: "#/builder" }, "← Deck Builder")),
-      h("h1", null, "Editor de mazos"),
-      h("p", { class: "muted" }, "Monta o prueba un mazo y mira sus estadísticas: curva, probabilidades de robo, líneas de digievolución, sinergias entre cartas y qué mazos (y colores) le hacen counter. Todo se guarda solo en «Mis mazos», en este navegador."),
+      h("div", { class: "row" }, h("h1", { style: "margin:.2em 0" }, "Deck Builder"), h("span", { class: "spacer" }),
+        h("a", { class: "btn", href: "#/decks" }, "Decks personalizados →")),
+      h("p", { class: "muted" }, "Busca cartas y pulsa «+»: van cayendo en tu mat. Abajo tienes las estadísticas: curva, probabilidades de robo, líneas de digievolución, sinergias y qué mazos le hacen counter. Los cambios se guardan solos en «Decks personalizados» (en este navegador)."),
       h("div", { class: "editor" },
         h("div", { class: "edpick" },
           h("div", { class: "filters" },
@@ -1403,18 +1427,20 @@
     ];
   }
 
-  // ---------- vista: Deck Builder («Mis mazos» y mazos personalizados) ----------
-  function viewBuilder() {
-    const fmtDate = (t) => (t ? new Date(t).toLocaleDateString("es-ES", { day: "numeric", month: "short", year: "numeric" }) : "");
-    const shareBtn = (cards) => h("button", { class: "btn mini wide", type: "button", onclick: async (e) => {
-      const b = e.currentTarget;
-      try { await navigator.clipboard.writeText(shareUrl(cards)); b.textContent = "¡Enlace copiado!"; } catch { b.textContent = "No se pudo copiar"; }
-      setTimeout(() => (b.textContent = "Compartir"), 1600);
-    } }, "Compartir");
+  // ---------- vista: Decks personalizados (mazos guardados) ----------
+  const fmtDate = (t) => (t ? new Date(t).toLocaleDateString("es-ES", { day: "numeric", month: "short", year: "numeric" }) : "");
+  const clipBtn = (label, getText, done, cls = "btn mini wide") => h("button", { class: cls, type: "button", onclick: async (e) => {
+    const b = e.currentTarget;
+    try { await navigator.clipboard.writeText(getText()); b.textContent = done; } catch { b.textContent = "No se pudo copiar"; }
+    setTimeout(() => (b.textContent = label), 1600);
+  } }, label);
+  const shareBtn = (cards, cls) => clipBtn("Compartir", () => shareUrl(cards), "¡Enlace copiado!", cls);
+
+  function viewSaved() {
     const deckCard = ({ name, cards, href, meta: info, actions, badge }) => {
       const S = deckSummary(cards);
       return h("article", { class: "mydeck" },
-        h("a", { class: "mythumb", href, "aria-label": `Abrir ${name}` }, S.key ? cardImg(S.key, name) : h("span", { class: "noimg" })),
+        h("a", { class: "mythumb", href, "aria-label": `Ver ${name}` }, S.key ? cardImg(S.key, name) : h("span", { class: "noimg" })),
         h("div", { class: "mybody" },
           h("div", { class: "row", style: "gap:6px" }, h("a", { class: "myname", href }, name || "Sin nombre"), badge || null),
           h("div", { class: "row small muted", style: "gap:6px" }, dots(S.colors),
@@ -1429,16 +1455,17 @@
     const drawMine = () => {
       mineTitle.textContent = `Mis mazos (${store.decks.length})`;
       mine.replaceChildren(...(store.decks.length ? store.decks.map((d) => deckCard({
-        name: d.name, cards: d.cards, href: `#/editor/mio:${d.id}`, meta: `Editado el ${fmtDate(d.updated)}`,
+        name: d.name, cards: d.cards, href: `#/deck/mio:${d.id}`, meta: `Editado el ${fmtDate(d.updated)}`,
         actions: [
-          h("a", { class: "btn mini wide primary", href: `#/editor/mio:${d.id}` }, "Editar"),
+          h("a", { class: "btn mini wide primary", href: `#/deck/mio:${d.id}` }, "Ver mazo"),
+          h("a", { class: "btn mini wide", href: `#/builder/mio:${d.id}` }, "Editar"),
           h("button", { class: "btn mini wide", type: "button", onclick: () => { newDeck(`${d.name || "Mazo"} (copia)`, new Map(d.cards)); drawMine(); } }, "Duplicar"),
           shareBtn(d.cards),
           h("button", { class: "btn mini wide", type: "button", onclick: () => { if (confirm(`¿Borrar «${d.name || "Sin nombre"}»? No se puede deshacer.`)) { deleteDeck(d.id); drawMine(); } } }, "Borrar"),
         ],
       })) : [h("div", { class: "panel empty" },
-        h("p", { style: "margin-top:0" }, "Todavía no tienes mazos. Crea uno desde cero o parte de una lista del meta o de un mazo de la Tienda."),
-        h("a", { class: "btn primary", href: "#/editor/nuevo" }, "＋ Crear mi primer mazo"))]));
+        h("p", { style: "margin-top:0" }, "Todavía no tienes mazos guardados. Ármalo en el Deck Builder: se guarda aquí solo."),
+        h("a", { class: "btn primary", href: "#/builder/nuevo" }, "＋ Crear mi primer mazo"))]));
     };
     drawMine();
 
@@ -1450,46 +1477,103 @@
 
     return [
       h("div", { class: "hero" }, h("div", null,
-        h("h1", null, "Deck Builder"),
-        h("p", { class: "muted", style: "max-width:760px" }, "Arma tus propios mazos con todas las cartas de Digimon Alysion. El editor comprueba las reglas (50 cartas, hasta 5 Digi-Huevos, máximo 4 copias) y te enseña estadísticas, sinergias y qué mazos del meta le hacen counter.")),
+        h("h1", null, "Decks personalizados"),
+        h("p", { class: "muted", style: "max-width:760px" }, "Aquí se guardan los mazos que armas en el Deck Builder y los mazos personalizados de la web. Ábrelos para verlos y, si quieres cambiarlos, pulsa «Editar»: se abren en el Deck Builder.")),
         h("div", { class: "row" },
-          h("a", { class: "btn primary", href: "#/editor/nuevo" }, "＋ Nuevo mazo"),
-          h("a", { class: "btn", href: "#/editor/nuevo", onclick: () => { pendingImport = true; } }, "Importar una lista"))),
+          h("a", { class: "btn primary", href: "#/builder/nuevo" }, "＋ Nuevo mazo"),
+          h("a", { class: "btn", href: "#/builder/nuevo", onclick: () => { pendingImport = true; } }, "Importar una lista"))),
 
       mineTitle,
       h("p", { class: "small muted" }, "Se guardan solo en este navegador: no hace falta cuenta. Para enseñarle un mazo a alguien usa «Compartir»: el enlace abre una copia en su Deck Builder."),
       mine,
 
       custom.length ? [
-        h("h2", null, "Mazos personalizados"),
+        h("h2", null, "Mazos de la web"),
         h("p", { class: "small muted" }, "Mazos armados en esta web a partir del texto de las cartas. Son ideas para probar: no salen de las tier lists ni de partidas reales."),
-        h("div", { class: "mydecks" }, custom.map((d) => {
-          const a = archById.get(d.archetype_id);
-          return deckCard({ name: d.name, cards: listToMap(d.cards), href: `#/editor/${encodeURIComponent(d.id)}`,
-            badge: h("span", { class: "devtag" }, "Deck personalizado"),
-            meta: (d.notes || [])[1] || d.notes[0],
-            actions: [
-              h("a", { class: "btn mini wide primary", href: `#/editor/${encodeURIComponent(d.id)}` }, "Abrir en el builder"),
-              a ? h("a", { class: "btn mini wide", href: `#/mazo/${a.id}` }, `Ver ${a.name}`) : null,
-              shareBtn(listToMap(d.cards)),
-            ] });
-        }))] : null,
+        h("div", { class: "mydecks" }, custom.map((d) => deckCard({ name: d.name, cards: listToMap(d.cards), href: `#/deck/${encodeURIComponent(d.id)}`,
+          badge: h("span", { class: "devtag" }, "Deck personalizado"),
+          meta: (d.notes || [])[1] || (d.notes || [])[0],
+          actions: [
+            h("a", { class: "btn mini wide primary", href: `#/deck/${encodeURIComponent(d.id)}` }, "Ver mazo"),
+            h("a", { class: "btn mini wide", href: `#/builder/${encodeURIComponent(d.id)}` }, "Editar"),
+            shareBtn(listToMap(d.cards)),
+          ] })))] : null,
 
       h("h2", null, "Empieza desde una lista del meta"),
-      h("p", { class: "small muted" }, "Abre una copia en «Mis mazos» y cámbiala a tu gusto; la lista original no se toca."),
+      h("p", { class: "small muted" }, "Abre una copia en el Deck Builder y cámbiala a tu gusto; la lista original no se toca."),
       h("div", { class: "row", style: "gap:6px" }, topStarts.map((d) => {
         const a = archById.get(d.archetype_id);
-        return h("a", { class: "pill", href: `#/editor/${encodeURIComponent(d.id)}` }, tierBadge(a.tier), dots(a.colors), a.name);
+        return h("a", { class: "pill", href: `#/builder/${encodeURIComponent(d.id)}` }, tierBadge(a.tier), dots(a.colors), a.name);
       }), h("a", { class: "pill", href: "#/mazos" }, "Todos los mazos →")),
     ];
   }
 
+  // Un mazo guardado (tuyo o de la web), tal cual: cartas, resumen y botón «Editar».
+  function viewSavedDeck(arg) {
+    const mine = arg.startsWith("mio:") && store.decks.find((d) => d.id === arg.slice(4));
+    const site = !mine && DB.decks.find((d) => d.id === arg);
+    if (!mine && !site) return [h("p", null, h("a", { href: "#/decks" }, "← Decks personalizados")), h("h1", null, "Mazo no encontrado"),
+      h("p", { class: "muted" }, "Puede que lo hayas borrado o que se guardara en otro navegador.")];
+    const cards = mine ? mine.cards : listToMap(site.cards);
+    const name = mine ? mine.name || "Sin nombre" : site.name;
+    const A = deckAnalysis(cards);
+    const S = deckSummary(cards);
+    const editHref = mine ? `#/builder/mio:${mine.id}` : `#/builder/${encodeURIComponent(site.id)}`;
+    const arch = site && site.archetype_id && archById.get(site.archetype_id);
+    const ids = A.rows.map((r) => r.id);
+    const groups = [["Digi-Egg", "Digi-Huevos"], ["Digimon", "Digimon"], ["Tamer", "Tamers"], ["Option", "Options"]];
+    const curve = Object.entries(A.curve);
+    const maxC = Math.max(1, ...curve.map((c) => c[1]));
+
+    return [
+      h("p", null, h("a", { href: "#/decks" }, "← Decks personalizados")),
+      h("section", { class: "deckhead" },
+        S.key ? h("button", { class: "card", type: "button", onclick: () => openCard(S.key, ids) }, cardImg(S.key, name)) : h("div"),
+        h("div", null,
+          h("div", { class: "row muted small" }, dots(S.colors), mine ? `Tu mazo · editado el ${fmtDate(mine.updated)}` : `${site.source}${site.author ? " · " + site.author : ""}`),
+          h("h1", { style: "margin:.2em 0" }, name, " ", site && site.proposal ? h("span", { class: "devtag" }, "Deck personalizado") : null),
+          h("div", { class: "row small", style: "gap:8px" },
+            h("span", { class: S.main === MAIN_SIZE ? "ok" : "warn" }, `${S.main}/50 cartas`), `· ${S.eggs} Digi-Huevos · ${fmt(S.cp)} CP ·`,
+            S.valid ? h("span", { class: "ok" }, "✔ mazo válido") : h("span", { class: "warn" }, "incompleto")),
+          h("div", { class: "row", style: "gap:8px;margin-top:12px" },
+            h("a", { class: "btn primary", href: editHref }, "✎ Editar en el Deck Builder"),
+            mine ? h("button", { class: "btn", type: "button", onclick: () => { const d = newDeck(`${name} (copia)`, new Map(cards)); location.hash = `#/deck/mio:${d.id}`; } }, "Duplicar") : null,
+            clipBtn("Copiar lista", () => deckText(cards), "¡Copiada!", "btn"),
+            shareBtn(cards, "btn"),
+            mine ? h("button", { class: "btn", type: "button", onclick: () => { if (confirm(`¿Borrar «${name}»? No se puede deshacer.`)) { deleteDeck(mine.id); location.hash = "#/decks"; } } }, "Borrar") : null),
+          !mine ? h("p", { class: "small faint", style: "margin-bottom:0" }, "«Editar» guarda una copia en «Mis mazos»; este mazo no se modifica.") : null),
+        h("div")),
+
+      site && site.proposal ? h("div", { class: "notice devnotice" }, "Deck personalizado de esta web: lista teórica armada con el texto de las cartas; no sale de ninguna fuente ni de partidas reales.") : null,
+
+      h("div", { class: "decklayout", style: "margin-top:16px" },
+        h("div", { class: "mat" }, A.rows.length ? groups.map(([t, label]) => {
+          const g = A.rows.filter((r) => r.c.type === t).sort((a, b) => byCardOrder(a.id, b.id));
+          if (!g.length) return null;
+          return [h("div", { class: "group-title" }, `${label} · ${g.reduce((s, r) => s + r.qty, 0)}`),
+            h("div", { class: "cardgrid small" }, g.map((r) => cardTile(r.id, { qty: r.qty, badge: RESTRICTED.has(r.id) ? "R1" : null })))];
+        }) : h("p", { class: "muted" }, "Este mazo está vacío. Pulsa «Editar» para añadir cartas.")),
+        h("aside", { class: "panel", style: "align-self:start" },
+          A.issues.length ? h("ul", { class: "clean small" }, A.issues.map((x) => h("li", { class: "warn" }, x)))
+            : h("p", { class: "small ok", style: "margin-top:0" }, "✔ 50 cartas, huevos y copias dentro del límite."),
+          h("div", { class: "group-title" }, "Curva"),
+          h("div", { class: "curve" }, curve.map(([k, v]) => h("div", { class: "col" }, h("span", { class: "v" }, v || ""), h("span", { class: "colbar", style: `height:${(v / maxC) * 80}%` }), h("span", { class: "k" }, k)))),
+          h("div", { class: "group-title" }, "Colores"),
+          bars(A.mainColors.map(([c, v]) => [COLOR_ES[c] || c, v]), { colorFn: (k) => cssColor(COLORS.find((c) => COLOR_ES[c] === k) || "accent") }),
+          A.similar.length ? [h("div", { class: "group-title" }, "Se parece a"),
+            h("div", { class: "row", style: "gap:6px" }, A.similar.slice(0, 3).map((x) => h("a", { class: "pill", href: `#/mazo/${x.a.id}` }, tierBadge(x.a.tier), x.a.name, h("span", { class: "faint" }, ` ${pct(x.sim)}`))))] : null,
+          arch ? h("p", { class: "small" }, "Arquetipo: ", h("a", { href: `#/mazo/${arch.id}` }, arch.name), " (matchups y counters).") : null,
+          site && site.notes && site.notes.length ? [h("div", { class: "group-title" }, site.proposal ? "Cómo funciona" : "Notas"), site.notes.map((n) => h("p", { class: "small muted" }, n))] : null,
+          h("p", { class: "small faint" }, "Probabilidades de robo, sinergias y counters completos: ", h("a", { href: editHref }, "ábrelo en el Deck Builder"), "."))),
+    ];
+  }
+
   // ---------- enrutador ----------
-  const routes = { meta: viewMeta, mazos: viewDecks, mazo: viewDeck, lista: viewCommunityDeck, cartas: viewCards, sobres: viewPacks, tienda: viewShop, builder: viewBuilder, editor: viewEditor, guia: viewGuide };
+  const routes = { meta: viewMeta, mazos: viewDecks, mazo: viewDeck, lista: viewCommunityDeck, cartas: viewCards, sobres: viewPacks, tienda: viewShop, builder: viewEditor, editor: viewEditor, decks: viewSaved, deck: viewSavedDeck, guia: viewGuide };
   function render() {
     const [name, arg] = location.hash.replace(/^#\/?/, "").split("/");
     const view = routes[name] || viewMeta;
-    const nav = name === "mazo" || name === "lista" ? "mazos" : name === "editor" ? "builder" : routes[name] ? name : "meta";
+    const nav = name === "mazo" || name === "lista" ? "mazos" : name === "editor" ? "builder" : name === "deck" ? "decks" : routes[name] ? name : "meta";
     document.querySelectorAll(".nav a").forEach((a) => a.classList.toggle("active", a.dataset.route === nav));
     app.replaceChildren(...[view(decodeURIComponent(arg || ""))].flat(Infinity).filter(Boolean));
   }
