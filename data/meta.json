@@ -2020,21 +2020,21 @@
       "author": "Armado en esta web, sin probar en ranked",
       "official": false,
       "proposal": true,
-      "archetype": "Reboot / Blocker",
+      "archetype": "Swarm / Reboot",
       "notes": [
-        "Lista teórica montada con el texto de las cartas: ninguna fuente publica todavía un Diaboromon con Reboot. Úsala como punto de partida y pruébala.",
-        "Objetivo: un Diaboromon muy difícil de quitar, que ataca en tu turno y vuelve a estar listo para bloquear en el del rival. Pocas Options (7): el mazo gana con Digimon y Tamers, no con trucos.",
-        "Pila ideal: Kapurimon (BT2-005) → ToyAgumon (BT2-055, heredado: Reboot) → Greymon (BT2-057, con Reboot gana Jamming) → Megadramon (ST5-11, heredado: Blocker) o MetalGreymon (BT2-063, con Reboot gana Security A. +1) → Diaboromon. Así Diaboromon tiene Reboot, Blocker, Jamming y +1000 DP.",
-        "Protección: Craniamon (BT3-075) impide que el rival borre con efectos a tus Digimon con Blocker (tu Diaboromon lo tiene gracias a Megadramon o Spreading Despair). Breath of the Gods le da Reboot si te falta ToyAgumon y lo protege del -DP y de volver a la mano o al mazo. En combate, Diaboromon (BT2-082) se salva borrando un token: sus tokens hacen de escudo, no de swarm.",
-        "Tamers: Joe Kido (BT3-095) da 1 memoria por turno si tienes un Blocker; Tai Kamiya (ST5-14) desgira un Digimon cuando bloqueas, para bloquear otra vez. Ambos salen gratis desde la seguridad.",
-        "Infermon (BT2-062) abarata en 1 la digievolución a Diaboromon. Infinity Cannon es la única carta de removal: el plan es aguantar y golpear con Diaboromon, no limpiar la mesa.",
+        "Lista teórica montada con el texto de las cartas a partir del Diaboromon de MetaAlysion: ninguna fuente publica todavía un Diaboromon con Reboot. Úsala como punto de partida y pruébala.",
+        "Igual que el Diaboromon normal en lo alto: Diaboromon BT2-082 ×3 y P-016 ×3, Machinedramon ×2, Millenniummon ×2, Izzy Izumi ×2 y solo las 4 Spreading Despair. Lo único que cambia son los niveles 2 a 5, que ahora preparan una pila con Reboot.",
+        "Pila ideal: ToyAgumon (BT2-055, heredado: Reboot) → Greymon (BT2-057, con Reboot gana Jamming) → MetalGreymon (BT2-063, con Reboot gana Security A. +1) o Megadramon (ST5-11, heredado: Blocker) → Diaboromon. Tu Diaboromon ataca, se desgira en el turno rival gracias al Reboot y puede bloquear.",
+        "Tsumemon se queda como huevo: da +2000 DP en tu turno mientras tengas otro Digimon con su mismo nombre, y los tokens de Diaboromon cuentan. GrandGalemon (BD3-005) suma +1000 DP heredado en todos los turnos, y Keramon P-013 +1000 en el turno rival: más difícil de tumbar en combate.",
+        "Kurisarimon P-014 (Blocker) y Megadramon dan Blockers para defenderte mientras subes; Infermon BT2-062 abarata en 1 la digievolución a Diaboromon y Keramon BT2-053 / Kurisarimon BT2-059 dan robo y memoria como en la lista normal.",
+        "Tamers: se mantienen los 2 Izzy Izumi de la lista base. Alternativa a probar: Joe Kido (BT3-095), que da 1 memoria por turno si tienes un Blocker en juego.",
         "Los promos (P-013, P-014, P-016) se compran en la Tienda con monedas."
       ],
       "cards": [
         {
           "qty": 4,
-          "id": "BT2-005",
-          "name": "Kapurimon"
+          "id": "BT2-006",
+          "name": "Tsumemon"
         },
         {
           "qty": 4,
@@ -2042,19 +2042,14 @@
           "name": "ToyAgumon"
         },
         {
-          "qty": 2,
+          "qty": 4,
           "id": "BT2-053",
           "name": "Keramon"
         },
         {
-          "qty": 2,
+          "qty": 3,
           "id": "P-013",
           "name": "Keramon"
-        },
-        {
-          "qty": 2,
-          "id": "ST5-03",
-          "name": "Agumon"
         },
         {
           "qty": 4,
@@ -2062,19 +2057,14 @@
           "name": "Greymon"
         },
         {
-          "qty": 3,
+          "qty": 4,
           "id": "P-014",
           "name": "Kurisarimon"
         },
         {
-          "qty": 2,
+          "qty": 3,
           "id": "BT2-059",
           "name": "Kurisarimon"
-        },
-        {
-          "qty": 4,
-          "id": "ST5-11",
-          "name": "Megadramon"
         },
         {
           "qty": 4,
@@ -2083,48 +2073,48 @@
         },
         {
           "qty": 3,
+          "id": "ST5-11",
+          "name": "Megadramon"
+        },
+        {
+          "qty": 3,
           "id": "BT2-062",
           "name": "Infermon"
         },
         {
-          "qty": 4,
-          "id": "BT2-082",
-          "name": "Diaboromon"
+          "qty": 2,
+          "id": "BD3-005",
+          "name": "GrandGalemon"
         },
         {
-          "qty": 2,
+          "qty": 3,
           "id": "P-016",
           "name": "Diaboromon"
         },
         {
           "qty": 2,
-          "id": "BT3-075",
-          "name": "Craniamon"
+          "id": "BT2-066",
+          "name": "Machinedramon"
         },
         {
           "qty": 3,
-          "id": "BT3-095",
-          "name": "Joe Kido"
+          "id": "BT2-082",
+          "name": "Diaboromon"
         },
         {
           "qty": 2,
-          "id": "ST5-14",
-          "name": "Tai Kamiya"
+          "id": "BT2-083",
+          "name": "Millenniummon"
+        },
+        {
+          "qty": 2,
+          "id": "BT4-096",
+          "name": "Izzy Izumi"
         },
         {
           "qty": 4,
-          "id": "BT3-105",
-          "name": "Breath of the Gods"
-        },
-        {
-          "qty": 2,
           "id": "BD2-010",
           "name": "Spreading Despair"
-        },
-        {
-          "qty": 1,
-          "id": "BT2-106",
-          "name": "Infinity Cannon"
         }
       ],
       "total": 54
