@@ -2024,15 +2024,20 @@
       "notes": [
         "Lista teórica montada con el texto de las cartas a partir del Diaboromon de MetaAlysion: ninguna fuente publica todavía un Diaboromon con Reboot. Úsala como punto de partida y pruébala.",
         "Misma cima que el Diaboromon normal, sin Machinedramon: Diaboromon BT2-082 ×4 y P-016 ×4, Millenniummon ×2, Izzy Izumi ×2 y solo las 4 Spreading Despair. Lo que cambia son los niveles 3 a 5, que ahora preparan una pila con Reboot.",
-        "Pila ideal: ToyAgumon (BT2-055, heredado: Reboot) → Greymon (BT2-057, con Reboot gana Jamming) → MetalGreymon (BT2-063, con Reboot gana Security A. +1) → Diaboromon. Tu Diaboromon ataca con un chequeo extra, no muere contra la seguridad y se desgira en el turno rival gracias al Reboot.",
-        "Tsumemon se queda como huevo: da +2000 DP en tu turno mientras tengas otro Digimon con su mismo nombre, y los tokens de Diaboromon cuentan. GrandGalemon (BD3-005) suma +1000 DP heredado en todos los turnos, y Keramon P-013 +1000 en el turno rival: más difícil de tumbar en combate.",
+        "Pila ideal: Kapurimon (BT2-005, con Reboot +1000 DP) → ToyAgumon (BT2-055, heredado: Reboot) → Greymon (BT2-057, con Reboot gana Jamming) → MetalGreymon (BT2-063, con Reboot gana Security A. +1) → Diaboromon. Son las cuatro únicas cartas con heredado ligado al Reboot: tu Diaboromon ataca con un chequeo extra, no muere contra la seguridad y se desgira en el turno rival.",
+        "Huevos: 3 Kapurimon para la pila de Reboot y 2 Tsumemon, que dan +2000 DP en tu turno mientras tengas otro Digimon con su mismo nombre (los tokens de Diaboromon cuentan) para cuando no llegue ToyAgumon. GrandGalemon (BD3-005) suma +1000 DP heredado en todos los turnos, y Keramon P-013 +1000 en el turno rival.",
         "Sin Blockers fuera de la línea de Diaboromon: la defensa la ponen los tokens con el Blocker de Spreading Despair y Kurisarimon P-014, que es parte de la línea. Infermon BT2-062 ×4 abarata en 1 la digievolución a Diaboromon y Keramon BT2-053 / Kurisarimon BT2-059 dan robo y memoria como en la lista normal; Andromon (BD2-006) aporta removal al digievolucionar.",
         "Tamers: se mantienen los 2 Izzy Izumi de la lista base. Alternativa a probar: Joe Kido (BT3-095), que da 1 memoria por turno si tienes un Blocker en juego.",
         "Los promos (P-013, P-014, P-016) se compran en la Tienda con monedas."
       ],
       "cards": [
         {
-          "qty": 4,
+          "qty": 3,
+          "id": "BT2-005",
+          "name": "Kapurimon"
+        },
+        {
+          "qty": 2,
           "id": "BT2-006",
           "name": "Tsumemon"
         },
