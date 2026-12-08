@@ -2020,14 +2020,15 @@
       "author": "Armado en esta web, sin probar en ranked",
       "official": false,
       "proposal": true,
-      "archetype": "Swarm / Reboot",
+      "archetype": "Reboot / Blocker",
       "notes": [
         "Lista teórica montada con el texto de las cartas: ninguna fuente publica todavía un Diaboromon con Reboot. Úsala como punto de partida y pruébala.",
-        "Idea: sube la pila desde ToyAgumon (BT2-055), cuyo efecto heredado da Reboot. Con Reboot debajo, Greymon (BT2-057) da Jamming, MetalGreymon (BT2-063) da Security A. +1 y Kapurimon (BT2-005) +1000 DP a tu Diaboromon.",
-        "Diaboromon (BT2-082) crea un token en cada ataque y, con Reboot, se reactiva en el turno rival. Spreading Despair da Blocker a todos tus Diaboromon: atacas en tu turno y bloqueas en el suyo.",
-        "Beast Cyclone da Security A. +1 a todos tus Digimon con Blocker o Reboot, tokens incluidos si siguen con el Blocker de Spreading Despair; Diaboromon P-016 suma un chequeo por cada Diaboromon.",
-        "Breath of the Gods protege a tu Diaboromon del -DP y de volver a la mano o al mazo: responde a WarGreymon (-DP) y a Nidhoggmon (al fondo del mazo), dos de sus counters. Y como Nidhoggmon solo afecta a Digimon suspendidos, el Reboot también ayuda.",
-        "Los promos (P-013 a P-016) se compran en la Tienda con monedas."
+        "Objetivo: un Diaboromon muy difícil de quitar, que ataca en tu turno y vuelve a estar listo para bloquear en el del rival. Pocas Options (7): el mazo gana con Digimon y Tamers, no con trucos.",
+        "Pila ideal: Kapurimon (BT2-005) → ToyAgumon (BT2-055, heredado: Reboot) → Greymon (BT2-057, con Reboot gana Jamming) → Megadramon (ST5-11, heredado: Blocker) o MetalGreymon (BT2-063, con Reboot gana Security A. +1) → Diaboromon. Así Diaboromon tiene Reboot, Blocker, Jamming y +1000 DP.",
+        "Protección: Craniamon (BT3-075) impide que el rival borre con efectos a tus Digimon con Blocker (tu Diaboromon lo tiene gracias a Megadramon o Spreading Despair). Breath of the Gods le da Reboot si te falta ToyAgumon y lo protege del -DP y de volver a la mano o al mazo. En combate, Diaboromon (BT2-082) se salva borrando un token: sus tokens hacen de escudo, no de swarm.",
+        "Tamers: Joe Kido (BT3-095) da 1 memoria por turno si tienes un Blocker; Tai Kamiya (ST5-14) desgira un Digimon cuando bloqueas, para bloquear otra vez. Ambos salen gratis desde la seguridad.",
+        "Infermon (BT2-062) abarata en 1 la digievolución a Diaboromon. Infinity Cannon es la única carta de removal: el plan es aguantar y golpear con Diaboromon, no limpiar la mesa.",
+        "Los promos (P-013, P-014, P-016) se compran en la Tienda con monedas."
       ],
       "cards": [
         {
@@ -2041,7 +2042,7 @@
           "name": "ToyAgumon"
         },
         {
-          "qty": 4,
+          "qty": 2,
           "id": "BT2-053",
           "name": "Keramon"
         },
@@ -2052,13 +2053,8 @@
         },
         {
           "qty": 2,
-          "id": "BT3-061",
-          "name": "Chuumon"
-        },
-        {
-          "qty": 4,
-          "id": "BT2-059",
-          "name": "Kurisarimon"
+          "id": "ST5-03",
+          "name": "Agumon"
         },
         {
           "qty": 4,
@@ -2066,14 +2062,19 @@
           "name": "Greymon"
         },
         {
-          "qty": 2,
+          "qty": 3,
           "id": "P-014",
           "name": "Kurisarimon"
         },
         {
+          "qty": 2,
+          "id": "BT2-059",
+          "name": "Kurisarimon"
+        },
+        {
           "qty": 4,
-          "id": "BT2-062",
-          "name": "Infermon"
+          "id": "ST5-11",
+          "name": "Megadramon"
         },
         {
           "qty": 4,
@@ -2081,8 +2082,8 @@
           "name": "MetalGreymon"
         },
         {
-          "qty": 1,
-          "id": "P-015",
+          "qty": 3,
+          "id": "BT2-062",
           "name": "Infermon"
         },
         {
@@ -2096,29 +2097,34 @@
           "name": "Diaboromon"
         },
         {
-          "qty": 4,
-          "id": "BD2-010",
-          "name": "Spreading Despair"
+          "qty": 2,
+          "id": "BT3-075",
+          "name": "Craniamon"
         },
         {
           "qty": 3,
+          "id": "BT3-095",
+          "name": "Joe Kido"
+        },
+        {
+          "qty": 2,
+          "id": "ST5-14",
+          "name": "Tai Kamiya"
+        },
+        {
+          "qty": 4,
           "id": "BT3-105",
           "name": "Breath of the Gods"
         },
         {
           "qty": 2,
-          "id": "BT3-106",
-          "name": "Beast Cyclone"
+          "id": "BD2-010",
+          "name": "Spreading Despair"
         },
         {
-          "qty": 2,
+          "qty": 1,
           "id": "BT2-106",
           "name": "Infinity Cannon"
-        },
-        {
-          "qty": 2,
-          "id": "BT2-105",
-          "name": "Spider Shooter"
         }
       ],
       "total": 54
