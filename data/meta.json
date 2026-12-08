@@ -2012,5 +2012,151 @@
       ],
       "total": 54
     }
-  ]
+  ],
+  "matchups": {
+    "source": {
+      "name": "digimonalysiondecks.com · Ranked Matchup & Counter Guide",
+      "url": "https://digimonalysiondecks.com/ranked-matchup-counter-guide/",
+      "date": "2026-11-30"
+    },
+    "note": "Triángulo de la temporada 1: WarGreymon amarillo y Zephagamon negro aplastan a los midrange; Rookie Rush y los Híbridos/morados castigan al amarillo; Nidhoggmon verde y los Blockers negros frenan a Rookie Rush.",
+    "plans": [
+      {
+        "vs": "wargreymon",
+        "profile": "Quema su propia seguridad para reactivar a WarGreymon y limpia tableros con -DP.",
+        "counters": [
+          "rookie-rush",
+          "imperialdramon",
+          "ancientgreymon"
+        ],
+        "counterNote": "Rookie Rush castiga más rápido; Imperialdramon remata con Jamming; Red Blitz / Híbridos.",
+        "weakTo": [
+          "jamming",
+          "rush",
+          "securityAttack"
+        ],
+        "tech": [
+          {
+            "color": "Blue",
+            "cards": [
+              "BT3-021",
+              "ST2-13"
+            ],
+            "text": "Veemon con Jamming y Hammer Spark para atacar sin morir ante su seguridad de mucho DP."
+          }
+        ],
+        "plan": [
+          "Pasa turno dejándole en 1 de memoria antes de su turno de RizeGreymon (Lv.5).",
+          "No le dejes 4+ de memoria mientras tenga a T.K. Takaishi (BT1-087).",
+          "Cuando baje a 1–2 de seguridad, deja de intercambiar y busca el letal en ancho.",
+          "Guarda tu pila principal en la zona de crianza (inmune a -DP) hasta el turno en que amenaces el letal."
+        ]
+      },
+      {
+        "vs": "rookie-rush",
+        "profile": "Aggro barato: varios Rookies por turno con Jamming.",
+        "counters": [
+          "zephagamon",
+          "wargreymon",
+          "nidhoggmon"
+        ],
+        "counterNote": "Muros de Blockers con Reboot (Zephagamon), eliminación con -DP amarilla y Nidhoggmon verde.",
+        "weakTo": [
+          "blocker",
+          "minusDP",
+          "sweep"
+        ],
+        "tech": [
+          {
+            "color": "Black",
+            "cards": [
+              "ST5-08",
+              "BT2-057",
+              "BD3-007"
+            ],
+            "text": "DarkTyrannomon y Greymon (Reboot/Blocker) más Zephagamon tapian a los enjambres de Lv.3."
+          }
+        ],
+        "plan": [
+          "Pasa con 1–2 de memoria: con 3+ juega dos Rookies en el mismo turno.",
+          "Elimina primero a Veemon con Jamming (BT3-021)."
+        ]
+      },
+      {
+        "vs": "zephagamon",
+        "profile": "Muro de Blockers que se rellena solo.",
+        "counters": [
+          "wargreymon",
+          "herculeskabuterimon",
+          "yukinamon",
+          "rubeusdramon"
+        ],
+        "counterNote": "Barridos de -DP amarillos, Suspensión + Piercing verdes, rebote/quitar fuentes azul y eliminación roja.",
+        "weakTo": [
+          "minusDP",
+          "piercing",
+          "suspend",
+          "bounce",
+          "strip",
+          "delete"
+        ],
+        "tech": [
+          {
+            "color": "Yellow",
+            "cards": [
+              "BT4-040",
+              "BT4-048"
+            ],
+            "text": "Los barridos de -DP eliminan Blockers sin tener que atacarlos."
+          }
+        ],
+        "plan": [
+          "Niega sus Digi-Burst gratis: limpia sus Lv.4/Lv.5 antes de que baje Zephagamon.",
+          "No ataques a ciegas a Blockers con Reboot: sáltalos con Piercing o -DP."
+        ]
+      },
+      {
+        "vs": "nidhoggmon",
+        "profile": "Suspende y manda al fondo del mazo a los Digimon suspendidos de 5000 DP o menos.",
+        "counters": [],
+        "counterNote": "",
+        "weakTo": [
+          "delete",
+          "reboot"
+        ],
+        "tech": [],
+        "plan": [
+          "Nidhoggmon solo afecta a Digimon SUSPENDIDOS de ≤5000 DP: mantén Blockers con Reboot sin suspender.",
+          "Protege tu pila clave en la zona de crianza.",
+          "Elimina su primer Lv.6 cuando haya vaciado la mano con Digi-Burst."
+        ]
+      },
+      {
+        "vs": "ancientgreymon",
+        "profile": "Tamers rojos que digievolucionan a Híbridos por 2 de memoria.",
+        "counters": [],
+        "counterNote": "",
+        "weakTo": [
+          "blocker"
+        ],
+        "tech": [],
+        "plan": [
+          "Con 0–1 de seguridad, nunca te quedes sin un Blocker sin suspender: los Híbridos aparecen de la nada."
+        ]
+      },
+      {
+        "vs": "anubismon",
+        "profile": "Revive Rookies con Rush desde la basura.",
+        "counters": [],
+        "counterNote": "",
+        "weakTo": [
+          "blocker"
+        ],
+        "tech": [],
+        "plan": [
+          "Con 0–1 de seguridad, ten siempre un Blocker sin suspender: Anubismon revive atacantes con Rush."
+        ]
+      }
+    ]
+  }
 }

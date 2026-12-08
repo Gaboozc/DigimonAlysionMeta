@@ -103,6 +103,12 @@ usage = {k: {"decks": v["decks"], "copies": v["copies"], "archetypes": sorted(v[
 missing = sorted({l["id"] for d in decks for l in d["cards"] if l["id"] not in byId})
 bad_keys = [(a["id"], k) for a in meta["archetypes"] for k in a.get("keyCards", []) + ([a["keyCard"]] if a.get("keyCard") else []) if k not in byId]
 
+# Matchups (meta.matchups): los arquetipos y cartas citados tienen que existir.
+arch_ids = {a["id"] for a in meta["archetypes"]}
+bad_mu = [(p["vs"], x) for p in meta.get("matchups", {}).get("plans", [])
+          for x in [p["vs"], *p.get("counters", [])] if x not in arch_ids]
+bad_mu += [(p["vs"], cid) for p in meta.get("matchups", {}).get("plans", []) for t in p.get("tech", []) for cid in t["cards"] if cid not in byId]
+
 bundle = {"cards": cards, "packs": packs, "decks": decks, "meta": meta, "usage": usage}
 with open(os.path.join(D, "bundle.js"), "w", encoding="utf-8") as f:
     f.write("/* Generado por scripts/bundle.py — no editar a mano */\nwindow.ALYSION=")
@@ -112,3 +118,4 @@ print(f"bundle: {len(cards)} cartas, {len(packs)} sobres, {len(decks)} mazos")
 print("mazos sin arquetipo:", [d["name"] for d in decks if not d["archetype_id"]])
 print("cartas de mazos que no están en la base:", missing)
 print("cartas clave no encontradas:", bad_keys)
+print("matchups con referencias rotas:", bad_mu)

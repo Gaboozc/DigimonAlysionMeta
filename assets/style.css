@@ -149,7 +149,7 @@ td a { color: var(--text); font-weight: 600; }
 .bars { display: grid; gap: 7px; }
 .bar { display: grid; grid-template-columns: 90px 1fr 46px; gap: 10px; align-items: center; font-size: .85rem; }
 .bar .track { height: 12px; background: var(--panel2); border-radius: 99px; overflow: hidden; }
-.bar .fill { height: 100%; border-radius: 99px; background: var(--accent); }
+.bar .fill { display: block; height: 100%; border-radius: 99px; background: var(--accent); }
 .curve { display: flex; gap: 6px; align-items: flex-end; height: 120px; padding-top: 18px; }
 .curve .col { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; height: 100%; justify-content: flex-end; }
 .curve .colbar { width: 100%; max-width: 38px; background: linear-gradient(var(--accent), #ff6b3d); border-radius: 5px 5px 2px 2px; min-height: 2px; }
@@ -302,3 +302,72 @@ h1 .devtag { font-size: .8rem; vertical-align: 6px; }
 .devnotice { border-left-color: var(--accent2); color: var(--text); }
 .devmeta { margin: 4px 0; }
 .devmeta > .row { display: inline-flex; vertical-align: middle; margin-right: 6px; }
+
+/* ---------- editor de mazos ---------- */
+.editor { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 400px); gap: 18px; align-items: start; }
+.edpick .filters { margin-bottom: 10px; }
+.pickgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 10px; margin-top: 8px; }
+.pick { display: flex; flex-direction: column; gap: 4px; border-radius: 10px; padding: 3px; border: 1px solid transparent; }
+.pick.in { border-color: var(--accent); background: rgba(245, 165, 36, .07); }
+.pickbar { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+.pickbar .pq { font-size: .8rem; color: var(--muted); }
+.pick.in .pq { color: var(--accent); }
+.btn.mini { padding: 2px 9px; min-width: 30px; justify-content: center; font-size: 1rem; line-height: 1.3; }
+.eddeck { position: sticky; top: 70px; max-height: calc(100vh - 86px); overflow-y: auto; }
+.edname { width: 100%; font-weight: 700; font-size: 1rem; }
+.edcounter { margin-top: 8px; font-size: .9rem; color: var(--muted); }
+.edcounter span { font-weight: 800; color: var(--text); }
+.edcounter .ok, .ok { color: var(--green); }
+.edcounter .warn, .warn { color: #ff8a65; }
+.edlist { list-style: none; margin: 0 0 6px; padding: 0; }
+.edlist li { display: flex; align-items: center; gap: 6px; padding: 3px 0; border-bottom: 1px solid var(--line); }
+.edlist .lv { font-size: .72rem; color: var(--faint); width: 30px; flex: none; }
+.edlist .nm { flex: 1; min-width: 0; text-align: left; background: none; border: 0; color: var(--text); cursor: pointer; padding: 2px 0; font: inherit; font-size: .88rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.edlist .nm:hover { color: var(--accent2); }
+.edlist .nm small { color: var(--faint); }
+.edlist .q { width: 16px; text-align: center; }
+.edimport textarea { width: 100%; background: var(--bg2); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 8px; font: .85rem/1.4 ui-monospace, monospace; }
+.edimport { margin-bottom: 10px; padding: 12px; }
+.edissues { margin: 8px 0; }
+.eddeck select { flex: 1 1 100%; }
+.edstats { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; }
+.edstats .wide2 { grid-column: 1 / -1; }
+.edstats h3 { margin: 0 0 10px; }
+.edcmp { font-size: .8rem; }
+.editor > *, .edstats > * { min-width: 0; }
+.edcmp td, .edcmp th { padding: 4px 6px; text-align: center; }
+.edcmp td:first-child { text-align: left; white-space: nowrap; }
+.ladder td, .ladder th { text-align: center; }
+.ladder td:first-child { text-align: left; white-space: nowrap; }
+.bar .track { position: relative; }
+.bar .fill.inh { position: absolute; top: 0; height: 100%; background: var(--accent2); opacity: .75; border-radius: 0 99px 99px 0; }
+.edrefs { margin: 0; padding-left: 18px; font-size: .88rem; }
+.edrefs li { margin-bottom: 5px; }
+.edrefs li.warn { color: var(--text); }
+.edrefs li.warn::marker { color: #ff8a65; }
+.edsim { list-style: none; margin: 0; padding: 0; }
+.edsim li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto 120px 48px auto; align-items: center; gap: 8px; padding: 4px 0; }
+.edsim .track, .edsim .fill { display: block; height: 8px; border-radius: 99px; }
+.edsim .track { background: var(--panel2); }
+.edsim .fill { background: var(--accent); }
+.edvs td { vertical-align: middle; }
+.edvs td.small { white-space: normal; min-width: 180px; }
+.edvs .pill { margin: 2px; }
+.verdict { font-weight: 700; font-size: .8rem; white-space: nowrap; }
+.verdict.ok { color: var(--green); } .verdict.mid { color: var(--yellow); } .verdict.bad { color: #ff8a65; }
+.edtech { display: grid; grid-template-columns: minmax(0, 260px) 1fr; gap: 12px; align-items: center; margin-bottom: 10px; }
+.edtoast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); background: var(--panel2); border: 1px solid var(--accent); border-radius: 10px; padding: 8px 14px; opacity: 0; pointer-events: none; transition: .2s; z-index: 50; }
+.edtoast.on { opacity: 1; transform: translate(-50%, 0); }
+.edjump { display: none; }
+@media (max-width: 900px) {
+  .editor { grid-template-columns: 1fr; }
+  .eddeck { position: static; max-height: none; }
+  .edjump { display: inline-flex; position: fixed; right: 14px; bottom: 16px; z-index: 40; box-shadow: var(--shadow); }
+  .edtech { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .pickgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .edstats { grid-template-columns: 1fr; }
+  .edsim li { grid-template-columns: auto minmax(0, 1fr) auto 48px; }
+  .edsim li .track, .edsim li > .faint { display: none; }
+}

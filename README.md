@@ -9,6 +9,7 @@ Web estática para seguir el meta de **Digimon Alysion** (el juego de cartas dig
 - **Cartas**: base de datos de las 655 cartas, con búsqueda por texto de efecto y filtros por color, tipo, nivel, rareza, set y sobre.
 - **Sobres**: probabilidades de cada sobre BD-01 a BD-04, qué mazos necesitan cada uno y qué cartas del meta contiene.
 - **Tienda**: qué vende la tienda del juego (mazos ST/EN por 250 DigiGems, las 27 cartas promo por monedas y las cartas restringidas), con su tier y misión de desbloqueo.
+- **Editor**: monta o importa un mazo (o abre cualquier lista del meta o mazo de la Tienda) y mira sus estadísticas: validación 50 + 5, curva comparada con la media del meta, colores, costes, CP, probabilidades de robo, huecos en las líneas de digievolución, cartas que buscan nombres o rasgos, perfil de efectos (Blocker, -DP, rebote…), arquetipo más parecido y qué mazos y colores le hacen counter. Se guarda en el navegador y se comparte con un enlace.
 - **Guía**: construcción de mazos, costes de creación (CP), consejos F2P y metodología.
 
 ## Uso
@@ -40,6 +41,8 @@ python3 -I scripts/bundle.py data                      # genera data/bundle.js
 ```
 
 Para marcar un arquetipo como **mazo en desarrollo**, añádele en `data/meta.json` un campo `outlook` con `label`, `text` y `sources`. Un arquetipo sin ningún tier en `tiers` se muestra como «Sin valorar» y no entra en la tier list. Las listas añadidas a mano van en `extraDecks` (mismo formato que `decks.json`) y se asignan al arquetipo por `deckMatch`.
+
+Los counters del editor salen de `matchups` en `data/meta.json`: por cada mazo (`vs`), los arquetipos que lo castigan (`counters`), los efectos que le hacen daño (`weakTo`, con las claves de `TOOLS` en `assets/app.js`), tech por color y el plan de juego. El bundle avisa si algún arquetipo o carta citada no existe.
 
 Para cambiar la tier list solo hay que editar `data/meta.json` (el tier de cada fuente en `tiers`) y volver a ejecutar `scripts/bundle.py`. El bundle avisa si un mazo no encaja en ningún arquetipo o si una carta clave no existe.
 

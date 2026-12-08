@@ -424,7 +424,7 @@
           colorFn: (k) => cssColor(Object.keys(COLOR_ES).find((c) => COLOR_ES[c] === k) || "accent"),
         }),
         d.notes && d.notes.length ? h("div", null, h("div", { class: "group-title" }, "Notas de la fuente (inglés)"), d.notes.map((n) => h("p", { class: "small muted" }, n))) : null,
-        h("div", { class: "row", style: "margin-top:10px" }, copyBtn, h("a", { class: "btn", href: d.url, target: "_blank", rel: "noopener" }, "Fuente ↗"))));
+        h("div", { class: "row", style: "margin-top:10px" }, copyBtn, d.id ? h("a", { class: "btn primary", href: `#/editor/${encodeURIComponent(d.id)}` }, "Abrir en el editor") : null, h("a", { class: "btn", href: d.url, target: "_blank", rel: "noopener" }, "Fuente ↗"))));
   }
 
   function viewDeck(id) {
@@ -591,7 +591,8 @@
           h("div", { class: "cardgrid small" }, highValue.map(([id, u]) => cardTile(id, { badge: `${u.decks}`, caption: RARITY_SHORT[cardById.get(id).rarity] })))] : null,
         h("details", { style: "margin-top:10px" }, h("summary", { class: "muted", style: "cursor:pointer" }, p.list ? `Ver la lista (${p.cards.length} cartas distintas)` : `Ver las ${p.cards.length} cartas`),
           h("div", { class: "cardgrid small", style: "margin-top:10px" }, p.list ? p.list.map((l) => cardTile(l.id, { qty: l.qty })) : p.cards.map((id) => cardTile(id))),
-          p.source ? h("p", { class: "small faint", style: "margin:8px 0 0" }, "Lista según ", h("a", { href: p.source, target: "_blank", rel: "noopener" }, "Game8"), ".") : null));
+          p.source ? h("p", { class: "small faint", style: "margin:8px 0 0" }, "Lista según ", h("a", { href: p.source, target: "_blank", rel: "noopener" }, "Game8"), ".") : null,
+          p.list ? h("a", { class: "btn", href: `#/editor/pack:${p.code}`, style: "margin-top:8px" }, "Abrir en el editor") : null));
     };
     return [
       h("h1", null, "Sobres y mazos de inicio"),
@@ -663,8 +664,611 @@
     ];
   }
 
+  // ---------- editor de mazos ----------
+  // Todo se calcula en el navegador a partir de los datos de las cartas; el mazo se guarda en localStorage.
+  const ED_KEY = "alysion-editor-v1";
+  const MAIN_SIZE = 50, EGG_MAX = 5, MAX_COPIES = 4;
+  const RESTRICTED = new Set(SHOP.restricted || []);
+  const maxCopies = (id) => (RESTRICTED.has(id) ? 1 : MAX_COPIES);
+  const isEgg = (c) => c && c.type === "Digi-Egg";
+  const byCardOrder = (a, b) => {
+    const A = cardById.get(a) || {}, B = cardById.get(b) || {};
+    const t = ["Digi-Egg", "Digimon", "Tamer", "Option"];
+    return t.indexOf(A.type) - t.indexOf(B.type) || (A.level || 0) - (B.level || 0) || (A.cost ?? 0) - (B.cost ?? 0) || a.localeCompare(b, "en", { numeric: true });
+  };
+
+  // Herramientas de interacción que se buscan en el texto (inglés) de cada carta.
+  const TOOLS = [
+    ["blocker", "Blocker", "Bloquea ataques (palabra clave Blocker)."],
+    ["minusDP", "Reducir DP", "Efectos de -DP: eliminan sin atacar y superan a los Blockers."],
+    ["delete", "Eliminar", "Efectos que eliminan Digimon directamente."],
+    ["sweep", "Barrido", "Afectan a todos los Digimon rivales o a varios a la vez."],
+    ["bounce", "Devolver a la mano", "Devuelven Digimon rivales a la mano."],
+    ["bottom", "Al fondo del mazo", "Mandan Digimon rivales al fondo del mazo."],
+    ["suspend", "Suspender rivales", "Suspenden Digimon del rival."],
+    ["strip", "Quitar fuentes", "De-Digivolve o descartar cartas de digievolución."],
+    ["piercing", "Piercing", "Siguen chequeando seguridad tras ganar una batalla."],
+    ["jamming", "Jamming", "No mueren al combatir contra Digimon de seguridad."],
+    ["rush", "Rush", "Pueden atacar el turno en que salen."],
+    ["securityAttack", "Security A.", "Chequean seguridades extra."],
+    ["reboot", "Reboot", "Se reactivan en el turno rival."],
+    ["retaliation", "Retaliation", "Si los eliminan en batalla, eliminan al atacante."],
+    ["draw", "Robo", "Roban cartas o añaden cartas a la mano."],
+    ["memory", "Memoria", "Dan memoria extra."],
+    ["recovery", "Recuperar seguridad", "Añaden cartas a tu seguridad."],
+    ["recursion", "Recursión", "Recuperan o juegan cartas desde la basura."],
+    ["digiburst", "Digi-Burst", "Efectos pagados quitando fuentes propias."],
+    ["digisorption", "Digisorción", "Reducen el coste de digievolución suspendiendo Digimon propios."],
+  ];
+  const TOOL_LABEL = Object.fromEntries(TOOLS.map(([k, l]) => [k, l]));
+  const TOOL_HELP = Object.fromEntries(TOOLS.map(([k, , d]) => [k, d]));
+  const KW_TOOL = { Blocker: "blocker", Piercing: "piercing", Jamming: "jamming", Rush: "rush", "Security A.": "securityAttack", Reboot: "reboot",
+    Retaliation: "retaliation", Draw: "draw", "De-Digivolve": "strip", Recovery: "recovery", "Digi-Burst": "digiburst", Digisorption: "digisorption" };
+  const TEXT_TOOLS = [
+    ["minusDP", /-\d+ ?DP/],
+    ["delete", /\bdelete\b/i],
+    ["sweep", /\ball (?:of )?(?:your )?opponent'?s?'? digimon|\bdelete all\b|each of your opponent'?s?'? digimon|\bup to \d+ of your opponent/i],
+    ["bounce", /return[^.]*?opponent[^.]*?to (?:its|their) owner'?s?'? hand|return[^.]*?to (?:its|their) owner'?s?'? hand/i],
+    ["bottom", /bottom of (?:its|their) owner'?s?'? deck/i],
+    ["suspend", /suspend[^.]*opponent'?s?'? digimon|opponent'?s?'? digimon[^.]*\bsuspend/i],
+    ["strip", /trash[^.]*digivolution cards/i],
+    ["draw", /\bdraw \d|add [^.]*to (?:your|the) hand/i],
+    ["memory", /gain \d+ memory|\+\d+ memory/i],
+    ["recovery", /top of your security|to your security stack|recovery \+/i],
+    ["recursion", /from your (?:trash|recycle bin)/i],
+  ];
+  const effText = (c) => Object.values(c.effects || {}).flat(2).map((x) => (Array.isArray(x) ? x[1] : x)).join(" ");
+  const infoCache = new Map();
+  function cardInfo(id) {
+    if (infoCache.has(id)) return infoCache.get(id);
+    const c = cardById.get(id);
+    const info = { tools: new Set(), inheritedTools: new Set(), names: [], traits: [], security: false };
+    if (c) {
+      for (const [sec, lines] of Object.entries(c.effects || {})) {
+        const inherited = /inherit/i.test(sec);
+        for (const line of lines) {
+          if (line.some(([k, t]) => k === "T" && /^\s*Rule\s*$/.test(t))) continue;
+          if (/security/i.test(sec) || line.some(([k, t]) => k === "T" && /^\s*Security\s*$/.test(t))) { info.security = true; continue; }
+          const target = inherited ? info.inheritedTools : info.tools;
+          for (const [k, t] of line) if (k === "K") {
+            const kw = Object.keys(KW_TOOL).find((x) => t.trim().startsWith(x));
+            if (kw) target.add(KW_TOOL[kw]);
+          }
+          const text = line.filter(([k]) => k === "x" || k === "K").map(([, t]) => t).join(" ");
+          for (const [tool, re] of TEXT_TOOLS) if (re.test(text)) target.add(tool);
+          if (!inherited) {
+            for (const m of text.matchAll(/\b([A-Z][\w.\-]*(?: [A-Z][\w.\-]*)*) in (?:its|their) names?/g)) info.names.push(m[1]);
+            for (const m of text.matchAll(/\bthe ([A-Z][\w\-]*(?: [A-Z][\w\-]*)?) (?:trait|type)\b/g)) info.traits.push(m[1]);
+          }
+        }
+      }
+    }
+    info.names = [...new Set(info.names)];
+    info.traits = [...new Set(info.traits)];
+    infoCache.set(id, info);
+    return info;
+  }
+
+  // Probabilidad de ver al menos 1 de K copias robando n cartas de un mazo de N.
+  function atLeastOne(N, K, n) {
+    if (K <= 0) return 0;
+    if (n > N - K) return 1;
+    let miss = 1;
+    for (let i = 0; i < n; i++) miss *= (N - K - i) / (N - i);
+    return 1 - miss;
+  }
+  const pct = (p) => `${Math.round(p * 100)} %`;
+
+  // Medias de las listas del meta (mazos de 50), para comparar.
+  const metaAvg = (() => {
+    const keys = ["Lv.3", "Lv.4", "Lv.5", "Lv.6", "Lv.7", "Tamer", "Option", "eggs"];
+    const acc = Object.fromEntries(keys.map((k) => [k, 0]));
+    let n = 0;
+    for (const d of DB.decks) {
+      let main = 0;
+      const row = Object.fromEntries(keys.map((k) => [k, 0]));
+      for (const l of d.cards) {
+        const c = cardById.get(l.id);
+        if (!c) continue;
+        if (isEgg(c)) { row.eggs += l.qty; continue; }
+        main += l.qty;
+        const k = c.type === "Digimon" ? `Lv.${c.level}` : c.type;
+        if (k in row) row[k] += l.qty;
+      }
+      if (main !== MAIN_SIZE) continue;
+      n++;
+      for (const k of keys) acc[k] += row[k];
+    }
+    for (const k of keys) acc[k] = n ? acc[k] / n : 0;
+    acc.n = n;
+    return acc;
+  })();
+
+  const ed = { name: "", cards: new Map() };
+  try {
+    const saved = JSON.parse(localStorage.getItem(ED_KEY) || "null");
+    if (saved) { ed.name = saved.name || ""; ed.cards = new Map((saved.cards || []).filter(([id, q]) => cardById.has(id) && q > 0)); }
+  } catch { /* sin localStorage */ }
+  const edSave = () => { try { localStorage.setItem(ED_KEY, JSON.stringify({ name: ed.name, cards: [...ed.cards] })); } catch { /* lleno o bloqueado */ } };
+  function edLoad(list, name) {
+    ed.cards = new Map();
+    for (const { id, qty } of list) if (cardById.has(id)) ed.cards.set(id, Math.min(maxCopies(id), (ed.cards.get(id) || 0) + qty));
+    ed.name = name || "";
+    edSave();
+  }
+  // Texto "4 Agumon Expert BT1-011", "BT1-011 x4", "4x BT1-011"…
+  function parseList(text) {
+    const out = [], bad = [];
+    for (const raw of text.split(/\r?\n/)) {
+      const line = raw.trim();
+      if (!line || /^(\/\/|#)/.test(line)) continue;
+      const m = line.match(/\b((?:BT|ST|BD|EX|RB|P)\d*-\d{2,3})\b/i);
+      if (!m) { bad.push(line); continue; }
+      const id = m[1].toUpperCase().replace(/^(BT|ST|BD|EX|RB)(\d)-/, "$1$2-");
+      const rest = line.replace(m[0], " ");
+      const q = rest.match(/(?:^|\s)[x×]?(\d{1,2})[x×]?(?=\s|$)/i);
+      if (!cardById.has(id)) { bad.push(line); continue; }
+      out.push({ id, qty: q ? Number(q[1]) : 1 });
+    }
+    return { out, bad };
+  }
+  const edText = () => [...ed.cards].sort((a, b) => byCardOrder(a[0], b[0])).map(([id, q]) => `${q} ${cardById.get(id).name} ${id}`).join("\n");
+  const edShareUrl = () => `${location.origin}${location.pathname}#/editor/${encodeURIComponent([...ed.cards].map(([id, q]) => `${id}:${q}`).join(","))}`;
+
+  function deckAnalysis() {
+    const rows = [...ed.cards].map(([id, qty]) => ({ id, qty, c: cardById.get(id) })).filter((r) => r.c);
+    const main = rows.filter((r) => !isEgg(r.c)), eggs = rows.filter((r) => isEgg(r.c));
+    const nMain = main.reduce((s, r) => s + r.qty, 0), nEggs = eggs.reduce((s, r) => s + r.qty, 0);
+    const sum = (list, f) => list.reduce((s, r) => s + (f(r) ? r.qty : 0), 0);
+    const issues = [];
+    if (nMain < MAIN_SIZE) issues.push(`Faltan ${MAIN_SIZE - nMain} cartas en el mazo principal (${nMain}/${MAIN_SIZE}).`);
+    if (nMain > MAIN_SIZE) issues.push(`Sobran ${nMain - MAIN_SIZE} cartas en el mazo principal (${nMain}/${MAIN_SIZE}).`);
+    if (nEggs > EGG_MAX) issues.push(`Máximo ${EGG_MAX} Digi-Huevos (tienes ${nEggs}).`);
+    for (const r of rows) if (r.qty > maxCopies(r.id)) issues.push(`${r.c.name} (${r.id}): máximo ${maxCopies(r.id)} ${maxCopies(r.id) === 1 ? "copia (restringida)" : "copias"}.`);
+
+    const colors = {};
+    for (const r of rows) for (const col of r.c.colors) colors[col] = (colors[col] || 0) + r.qty;
+    const mainColors = Object.entries(colors).sort((a, b) => b[1] - a[1]);
+    const curveKeys = ["Lv.3", "Lv.4", "Lv.5", "Lv.6", "Lv.7", "Tamer", "Option"];
+    const curve = Object.fromEntries(curveKeys.map((k) => [k, 0]));
+    for (const r of main) { const k = r.c.type === "Digimon" ? `Lv.${r.c.level}` : r.c.type; if (k in curve) curve[k] += r.qty; }
+    const costs = {};
+    for (const r of main) { const k = r.c.cost == null ? "?" : r.c.cost >= 10 ? "10+" : String(r.c.cost); costs[k] = (costs[k] || 0) + r.qty; }
+    let cp = 0, cpUnknown = 0;
+    const rar = {};
+    for (const r of rows) {
+      rar[r.c.rarity] = (rar[r.c.rarity] || 0) + r.qty;
+      if (r.c.craft == null) cpUnknown += r.qty; else cp += r.c.craft * r.qty;
+    }
+    const packsCP = {};
+    for (const r of rows) {
+      const b = (r.c.packs || []).find((p) => (packByCode.get(p) || {}).kind === "booster");
+      const k = b || ((r.c.packs || [])[0]) || (r.id.startsWith("P-") ? "Tienda" : "?");
+      packsCP[k] = (packsCP[k] || 0) + r.qty;
+    }
+
+    // Herramientas (copias que las tienen en su efecto principal; las heredadas aparte).
+    const tools = {}, inherited = {};
+    for (const r of rows) {
+      const inf = cardInfo(r.id);
+      for (const t of inf.tools) tools[t] = (tools[t] || 0) + r.qty;
+      for (const t of inf.inheritedTools) inherited[t] = (inherited[t] || 0) + r.qty;
+    }
+    const securityCards = sum(main, (r) => cardInfo(r.id).security);
+
+    // Cadena de digievolución por color y nivel.
+    const ladder = {};
+    const cnt = (col, lv) => (ladder[col] && ladder[col][lv]) || 0;
+    for (const r of rows) {
+      if (r.c.type !== "Digimon" && !isEgg(r.c)) continue;
+      const lv = isEgg(r.c) ? 2 : r.c.level;
+      for (const col of r.c.colors) { ladder[col] = ladder[col] || {}; ladder[col][lv] = (ladder[col][lv] || 0) + r.qty; }
+    }
+    const gaps = [], multi = [];
+    for (const r of main.filter((x) => x.c.type === "Digimon" && x.c.level >= 4)) {
+      const froms = (r.c.digivolve || []).map((d) => d.from.match(/^(\w+) Lv\.(\d)/)).filter(Boolean);
+      if (!froms.length) continue;
+      let have = froms.reduce((s, m) => s + cnt(m[1], Number(m[2])), 0);
+      // Híbridos: pueden digievolucionar sobre un Tamer de su color.
+      if (/as if the Tamer is a level/i.test(effText(r.c))) have += sum(main, (o) => o.c.type === "Tamer" && o.c.colors.some((x) => r.c.colors.includes(x)));
+      if (r.c.colors.includes("White")) { multi.push(r); continue; }
+      if (!have) gaps.push({ r, need: froms.map((m) => `${COLOR_ES[m[1]] || m[1]} Lv.${m[2]}`).join(" o ") });
+    }
+    const lv3noEgg = main.filter((x) => x.c.type === "Digimon" && x.c.level === 3 && !(x.c.digivolve || []).some((d) => { const m = d.from.match(/^(\w+) Lv\.2/); return m && cnt(m[1], 2); }));
+
+    // Referencias a nombres y rasgos dentro del mazo.
+    const refs = [];
+    for (const r of rows) {
+      const inf = cardInfo(r.id);
+      for (const n of inf.names) {
+        const hits = rows.filter((o) => o.id !== r.id && o.c.name.toLowerCase().includes(n.toLowerCase()));
+        refs.push({ r, kind: "nombre", what: n, hits, copies: hits.reduce((s, o) => s + o.qty, 0) });
+      }
+      for (const t of inf.traits) {
+        const hits = rows.filter((o) => o.id !== r.id && (o.c.traits || []).some((x) => x.toLowerCase() === t.toLowerCase()));
+        refs.push({ r, kind: "rasgo", what: t, hits, copies: hits.reduce((s, o) => s + o.qty, 0) });
+      }
+    }
+
+    // Parecido con las listas del meta (similitud del coseno por copias).
+    const vec = new Map(rows.map((r) => [r.id, r.qty]));
+    const norm = Math.sqrt([...vec.values()].reduce((s, q) => s + q * q, 0)) || 1;
+    const bestByArch = new Map();
+    for (const d of DB.decks) {
+      if (!d.archetype_id) continue;
+      let dot = 0, n2 = 0;
+      for (const l of d.cards) { n2 += l.qty * l.qty; dot += (vec.get(l.id) || 0) * l.qty; }
+      const sim = dot / (norm * (Math.sqrt(n2) || 1));
+      const prev = bestByArch.get(d.archetype_id);
+      if (!prev || sim > prev.sim) bestByArch.set(d.archetype_id, { sim, deck: d });
+    }
+    // Arquetipos sin lista (en desarrollo): por sus cartas clave.
+    for (const a of meta.archetypes) {
+      if (bestByArch.has(a.id) || !(a.keyCards || []).length) continue;
+      const have = a.keyCards.filter((id) => vec.has(id)).length;
+      bestByArch.set(a.id, { sim: (have / a.keyCards.length) * 0.8, deck: null, byKeys: true });
+    }
+    const similar = [...bestByArch].map(([id, v]) => ({ a: archById.get(id), ...v })).filter((x) => x.a && x.sim > 0.05).sort((x, y) => y.sim - x.sim).slice(0, 4);
+
+    return { rows, main, eggs, nMain, nEggs, issues, colors, mainColors, curve, costs, cp, cpUnknown, rar, packsCP, tools, inherited, securityCards, ladder, gaps, multi, lv3noEgg, refs, similar };
+  }
+
+  function viewEditor(arg) {
+    // Cargar un mazo del meta (#/editor/<id>) o un enlace compartido (#/editor/BT1-011:4,…).
+    if (arg) {
+      const deck = DB.decks.find((d) => d.id === arg);
+      const pack = arg.startsWith("pack:") && packByCode.get(arg.slice(5));
+      if (deck) edLoad(deck.cards, deck.name);
+      else if (pack && pack.list) edLoad(pack.list, `${pack.code} ${pack.name}`);
+      else if (arg.includes(":")) edLoad(arg.split(",").map((s) => s.split(":")).map(([id, q]) => ({ id, qty: Number(q) || 1 })), "Mazo compartido");
+      history.replaceState(null, "", "#/editor");
+    }
+
+    // --- buscador de cartas ---
+    const pf = { q: "", colors: new Set(), type: "", level: "" };
+    const textCache = new Map(DB.cards.map((c) => [c.id, `${c.name} ${c.id} ${c.traits.join(" ")} ${Object.values(c.effects).flat(2).map((s) => (Array.isArray(s) ? s[1] : s)).join(" ")}`.toLowerCase()]));
+    const pickGrid = h("div", { class: "pickgrid" });
+    const pickCount = h("span", { class: "muted small" });
+    const pickMore = h("button", { class: "btn", type: "button", style: "margin:12px auto 0;display:flex" }, "Mostrar más");
+    let pickShown = 48, pickResult = [];
+    const qtyLabels = new Map();
+    const pickApply = () => {
+      const q = pf.q.trim().toLowerCase();
+      pickResult = DB.cards.filter((c) => (!q || textCache.get(c.id).includes(q)) && (!pf.colors.size || c.colors.some((x) => pf.colors.has(x))) &&
+          (!pf.type || c.type === pf.type) && (!pf.level || String(c.level) === pf.level))
+        .sort((a, b) => ((DB.usage[b.id] || {}).decks || 0) - ((DB.usage[a.id] || {}).decks || 0) || a.id.localeCompare(b.id, "en", { numeric: true }));
+      pickShown = 48;
+      pickDraw();
+    };
+    const pickDraw = () => {
+      pickCount.textContent = `${pickResult.length} cartas`;
+      qtyLabels.clear();
+      pickGrid.navIds = pickResult.map((c) => c.id);
+      pickGrid.replaceChildren(...pickResult.slice(0, pickShown).map((c) => {
+        const lab = h("b", { class: "pq" });
+        qtyLabels.set(c.id, lab);
+        return h("div", { class: "pick" }, cardTile(c.id),
+          h("div", { class: "pickbar" },
+            h("button", { class: "btn mini", type: "button", "aria-label": `Quitar ${c.name}`, onclick: () => change(c.id, -1) }, "−"),
+            lab,
+            h("button", { class: "btn mini", type: "button", "aria-label": `Añadir ${c.name}`, onclick: () => change(c.id, +1) }, "+")));
+      }));
+      refreshQty();
+      pickMore.hidden = pickShown >= pickResult.length;
+    };
+    const refreshQty = () => {
+      for (const [id, lab] of qtyLabels) {
+        const q = ed.cards.get(id) || 0;
+        lab.textContent = q ? `${q}/${maxCopies(id)}` : "0";
+        lab.parentElement.parentElement.classList.toggle("in", q > 0);
+      }
+    };
+    pickMore.addEventListener("click", () => { pickShown += 48; pickDraw(); });
+    const search = h("input", { type: "search", placeholder: "Buscar nombre, número, rasgo o efecto…" });
+    let tmr;
+    search.addEventListener("input", (e) => { clearTimeout(tmr); tmr = setTimeout(() => { pf.q = e.target.value; pickApply(); }, 150); });
+    const colorBtns = h("div", { class: "colorpicks" }, COLORS.filter((c) => DB.cards.some((x) => x.colors.includes(c))).map((c) => h("button", {
+      type: "button", class: `c-${c}`, title: COLOR_ES[c], "aria-pressed": "false", "data-c": c,
+      onclick: () => {
+        pf.colors.has(c) ? pf.colors.delete(c) : pf.colors.add(c);
+        for (const b of colorBtns.children) { const on = pf.colors.has(b.dataset.c); b.className = `c-${b.dataset.c} ${on ? "on" : pf.colors.size ? "off" : ""}`; b.setAttribute("aria-pressed", on); }
+        pickApply();
+      },
+    })));
+    const sel = (label, key, opts) => h("label", { class: "field" }, label, h("select", { onchange: (e) => { pf[key] = e.target.value; pickApply(); } },
+      opts.map(([v, t]) => h("option", { value: v }, t))));
+
+    // --- mazo y estadísticas ---
+    const deckBox = h("div");
+    const stats = h("div", { class: "edstats" });
+    const counter = h("div", { class: "edcounter" });
+    const nameIn = h("input", { type: "search", class: "edname", placeholder: "Nombre del mazo", value: ed.name, "aria-label": "Nombre del mazo",
+      oninput: (e) => { ed.name = e.target.value; edSave(); } });
+    function change(id, d) {
+      const c = cardById.get(id);
+      const cur = ed.cards.get(id) || 0;
+      const next = Math.max(0, Math.min(maxCopies(id), cur + d));
+      if (d > 0 && isEgg(c)) {
+        const eggs = [...ed.cards].reduce((s, [i, q]) => s + (isEgg(cardById.get(i)) ? q : 0), 0);
+        if (eggs >= EGG_MAX) return flash(`Máximo ${EGG_MAX} Digi-Huevos.`);
+      }
+      if (d > 0 && next === cur) return flash(`${c.name}: máximo ${maxCopies(id)} ${maxCopies(id) === 1 ? "copia (restringida)" : "copias"}.`);
+      next ? ed.cards.set(id, next) : ed.cards.delete(id);
+      edSave();
+      update();
+    }
+    const toast = h("div", { class: "edtoast", role: "status", "aria-live": "polite" });
+    let toastT;
+    function flash(msg) { toast.textContent = msg; toast.classList.add("on"); clearTimeout(toastT); toastT = setTimeout(() => toast.classList.remove("on"), 1800); }
+
+    const importBox = h("textarea", { rows: 8, placeholder: "Pega una lista: una carta por línea, p. ej.\n4 Agumon Expert BT1-011\nBT4-048 x2", "aria-label": "Lista para importar" });
+    const importPanel = h("div", { class: "panel edimport", hidden: true },
+      h("p", { class: "small muted", style: "margin-top:0" }, "Acepta el formato de «Copiar lista» de esta web y la mayoría de exportaciones (cantidad + número de carta)."),
+      importBox,
+      h("div", { class: "row", style: "margin-top:8px" },
+        h("button", { class: "btn primary", type: "button", onclick: () => {
+          const { out, bad } = parseList(importBox.value);
+          if (!out.length) return flash("No se reconoció ninguna carta.");
+          edLoad(out, ed.name);
+          importPanel.hidden = true;
+          update();
+          flash(`Importadas ${out.reduce((s, l) => s + l.qty, 0)} cartas${bad.length ? ` · ${bad.length} líneas ignoradas` : ""}.`);
+        } }, "Importar (reemplaza el mazo)"),
+        h("button", { class: "btn", type: "button", onclick: () => (importPanel.hidden = true) }, "Cancelar")));
+    const deckSel = h("select", { "aria-label": "Cargar una lista", onchange: (e) => {
+      const v = e.target.value;
+      e.target.value = "";
+      if (!v) return;
+      if (ed.cards.size && !confirm("¿Reemplazar el mazo actual por esta lista?")) return;
+      const deck = DB.decks.find((d) => d.id === v);
+      const pack = v.startsWith("pack:") && packByCode.get(v.slice(5));
+      if (deck) edLoad(deck.cards, deck.name);
+      else if (pack) edLoad(pack.list, `${pack.code} ${pack.name}`);
+      nameIn.value = ed.name;
+      update();
+    } },
+      h("option", { value: "" }, "Cargar una lista…"),
+      h("optgroup", { label: "Listas del meta" }, [...DB.decks].sort((a, b) => ((archById.get(b.archetype_id) || {}).score || 0) - ((archById.get(a.archetype_id) || {}).score || 0))
+        .map((d) => h("option", { value: d.id }, `${d.name} · ${d.source}`))),
+      h("optgroup", { label: "Mazos de la Tienda" }, DB.packs.filter((p) => p.list).map((p) => h("option", { value: `pack:${p.code}` }, `${p.code} ${p.name}`))));
+    const copyBtn = (label, getText, done) => h("button", { class: "btn", type: "button", onclick: async (e) => {
+      const b = e.currentTarget;
+      try { await navigator.clipboard.writeText(getText()); b.textContent = done; } catch { b.textContent = "No se pudo copiar"; }
+      setTimeout(() => (b.textContent = label), 1600);
+    } }, label);
+
+    function deckList(A) {
+      if (!A.rows.length) return h("p", { class: "muted small" }, "Tu mazo está vacío. Añade cartas con «+» en el buscador, carga una lista del meta o importa una lista de texto.");
+      const groups = [["Digi-Egg", "Digi-Huevos"], ["Digimon", "Digimon"], ["Tamer", "Tamers"], ["Option", "Options"]];
+      return groups.map(([t, label]) => {
+        const g = A.rows.filter((r) => r.c.type === t).sort((a, b) => byCardOrder(a.id, b.id));
+        if (!g.length) return null;
+        return [h("div", { class: "group-title" }, `${label} · ${g.reduce((s, r) => s + r.qty, 0)}`),
+          h("ul", { class: "edlist" }, g.map((r) => h("li", null,
+            h("span", { class: `dot c-${r.c.colors[0]}` }),
+            h("span", { class: "lv" }, r.c.level ? `Lv${r.c.level}` : r.c.cost != null ? `${r.c.cost}` : ""),
+            h("button", { class: "nm", type: "button", onclick: () => openCard(r.id, A.rows.map((x) => x.id)) }, r.c.name, h("small", null, ` ${r.id}`)),
+            RESTRICTED.has(r.id) ? h("span", { class: "shoptag", title: "Restringida: 1 copia" }, "R1") : null,
+            h("button", { class: "btn mini", type: "button", "aria-label": `Quitar ${r.c.name}`, onclick: () => change(r.id, -1) }, "−"),
+            h("b", { class: "q" }, r.qty),
+            h("button", { class: "btn mini", type: "button", "aria-label": `Añadir ${r.c.name}`, onclick: () => change(r.id, +1) }, "+"))))];
+      });
+    }
+
+    const panel = (title, ...kids) => h("section", { class: "panel" }, h("h3", null, title), ...kids);
+    const colorBars = (entries) => bars(entries.map(([c, v]) => [COLOR_ES[c] || c, v]), { colorFn: (k) => cssColor(COLORS.find((c) => COLOR_ES[c] === k) || "accent") });
+
+    function statsView(A) {
+      if (!A.rows.length) return [];
+      const out = [];
+      // Resumen
+      const curve = Object.entries(A.curve);
+      const maxC = Math.max(1, ...curve.map((c) => c[1]));
+      out.push(h("section", { class: "panel wide2" }, h("h3", null, "Curva y tipos"),
+        h("div", { class: "curve" }, curve.map(([k, v]) => h("div", { class: "col" }, h("span", { class: "v" }, v || ""),
+          h("span", { class: "colbar", style: `height:${(v / maxC) * 80}%` }), h("span", { class: "k" }, k)))),
+        metaAvg.n ? h("div", { class: "tablewrap", style: "margin-top:10px" }, h("table", { class: "edcmp" }, h("thead", null, h("tr", null, h("th", null, ""), ...curve.map(([k]) => h("th", null, k)), h("th", null, "Huevos"))),
+          h("tbody", null,
+            h("tr", null, h("td", null, "Tu mazo"), ...curve.map(([, v]) => h("td", null, v)), h("td", null, A.nEggs)),
+            h("tr", { class: "muted" }, h("td", null, `Media meta (${metaAvg.n})`), ...curve.map(([k]) => h("td", null, metaAvg[k].toFixed(1))), h("td", null, metaAvg.eggs.toFixed(1)))))) : null,
+        h("p", { class: "small faint" }, "La media sale de las listas de 50 cartas de las fuentes del meta.")));
+
+      const costEntries = Object.entries(A.costs).sort((a, b) => (a[0] === "10+" ? 10 : a[0] === "?" ? 99 : +a[0]) - (b[0] === "10+" ? 10 : b[0] === "?" ? 99 : +b[0]));
+      out.push(panel("Colores y costes",
+        colorBars(A.mainColors),
+        h("div", { class: "group-title" }, "Coste de juego (mazo principal)"),
+        bars(costEntries.map(([k, v]) => [`Coste ${k}`, v]))));
+
+      // Perfil de herramientas
+      const toolEntries = TOOLS.map(([k]) => [k, A.tools[k] || 0, A.inherited[k] || 0]).filter((t) => t[1] || t[2]).sort((a, b) => b[1] - a[1]);
+      const tmax = Math.max(1, ...toolEntries.map((t) => t[1] + t[2]));
+      out.push(panel("Qué hace tu mazo",
+        h("p", { class: "small muted", style: "margin-top:0" }, "Copias con cada efecto (en naranja, efecto principal; en azul, heredado: actúa desde debajo de la pila)."),
+        h("div", { class: "bars" }, toolEntries.map(([k, v, inh]) => h("div", { class: "bar", title: TOOL_HELP[k] },
+          h("span", null, TOOL_LABEL[k]),
+          h("span", { class: "track" }, h("span", { class: "fill", style: `width:${(v / tmax) * 100}%` }), h("span", { class: "fill inh", style: `left:${(v / tmax) * 100}%;width:${(inh / tmax) * 100}%` })),
+          h("b", null, inh ? `${v}+${inh}` : v)))),
+        h("p", { class: "small muted" }, `${A.securityCards} de ${A.nMain} cartas tienen efecto de seguridad.`)));
+
+      // Coste
+      const RAR_ORDER = ["Common", "Uncommon", "Rare", "Super Rare", "Secret Rare", "Promo"];
+      out.push(panel("Coste para construirlo",
+        h("div", { class: "kv" },
+          h("div", null, h("span", null, "CP total"), h("b", null, fmt(A.cp))),
+          h("div", null, h("span", null, "Cartas sin CP"), h("b", null, A.cpUnknown))),
+        A.cpUnknown ? h("p", { class: "small faint" }, "Las promos (P-) no se fabrican con CP: salen de la Tienda o de eventos.") : null,
+        bars(RAR_ORDER.filter((r) => A.rar[r]).map((r) => [RARITY_ES[r] || r, A.rar[r]])),
+        h("div", { class: "group-title" }, "Copias por sobre o mazo"),
+        h("div", { class: "row", style: "gap:6px" }, Object.entries(A.packsCP).sort((a, b) => b[1] - a[1]).map(([p, v]) =>
+          packByCode.has(p) ? h("a", { class: "pill", href: `#/sobres/${p}` }, `${p} · ${v}`) : h("span", { class: "pill" }, `${p} · ${v}`)))));
+
+      // Probabilidades de robo
+      const N = MAIN_SIZE;
+      const probRow = (label, K) => {
+        const p0 = atLeastOne(N, K, 5);
+        return h("tr", null, h("td", null, label), h("td", null, K),
+          h("td", null, pct(p0)), h("td", null, pct(1 - (1 - p0) ** 2)),
+          h("td", null, pct(atLeastOne(N, K, 7))), h("td", null, pct(atLeastOne(N, K, 9))));
+      };
+      const lv3 = A.curve["Lv.3"], top = A.main.filter((r) => r.qty >= 2).sort((a, b) => b.qty - a.qty || byCardOrder(a.id, b.id)).slice(0, 10);
+      out.push(h("section", { class: "panel wide2" }, h("h3", null, "Probabilidad de robo"),
+        h("p", { class: "small muted", style: "margin-top:0" }, "Probabilidad de tener al menos una copia (mazo de 50). Mano inicial de 5; «turno 3» y «turno 5» cuentan el robo de cada turno yendo primero (7 y 9 cartas vistas). Las seguridades no cambian estas cifras."),
+        A.nMain !== MAIN_SIZE ? h("p", { class: "small warn" }, `Calculado como si el mazo tuviera 50 cartas (ahora tiene ${A.nMain}).`) : null,
+        h("div", { class: "tablewrap" }, h("table", null,
+          h("thead", null, h("tr", null, ["", "Copias", "Mano inicial", "Con mulligan", "Turno 3", "Turno 5"].map((t) => h("th", null, t)))),
+          h("tbody", null,
+            probRow("Algún Lv.3", lv3), probRow("Algún Tamer", A.curve.Tamer), probRow("Alguna Option", A.curve.Option),
+            top.map((r) => probRow(`${r.c.name} (${r.id})`, r.qty))))),
+        lv3 ? null : h("p", { class: "small warn" }, "Sin Digimon de nivel 3 el mazo depende por completo de los Digi-Huevos para empezar.")));
+
+      // Sinergias: cadena de digievolución
+      const cols = Object.keys(A.ladder).sort((a, b) => (A.colors[b] || 0) - (A.colors[a] || 0));
+      const lvls = [2, 3, 4, 5, 6, 7].filter((lv) => cols.some((c) => A.ladder[c][lv]));
+      out.push(h("section", { class: "panel wide2" }, h("h3", null, "Sinergias: líneas de digievolución"),
+        h("p", { class: "small muted", style: "margin-top:0" }, "Copias por color y nivel (Lv.2 = Digi-Huevos). Cada Digimon digievoluciona desde el color y nivel que indica su carta."),
+        cols.length ? h("div", { class: "tablewrap" }, h("table", { class: "ladder" },
+          h("thead", null, h("tr", null, h("th", null, "Color"), lvls.map((lv) => h("th", null, lv === 2 ? "Huevos" : `Lv.${lv}`)))),
+          h("tbody", null, cols.map((c) => h("tr", null, h("td", null, h("span", { class: `dot c-${c}` }), " ", COLOR_ES[c] || c),
+            lvls.map((lv) => h("td", { class: A.ladder[c][lv] ? "" : "faint" }, A.ladder[c][lv] || "·"))))))) : null,
+        A.gaps.length ? [h("div", { class: "group-title" }, `Huecos en la línea (${A.gaps.length})`),
+          h("ul", { class: "clean small" }, A.gaps.map((g) => h("li", { class: "warn" }, h("b", null, `${g.r.c.name} (Lv.${g.r.c.level})`), ` no tiene de dónde digievolucionar: no hay ${g.need} en el mazo.`)))]
+          : h("p", { class: "small ok" }, "✔ Todos los Digimon de nivel 4 o más tienen al menos una carta en el mazo desde la que digievolucionar."),
+        A.multi.length ? h("p", { class: "small faint" }, `${A.multi.map((r) => r.c.name).join(", ")}: cartas blancas de varios colores; pueden digievolucionar desde más de un color (revisa su carta).`) : null,
+        A.lv3noEgg.length && A.nEggs ? h("p", { class: "small faint" }, `${A.lv3noEgg.map((r) => r.c.name).join(", ")}: ningún Digi-Huevo del mazo es de su color; solo entran jugándolos desde la mano.`) : null,
+        !A.nEggs ? h("p", { class: "small warn" }, "No tienes Digi-Huevos: pierdes la zona de crianza, que es la forma más segura de construir tu pila.") : null));
+
+      // Sinergias: referencias
+      const refs = A.refs.sort((a, b) => a.copies - b.copies);
+      out.push(h("section", { class: "panel wide2" }, h("h3", null, "Sinergias: cartas que se buscan"),
+        refs.length ? h("ul", { class: "edrefs" }, refs.map((x) => h("li", { class: x.copies ? "" : "warn" },
+          h("b", null, x.r.c.name), ` pide ${x.kind === "nombre" ? `«${x.what}» en el nombre` : `el rasgo ${x.what}`}: `,
+          x.copies ? h("span", { class: "ok" }, `${x.copies} ${x.copies === 1 ? "copia" : "copias"} en el mazo`) : h("span", null, "ninguna carta del mazo lo cumple"),
+          x.hits.length ? h("span", { class: "faint" }, ` (${x.hits.slice(0, 4).map((o) => o.c.name).join(", ")}${x.hits.length > 4 ? "…" : ""})`) : null)))
+          : h("p", { class: "small muted" }, "Ninguna carta del mazo menciona nombres o rasgos concretos."),
+        h("p", { class: "small faint" }, "Detectado en el texto de los efectos («with X in its name», «the X trait»).")));
+
+      // Arquetipo y counters
+      out.push(matchupView(A));
+      return out;
+    }
+
+    function matchupView(A) {
+      const MU = meta.matchups || { plans: [] };
+      const planFor = new Map(MU.plans.map((p) => [p.vs, p]));
+      const best = A.similar[0];
+      const match = best && best.sim >= 0.45 ? best.a : null;
+      const mainColor = A.mainColors[0] && A.mainColors[0][0];
+      const kids = [];
+      kids.push(h("div", { class: "group-title" }, "Se parece a"),
+        A.similar.length ? h("ul", { class: "edsim" }, A.similar.map((s) => h("li", null,
+          tierBadge(s.a.tier), h("a", { href: `#/mazo/${s.a.id}` }, s.a.name), dots(s.a.colors),
+          h("span", { class: "track" }, h("span", { class: "fill", style: `width:${Math.round(s.sim * 100)}%` })),
+          h("b", null, pct(s.sim)), s.byKeys ? h("span", { class: "faint small" }, " (por cartas clave)") : null)))
+          : h("p", { class: "small muted" }, "No se parece a ninguna lista conocida."),
+        h("p", { class: "small faint" }, "Similitud por copias compartidas con la lista más cercana de cada arquetipo."));
+
+      const plan = match && planFor.get(match.id);
+      if (match) {
+        kids.push(h("div", { class: "group-title" }, `Te hacen counter (como ${match.name})`));
+        if (plan && plan.counters.length) {
+          kids.push(h("div", { class: "row", style: "gap:6px" }, plan.counters.map((id) => archById.get(id)).filter(Boolean).map((a) =>
+            h("a", { class: "pill", href: `#/mazo/${a.id}` }, tierBadge(a.tier), dots(a.colors), a.name))),
+          plan.counterNote ? h("p", { class: "small muted" }, plan.counterNote) : null);
+        }
+        if (plan) kids.push(h("p", { class: "small" }, "Lo que te castiga: ", plan.weakTo.map((t) => h("span", { class: "pill", title: TOOL_HELP[t] || "" }, TOOL_LABEL[t] || t))));
+        if ((match.weaknesses || []).length) kids.push(h("ul", { class: "clean cons small" }, match.weaknesses.map((w) => h("li", null, w))));
+        const beats = MU.plans.filter((p) => p.counters.includes(match.id)).map((p) => archById.get(p.vs)).filter(Boolean);
+        if (beats.length) kids.push(h("div", { class: "group-title" }, "Le haces counter a"),
+          h("div", { class: "row", style: "gap:6px" }, beats.map((a) => h("a", { class: "pill", href: `#/mazo/${a.id}` }, tierBadge(a.tier), dots(a.colors), a.name))));
+        if (plan) kids.push(h("details", null, h("summary", { class: "small", style: "cursor:pointer" }, "Cómo te juegan los rivales"), h("ul", { class: "clean small" }, plan.plan.map((x) => h("li", null, x)))));
+      } else if (mainColor) {
+        // Sin arquetipo claro: por color principal.
+        const vsColor = MU.plans.filter((p) => ((archById.get(p.vs) || {}).colors || []).includes(mainColor));
+        const counterArchs = [...new Set(vsColor.flatMap((p) => p.counters))].map((id) => archById.get(id)).filter(Boolean);
+        kids.push(h("div", { class: "group-title" }, `Counters habituales de los mazos ${(COLOR_ES[mainColor] || mainColor).toLowerCase()}s`),
+          counterArchs.length ? h("div", { class: "row", style: "gap:6px" }, counterArchs.map((a) => h("a", { class: "pill", href: `#/mazo/${a.id}` }, tierBadge(a.tier), dots(a.colors), a.name)))
+            : h("p", { class: "small muted" }, "La guía de matchups no recoge counters para este color."));
+      }
+
+      // Tu mazo contra los mazos top: ¿tienes las herramientas que los castigan?
+      const verdict = (n) => (n >= 8 ? ["ok", "Bien equipado"] : n >= 3 ? ["mid", "Algo de respuesta"] : ["bad", "Sin respuesta"]);
+      kids.push(h("div", { class: "group-title" }, "Tu mazo contra los mazos de la guía"),
+        h("div", { class: "tablewrap" }, h("table", { class: "edvs" },
+          h("thead", null, h("tr", null, ["Rival", "Lo que le castiga", "Tus copias", ""].map((t) => h("th", null, t)))),
+          h("tbody", null, MU.plans.map((p) => {
+            const a = archById.get(p.vs);
+            if (!a) return null;
+            const have = p.weakTo.map((t) => [t, A.tools[t] || 0]);
+            const total = have.reduce((s, x) => s + x[1], 0);
+            const [cls, label] = verdict(total);
+            const own = match && match.id === p.vs;
+            return h("tr", null,
+              h("td", null, h("a", { href: `#/mazo/${a.id}` }, tierBadge(a.tier), " ", a.name), own ? h("span", { class: "faint small" }, " (espejo)") : null),
+              h("td", { class: "small" }, have.map(([t, n]) => h("span", { class: `pill ${n ? "on" : ""}`, title: TOOL_HELP[t] || "" }, `${TOOL_LABEL[t] || t}${n ? ` ${n}` : ""}`))),
+              h("td", null, total),
+              h("td", null, h("span", { class: `verdict ${cls}` }, label)));
+          })))),
+        h("p", { class: "small faint" }, "Estimación: cuenta tus copias con los efectos que, según la guía, castigan a cada mazo. No sustituye a jugar el matchup."));
+
+      // Tecnología recomendada para tus colores
+      const techs = MU.plans.flatMap((p) => p.tech.filter((t) => A.colors[t.color]).map((t) => ({ ...t, vs: archById.get(p.vs) }))).filter((t) => t.vs);
+      if (techs.length) kids.push(h("div", { class: "group-title" }, "Tech para tus colores"),
+        techs.map((t) => h("div", { class: "edtech" },
+          h("div", { class: "cardgrid small" }, t.cards.filter((id) => cardById.has(id)).map((id) => cardTile(id, { qty: ed.cards.get(id) || null }))),
+          h("p", { class: "small" }, h("b", null, `Contra ${t.vs.name}: `), t.text))));
+      kids.push(h("p", { class: "small faint" }, "Fuente de los matchups: ", h("a", { href: MU.source && MU.source.url, target: "_blank", rel: "noopener" }, (MU.source && MU.source.name) || "—"), MU.source && MU.source.date ? ` (${MU.source.date}).` : "."));
+      return h("section", { class: "panel wide2" }, h("h3", null, "Arquetipo y counters"), MU.note ? h("p", { class: "small muted", style: "margin-top:0" }, MU.note) : null, kids);
+    }
+
+    function update() {
+      const A = deckAnalysis();
+      counter.replaceChildren(
+        h("span", { class: A.nMain === MAIN_SIZE ? "ok" : "warn" }, `${A.nMain}/${MAIN_SIZE}`), " mazo · ",
+        h("span", { class: A.nEggs > EGG_MAX ? "warn" : "" }, `${A.nEggs}/${EGG_MAX}`), " huevos · ",
+        h("span", null, `${fmt(A.cp)} CP`));
+      deckBox.replaceChildren(...[
+        A.issues.length ? h("ul", { class: "clean small edissues" }, A.issues.map((x) => h("li", { class: "warn" }, x)))
+          : A.rows.length ? h("p", { class: "small ok" }, "✔ Mazo válido: 50 cartas, huevos y copias dentro del límite.") : null,
+        deckList(A)].flat(Infinity).filter(Boolean));
+      stats.replaceChildren(...statsView(A).flat(Infinity).filter(Boolean));
+      refreshQty();
+    }
+
+    pickApply();
+    update();
+    const deckPanel = h("aside", { class: "panel eddeck", id: "ed-deck" },
+      h("div", { class: "row" }, nameIn),
+      counter,
+      h("div", { class: "row", style: "gap:6px;margin:10px 0" },
+        deckSel,
+        h("button", { class: "btn", type: "button", onclick: () => { importPanel.hidden = !importPanel.hidden; if (!importPanel.hidden) importBox.focus(); } }, "Importar"),
+        copyBtn("Copiar lista", edText, "¡Copiada!"),
+        copyBtn("Compartir", edShareUrl, "¡Enlace copiado!"),
+        h("button", { class: "btn", type: "button", onclick: () => { if (ed.cards.size && confirm("¿Vaciar el mazo?")) { ed.cards.clear(); edSave(); update(); } } }, "Vaciar")),
+      importPanel,
+      deckBox);
+    const jump = h("button", { class: "btn primary edjump", type: "button", onclick: () => deckPanel.scrollIntoView({ block: "start" }) }, "Ver mazo ↓");
+    return [
+      h("h1", null, "Editor de mazos"),
+      h("p", { class: "muted" }, "Monta o prueba un mazo y mira sus estadísticas: curva, probabilidades de robo, líneas de digievolución, sinergias entre cartas y qué mazos (y colores) le hacen counter. Se guarda en este navegador."),
+      h("div", { class: "editor" },
+        h("div", { class: "edpick" },
+          h("div", { class: "filters" },
+            h("label", { class: "field wide" }, "Buscar", search),
+            h("div", { class: "field" }, "Colores", colorBtns),
+            sel("Tipo", "type", [["", "Todos"], ...Object.keys(TYPE_ES).map((k) => [k, TYPE_ES[k]])]),
+            sel("Nivel", "level", [["", "Todos"], ...[2, 3, 4, 5, 6, 7].map((n) => [String(n), `Lv.${n}`])])),
+          h("div", { class: "row" }, pickCount, h("span", { class: "spacer" }), h("span", { class: "faint small" }, "Ordenadas por uso en el meta")),
+          pickGrid, pickMore),
+        deckPanel),
+      h("h2", null, "Estadísticas"),
+      stats,
+      jump, toast,
+    ];
+  }
+
   // ---------- enrutador ----------
-  const routes = { meta: viewMeta, mazos: viewDecks, mazo: viewDeck, lista: viewCommunityDeck, cartas: viewCards, sobres: viewPacks, tienda: viewShop, guia: viewGuide };
+  const routes = { meta: viewMeta, mazos: viewDecks, mazo: viewDeck, lista: viewCommunityDeck, cartas: viewCards, sobres: viewPacks, tienda: viewShop, editor: viewEditor, guia: viewGuide };
   function render() {
     const [name, arg] = location.hash.replace(/^#\/?/, "").split("/");
     const view = routes[name] || viewMeta;
