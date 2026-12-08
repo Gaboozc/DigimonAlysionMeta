@@ -2011,6 +2011,117 @@
         }
       ],
       "total": 54
+    },
+    {
+      "id": "am-diaboromon-reboot",
+      "source": "AlysionMeta (propuesta)",
+      "url": null,
+      "name": "Diaboromon Reboot (propuesta)",
+      "author": "Propuesta de esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "archetype": "Swarm / Reboot",
+      "notes": [
+        "Lista teórica montada con el texto de las cartas: ninguna fuente publica todavía un Diaboromon con Reboot. Úsala como punto de partida y pruébala.",
+        "Idea: sube la pila desde ToyAgumon (BT2-055), cuyo efecto heredado da Reboot. Con Reboot debajo, Greymon (BT2-057) da Jamming, MetalGreymon (BT2-063) da Security A. +1 y Kapurimon (BT2-005) +1000 DP a tu Diaboromon.",
+        "Diaboromon (BT2-082) crea un token en cada ataque y, con Reboot, se reactiva en el turno rival. Spreading Despair da Blocker a todos tus Diaboromon: atacas en tu turno y bloqueas en el suyo.",
+        "Beast Cyclone da Security A. +1 a todos tus Digimon con Blocker o Reboot, tokens incluidos si siguen con el Blocker de Spreading Despair; Diaboromon P-016 suma un chequeo por cada Diaboromon.",
+        "Breath of the Gods protege a tu Diaboromon del -DP y de volver a la mano o al mazo: responde a WarGreymon (-DP) y a Nidhoggmon (al fondo del mazo), dos de sus counters. Y como Nidhoggmon solo afecta a Digimon suspendidos, el Reboot también ayuda.",
+        "Los promos (P-013 a P-016) se compran en la Tienda con monedas."
+      ],
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BT2-005",
+          "name": "Kapurimon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-055",
+          "name": "ToyAgumon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-053",
+          "name": "Keramon"
+        },
+        {
+          "qty": 2,
+          "id": "P-013",
+          "name": "Keramon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-061",
+          "name": "Chuumon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-059",
+          "name": "Kurisarimon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-057",
+          "name": "Greymon"
+        },
+        {
+          "qty": 2,
+          "id": "P-014",
+          "name": "Kurisarimon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-062",
+          "name": "Infermon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-063",
+          "name": "MetalGreymon"
+        },
+        {
+          "qty": 1,
+          "id": "P-015",
+          "name": "Infermon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-082",
+          "name": "Diaboromon"
+        },
+        {
+          "qty": 2,
+          "id": "P-016",
+          "name": "Diaboromon"
+        },
+        {
+          "qty": 4,
+          "id": "BD2-010",
+          "name": "Spreading Despair"
+        },
+        {
+          "qty": 3,
+          "id": "BT3-105",
+          "name": "Breath of the Gods"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-106",
+          "name": "Beast Cyclone"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-106",
+          "name": "Infinity Cannon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-105",
+          "name": "Spider Shooter"
+        }
+      ],
+      "total": 54
     }
   ],
   "matchups": {

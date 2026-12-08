@@ -92,6 +92,8 @@ for d in decks:
 # Uso de cartas en el meta (cuántos mazos la juegan y copias medias)
 use = defaultdict(lambda: {"decks": 0, "copies": 0, "archetypes": set()})
 for d in decks:
+    if d.get("proposal"):  # las propuestas de la web no cuentan como uso real en el meta
+        continue
     for line in d["cards"]:
         u = use[line["id"]]
         u["decks"] += 1

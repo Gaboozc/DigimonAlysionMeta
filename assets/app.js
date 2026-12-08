@@ -412,6 +412,7 @@
       h("aside", { class: "panel", style: "align-self:start" },
         h("div", { class: "row" }, h("b", null, d.name), h("span", { class: "spacer" })),
         h("p", { class: "small muted" }, `${d.source}${d.author ? " · " + d.author : ""}`),
+        d.proposal ? h("p", { class: "small devtag", style: "display:block;white-space:normal" }, "Propuesta de esta web: lista teórica, no sale de ninguna fuente ni de partidas reales.") : null,
         h("div", { class: "kv" },
           h("div", null, h("span", null, "Cartas"), h("b", null, d.total)),
           h("div", null, h("span", null, "Coste CP"), h("b", null, fmt(d.stats.cp))),
@@ -423,8 +424,8 @@
         bars(Object.entries(d.stats.colors).sort((a, b) => b[1] - a[1]).map(([c, v]) => [COLOR_ES[c] || c, v]), {
           colorFn: (k) => cssColor(Object.keys(COLOR_ES).find((c) => COLOR_ES[c] === k) || "accent"),
         }),
-        d.notes && d.notes.length ? h("div", null, h("div", { class: "group-title" }, "Notas de la fuente (inglés)"), d.notes.map((n) => h("p", { class: "small muted" }, n))) : null,
-        h("div", { class: "row", style: "margin-top:10px" }, copyBtn, d.id ? h("a", { class: "btn primary", href: `#/editor/${encodeURIComponent(d.id)}` }, "Abrir en el editor") : null, h("a", { class: "btn", href: d.url, target: "_blank", rel: "noopener" }, "Fuente ↗"))));
+        d.notes && d.notes.length ? h("div", null, h("div", { class: "group-title" }, d.proposal ? "Cómo funciona" : "Notas de la fuente (inglés)"), d.notes.map((n) => h("p", { class: "small muted" }, n))) : null,
+        h("div", { class: "row", style: "margin-top:10px" }, copyBtn, d.id ? h("a", { class: "btn primary", href: `#/editor/${encodeURIComponent(d.id)}` }, "Abrir en el editor") : null, d.url ? h("a", { class: "btn", href: d.url, target: "_blank", rel: "noopener" }, "Fuente ↗") : null)));
   }
 
   function viewDeck(id) {
@@ -770,9 +771,9 @@
     Retaliation: "retaliation", Draw: "draw", "De-Digivolve": "strip", Recovery: "recovery", "Digi-Burst": "digiburst", Digisorption: "digisorption" };
   const TEXT_TOOLS = [
     ["minusDP", /-\d+ ?DP/],
-    ["delete", /\bdelete\b/i],
+    ["delete", /\bdelete\b[^.]*\bopponent/i],
     ["sweep", /\ball (?:of )?(?:your )?opponent'?s?'? digimon|\bdelete all\b|each of your opponent'?s?'? digimon|\bup to \d+ of your opponent/i],
-    ["bounce", /return[^.]*?opponent[^.]*?to (?:its|their) owner'?s?'? hand|return[^.]*?to (?:its|their) owner'?s?'? hand/i],
+    ["bounce", /return[^.]*?opponent[^.]*?to (?:its|their) owner'?s?'? hand/i],
     ["bottom", /bottom of (?:its|their) owner'?s?'? deck/i],
     ["suspend", /suspend[^.]*opponent'?s?'? digimon|opponent'?s?'? digimon[^.]*\bsuspend/i],
     ["strip", /trash[^.]*digivolution cards/i],
@@ -799,7 +800,11 @@
             if (kw) target.add(KW_TOOL[kw]);
           }
           const text = line.filter(([k]) => k === "x" || k === "K").map(([, t]) => t).join(" ");
-          for (const [tool, re] of TEXT_TOOLS) if (re.test(text)) target.add(tool);
+          // Por frases, ignorando las que protegen («can't be returned…»): no son interacción con el rival.
+          for (const sent of text.split(/(?<=\.)\s+/)) {
+            if (/\bcan't\b|\bcannot\b/i.test(sent)) continue;
+            for (const [tool, re] of TEXT_TOOLS) if (re.test(sent)) target.add(tool);
+          }
           if (!inherited) {
             for (const m of text.matchAll(/\b([A-Z][\w.\-]*(?: [A-Z][\w.\-]*)*) in (?:its|their) names?/g)) info.names.push(m[1]);
             for (const m of text.matchAll(/\bthe ([A-Z][\w\-]*(?: [A-Z][\w\-]*)?) (?:trait|type)\b/g)) info.traits.push(m[1]);
@@ -829,6 +834,7 @@
     const acc = Object.fromEntries(keys.map((k) => [k, 0]));
     let n = 0;
     for (const d of DB.decks) {
+      if (d.proposal) continue;
       let main = 0;
       const row = Object.fromEntries(keys.map((k) => [k, 0]));
       for (const l of d.cards) {
