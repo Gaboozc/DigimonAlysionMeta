@@ -9,7 +9,8 @@ Web estática para seguir el meta de **Digimon Alysion** (el juego de cartas dig
 - **Cartas**: base de datos de las 655 cartas, con búsqueda por texto de efecto y filtros por color, tipo, nivel, rareza, set y sobre.
 - **Sobres**: probabilidades de cada sobre BD-01 a BD-04, qué mazos necesitan cada uno y qué cartas del meta contiene.
 - **Tienda**: qué vende la tienda del juego (mazos ST/EN por 250 DigiGems, las 27 cartas promo por monedas y las cartas restringidas), con su tier y misión de desbloqueo.
-- **Editor**: monta o importa un mazo (o abre cualquier lista del meta o mazo de la Tienda) y mira sus estadísticas: validación 50 + 5, curva comparada con la media del meta, colores, costes, CP, probabilidades de robo, huecos en las líneas de digievolución, cartas que buscan nombres o rasgos, perfil de efectos (Blocker, -DP, rebote…), arquetipo más parecido y qué mazos y colores le hacen counter. Se guarda en el navegador y se comparte con un enlace.
+- **Deck Builder**: cada visitante arma sus propios mazos y los guarda en «Mis mazos» (en su navegador, sin cuenta): crear, editar, duplicar, borrar y compartir por enlace. Incluye una galería de **mazos personalizados** de la web (por ahora Diaboromon Reboot) y accesos para partir de una lista del meta.
+- **Editor** (dentro del Deck Builder): monta o importa un mazo (o abre cualquier lista del meta o mazo de la Tienda) y mira sus estadísticas: validación 50 + 5, curva comparada con la media del meta, colores, costes, CP, probabilidades de robo, huecos en las líneas de digievolución, cartas que buscan nombres o rasgos, perfil de efectos (Blocker, -DP, rebote…), arquetipo más parecido y qué mazos y colores le hacen counter. Se guarda en el navegador y se comparte con un enlace.
 - **Guía**: construcción de mazos, costes de creación (CP), consejos F2P y metodología.
 
 ## Uso

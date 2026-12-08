@@ -2014,10 +2014,10 @@
     },
     {
       "id": "am-diaboromon-reboot",
-      "source": "AlysionMeta (propuesta)",
+      "source": "Deck personalizado · AlysionMeta",
       "url": null,
-      "name": "Diaboromon Reboot (propuesta)",
-      "author": "Propuesta de esta web, sin probar en ranked",
+      "name": "Diaboromon Reboot",
+      "author": "Armado en esta web, sin probar en ranked",
       "official": false,
       "proposal": true,
       "archetype": "Swarm / Reboot",
