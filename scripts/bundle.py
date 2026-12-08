@@ -13,6 +13,12 @@ load = lambda n: json.load(open(os.path.join(D, n), encoding="utf-8"))
 cards, packs, decks, meta = load("cards.json"), load("packs.json"), load("decks.json"), load("meta.json")
 byId = {c["id"]: c for c in cards}
 
+# Listas añadidas a mano en meta.json (extraDecks): se suman a las descargadas.
+known = {d["id"] for d in decks}
+for d in meta.get("extraDecks", []):
+    if d["id"] not in known:
+        decks.append(dict(d))
+
 # Mazos de entrada (EN) con lista en meta.json (shop.entryDecks[].list): sustituyen a los de packs.json,
 # que para EN-01/EN-03 traían los mazos físicos ST-7/ST-8, no los del juego.
 packByCode = {p["code"]: p for p in packs}

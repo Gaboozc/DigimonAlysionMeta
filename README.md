@@ -5,7 +5,7 @@
 Web estática para seguir el meta de **Digimon Alysion** (el juego de cartas digital de Bandai Namco para móvil, lanzado el 25/11/2026).
 
 - **Meta**: tier list de consenso a partir de 5 fuentes de la comunidad, comparativa por fuente, resultados de torneo, peso de cada color y cartas más jugadas.
-- **Mazos**: 29 arquetipos con plan de juego, puntos fuertes y débiles, cartas clave, sobres prioritarios, códigos de mazo y listas completas (curva, colores, coste en CP).
+- **Mazos**: 30 arquetipos con plan de juego, puntos fuertes y débiles, cartas clave, sobres prioritarios, códigos de mazo y listas completas (curva, colores, coste en CP). Incluye una sección de **mazos en desarrollo** (por ahora Diaboromon y Argomon): arquetipos que crecerán con las próximas expansiones.
 - **Cartas**: base de datos de las 655 cartas, con búsqueda por texto de efecto y filtros por color, tipo, nivel, rareza, set y sobre.
 - **Sobres**: probabilidades de cada sobre BD-01 a BD-04, qué mazos necesitan cada uno y qué cartas del meta contiene.
 - **Tienda**: qué vende la tienda del juego (mazos ST/EN por 250 DigiGems, las 27 cartas promo por monedas y las cartas restringidas), con su tier y misión de desbloqueo.
@@ -38,6 +38,8 @@ scripts/scrape.sh /tmp/alysion-raw                    # descarga páginas (lento
 python3 -I scripts/build_data.py /tmp/alysion-raw data # cartas, sobres y listas
 python3 -I scripts/bundle.py data                      # genera data/bundle.js
 ```
+
+Para marcar un arquetipo como **mazo en desarrollo**, añádele en `data/meta.json` un campo `outlook` con `label`, `text` y `sources`. Un arquetipo sin ningún tier en `tiers` se muestra como «Sin valorar» y no entra en la tier list. Las listas añadidas a mano van en `extraDecks` (mismo formato que `decks.json`) y se asignan al arquetipo por `deckMatch`.
 
 Para cambiar la tier list solo hay que editar `data/meta.json` (el tier de cada fuente en `tiers`) y volver a ejecutar `scripts/bundle.py`. El bundle avisa si un mazo no encaja en ningún arquetipo o si una carta clave no existe.
 

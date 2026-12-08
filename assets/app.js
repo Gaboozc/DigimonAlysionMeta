@@ -41,8 +41,9 @@
   for (const a of meta.archetypes) {
     const pts = Object.values(a.tiers).map((t) => meta.tierPoints[t]);
     a.n = pts.length;
-    a.score = (pts.reduce((x, y) => x + y, 0) + PRIOR * PRIOR_W) / (pts.length + PRIOR_W);
-    a.tier = a.score >= 4.3 ? "S" : a.score >= 3.6 ? "A" : a.score >= 3.0 ? "B" : a.score >= 2.5 ? "C" : "D";
+    // Sin ninguna fuente (p. ej. mazos en desarrollo) no se inventa un tier: queda "sin valorar".
+    a.score = a.n ? (pts.reduce((x, y) => x + y, 0) + PRIOR * PRIOR_W) / (pts.length + PRIOR_W) : 0;
+    a.tier = !a.n ? null : a.score >= 4.3 ? "S" : a.score >= 3.6 ? "A" : a.score >= 3.0 ? "B" : a.score >= 2.5 ? "C" : "D";
     const wins = meta.tournaments.flatMap((t) => t.results).filter((r) => r.archetype === a.id);
     a.tournament = wins.map((r) => r.place);
     const lists = decksByArch.get(a.id) || [];
@@ -50,6 +51,10 @@
     a.cpMin = cps.length ? Math.min(...cps) : null;
   }
   const ranked = [...meta.archetypes].sort((x, y) => y.score - x.score || y.n - x.n);
+  const rated = ranked.filter((a) => a.n);
+  const developing = meta.archetypes.filter((a) => a.outlook);
+  const scoreText = (a) => (a.n ? `${a.score.toFixed(2)} pts` : "Sin valorar");
+  const devBadge = (a) => (a.outlook ? h("span", { class: "devtag", title: a.outlook.text }, a.outlook.label || "En desarrollo") : null);
 
   const imgUrl = (id) => {
     const c = cardById.get(id);
@@ -268,7 +273,7 @@
 
   // ---------- vista: Meta ----------
   function viewMeta() {
-    const top3 = ranked.slice(0, 3);
+    const top3 = rated.slice(0, 3);
     const mostPlayed = Object.entries(DB.usage)
       .filter(([id]) => cardById.get(id) && cardById.get(id).type !== "Digi-Egg")
       .sort((a, b) => b[1].decks - a[1].decks || b[1].copies - a[1].copies).slice(0, 18);
@@ -306,7 +311,7 @@
       h("div", { class: "tablewrap" }, h("table", null,
         h("thead", null, h("tr", null, h("th", null, "#"), h("th", null, "Arquetipo"), h("th", { class: "center" }, "Consenso"),
           meta.sources.map((s) => h("th", { class: "center", title: s.method }, s.name)), h("th", { class: "center" }, "WR simulado"), h("th", { class: "center" }, "CP aprox."))),
-        h("tbody", null, ranked.map((a, i) => h("tr", null,
+        h("tbody", null, rated.map((a, i) => h("tr", null,
           h("td", { class: "faint" }, i + 1),
           h("td", null, h("span", { class: "row", style: "flex-wrap:nowrap" }, dots(a.colors), h("a", { href: `#/mazo/${a.id}` }, a.name))),
           h("td", { class: "center" }, tierBadge(a.tier), " ", h("span", { class: "faint small" }, a.score.toFixed(2))),
@@ -348,7 +353,7 @@
       list.replaceChildren(...items.map((a) => h("a", { class: "panel", href: `#/mazo/${a.id}`, style: "display:flex;gap:14px;color:var(--text)" },
         a.keyCard ? h("div", { class: "deck-thumb", style: "width:78px;flex:none" }, cardImg(a.keyCard, a.name)) : null,
         h("div", null,
-          h("div", { class: "row" }, tierBadge(a.tier), h("b", null, a.name)),
+          h("div", { class: "row" }, tierBadge(a.tier), h("b", null, a.name), devBadge(a)),
           h("div", { class: "row small muted", style: "margin:4px 0" }, dots(a.colors), a.style),
           h("p", { class: "small", style: "margin:0 0 6px" }, a.summary),
           h("div", { class: "row small faint" }, `${(decksByArch.get(a.id) || []).length} listas`, a.cpMin ? `· desde ${fmt(a.cpMin)} CP` : "", a.deckCodes.length ? `· ${a.deckCodes.length} códigos` : "")))));
@@ -364,7 +369,16 @@
     draw();
     return [
       h("h1", null, "Mazos del meta"),
-      h("p", { class: "muted" }, "Todos los arquetipos que aparecen en alguna tier list, ordenados por consenso. Entra en uno para ver estrategia, listas completas y códigos de mazo."),
+      h("p", { class: "muted" }, "Todos los arquetipos que aparecen en alguna tier list, ordenados por consenso, más los mazos en desarrollo. Entra en uno para ver estrategia, listas completas y códigos de mazo."),
+      developing.length ? h("section", { class: "panel devpanel" },
+        h("h2", { style: "margin:0 0 4px" }, "Mazos en desarrollo"),
+        h("p", { class: "muted small", style: "margin:0 0 12px" }, "Arquetipos que hoy no dominan el meta pero que crecerán con las próximas expansiones del juego. Los seguimos aparte para tenerlos listos cuando lleguen sus cartas."),
+        h("div", { class: "grid cols-2" }, developing.map((a) => h("a", { class: "devcard", href: `#/mazo/${a.id}` },
+          a.keyCard ? h("div", { class: "deck-thumb", style: "width:64px;flex:none" }, cardImg(a.keyCard, a.name)) : null,
+          h("div", null,
+            h("div", { class: "row" }, tierBadge(a.tier), h("b", null, a.name)),
+            h("div", { class: "small muted devmeta" }, dots(a.colors), `${a.style} · ${a.n ? `Tier ${a.tier}` : "Sin valorar"}`),
+            h("p", { class: "small", style: "margin:0" }, a.outlook.text)))))) : null,
       h("div", { class: "filters" }, h("label", { class: "field wide" }, "Buscar", search), h("div", { class: "field" }, "Color", colorBtns), h("label", { class: "field" }, "Tier", tierSel)),
       list,
       h("h2", null, "Listas de la comunidad"),
@@ -432,17 +446,23 @@
         a.keyCard ? h("button", { class: "card", type: "button", onclick: () => openCard(a.keyCard) }, cardImg(a.keyCard, a.name)) : h("div"),
         h("div", null,
           h("div", { class: "row muted small" }, dots(a.colors), a.colors.map((c) => COLOR_ES[c]).join(" / "), "·", a.style),
-          h("h1", { style: "margin:.2em 0" }, a.name),
+          h("h1", { style: "margin:.2em 0" }, a.name, " ", devBadge(a)),
           h("p", null, a.summary),
           a.tournament.length ? h("p", { style: "color:var(--accent)" }, `🏆 LDCC Shardbreaker #1: ${a.tournament.join(", ")}`) : null,
           h("div", { class: "srctable" }, meta.sources.map((s) => h("a", { class: "s", href: s.url, target: "_blank", rel: "noopener", title: s.method }, tierBadge(a.tiers[s.id]), s.name)))),
-        h("div", { style: "text-align:center" }, tierBadge(a.tier, "big"), h("div", { class: "small muted", style: "margin-top:6px" }, `${a.score.toFixed(2)} pts`), h("div", { class: "small faint" }, `${a.n} fuentes`))),
+        h("div", { style: "text-align:center" }, tierBadge(a.tier, "big"), h("div", { class: "small muted", style: "margin-top:6px" }, scoreText(a)), h("div", { class: "small faint" }, `${a.n} fuentes`))),
+
+      a.outlook ? h("div", { class: "notice devnotice" }, h("b", null, `${a.outlook.label || "En desarrollo"}: `), a.outlook.text,
+        (a.related || []).length ? [" Relacionado: ", a.related.map((rid) => archById.get(rid)).filter(Boolean).map((r) => h("a", { class: "pill", href: `#/mazo/${r.id}`, style: "margin:0 4px" }, tierBadge(r.tier), r.name))] : null,
+        (a.outlook.sources || []).length ? h("div", { class: "small faint", style: "margin-top:6px" }, "Fuentes: ", a.outlook.sources.map((src, i) => [i ? " · " : "", h("a", { href: src.url, target: "_blank", rel: "noopener" }, src.name)])) : null) : null,
 
       h("div", { class: "grid cols-2", style: "margin-top:20px" },
         h("div", { class: "panel" }, h("h3", null, "Plan de juego"), h("p", null, a.plan || "Sin descripción detallada todavía."),
           a.packs.length ? h("p", { class: "small" }, "Sobres prioritarios: ", a.packs.map((p) => h("a", { class: "pill", href: "#/sobres", style: "margin-right:4px" }, p))) : null,
           a.winrate && a.winrate.dad ? h("p", { class: "small muted" }, `Win rate simulado: ${a.winrate.dad}% (digimonalysiondecks.com)`) : null,
-          a.cpMin ? h("p", { class: "small muted" }, `Coste aproximado: desde ${fmt(a.cpMin)} CP`) : null),
+          a.cpMin ? h("p", { class: "small muted" }, `Coste aproximado: desde ${fmt(a.cpMin)} CP`) : null,
+          !a.outlook && (a.related || []).length ? h("p", { class: "small" }, "Mazos relacionados: ", a.related.map((rid) => archById.get(rid)).filter(Boolean)
+            .map((r) => h("a", { class: "pill", href: `#/mazo/${r.id}`, style: "margin-right:4px" }, tierBadge(r.tier), r.name, " ", devBadge(r)))) : null),
         h("div", { class: "panel" },
           h("h3", null, "Puntos fuertes"), h("ul", { class: "clean pros" }, a.strengths.map((s) => h("li", null, s))),
           h("h3", { style: "margin-top:12px" }, "Puntos débiles"), h("ul", { class: "clean cons" }, a.weaknesses.map((s) => h("li", null, s))))),
@@ -456,7 +476,8 @@
         } }, h("span", { class: "code" }, c.code), h("span", { class: "faint" }, ` ${sources.get(c.source).name}`))))] : null,
 
       h("h2", null, `Listas (${lists.length})`),
-      lists.length ? [tabs, holder] : h("p", { class: "muted" }, "Todavía no hay una lista completa recopilada para este arquetipo; usa los códigos de mazo de arriba o la fuente."),
+      lists.length ? [tabs, holder] : h("p", { class: "muted" }, "Todavía no hay una lista completa recopilada para este arquetipo",
+        (a.related || []).length ? [": de momento, usa como base ", a.related.map((rid) => archById.get(rid)).filter(Boolean).map((r, i) => [i ? ", " : "", h("a", { href: `#/mazo/${r.id}` }, r.name)]), "."] : "; usa los códigos de mazo de arriba o la fuente."),
     ];
   }
 

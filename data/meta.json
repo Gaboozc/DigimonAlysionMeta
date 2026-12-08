@@ -759,6 +759,9 @@
       ],
       "deckMatch": [
         "Ceresmon"
+      ],
+      "related": [
+        "argomon"
       ]
     },
     {
@@ -892,17 +895,25 @@
       "cp": {
         "dac": 11800
       },
-      "summary": "Inunda el campo con tokens de Diaboromon y quema la seguridad rápidamente.",
-      "plan": "Tsumemon → Keramon → Kurisarimon → Infermon → Diaboromon; Spreading Despair genera más tokens.",
+      "summary": "Inunda el campo de tokens de Diaboromon y remata con Diaboromon P-016, que suma un chequeo de seguridad por cada Diaboromon. Mazo en desarrollo: sus fuentes esperan más apoyo en próximos sets.",
+      "plan": "Sube Tsumemon → Keramon → Kurisarimon → Infermon → Diaboromon. Cada ataque de Diaboromon (BT2-082) crea un token gratis, y Spreading Despair (BD2-010) crea dos más. Keramon roba y Kurisarimon da 1 de memoria cuando juegas otro con su mismo nombre; Infermon abarata 1 la digievolución a Diaboromon. Con varios Diaboromon en mesa, Diaboromon P-016 ataca con un chequeo extra por cada uno.",
       "strengths": [
-        "Muchos atacantes de golpe"
+        "Muchos atacantes de golpe: cada ataque de Diaboromon añade otro token.",
+        "Spreading Despair defiende (los tokens bloquean) y prepara el siguiente ataque con la misma carta.",
+        "Los promos de la Tienda (Keramon P-013, Kurisarimon P-014, Diaboromon P-016) se compran con monedas, sin depender de sobres."
       ],
       "weaknesses": [
-        "Caro: 8 Super Raras, casi todas en BD-02"
+        "Caro: hasta 8 Super Raras, casi todas en BD-02.",
+        "Si el rival elimina los tokens o la línea antes de nivel 6, el mazo pierde su remate.",
+        "Apoyo limitado en las cartas de lanzamiento: las propias fuentes lo consideran incompleto hasta que lleguen más cartas de Diaboromon."
       ],
       "keyCards": [
         "BT2-082",
-        "BD2-010"
+        "P-016",
+        "BD2-010",
+        "BT2-062",
+        "BT2-059",
+        "BT2-083"
       ],
       "packs": [
         "BD-02"
@@ -910,7 +921,69 @@
       "deckCodes": [],
       "deckMatch": [
         "Diaboromon"
-      ]
+      ],
+      "outlook": {
+        "label": "En desarrollo",
+        "text": "La guía de digimonalysion.com indica que este mazo está limitado por las cartas de lanzamiento y que el apoyo para Diaboromon llegará en sets posteriores. Game8 también lo trata como mazo de entrada (EN-09).",
+        "sources": [
+          {
+            "name": "digimonalysion.com · Diaboromon",
+            "url": "https://digimonalysion.com/decks/diaboromon"
+          }
+        ]
+      }
+    },
+    {
+      "id": "argomon",
+      "name": "Argomon Verde (Digisorción)",
+      "colors": [
+        "Green"
+      ],
+      "keyCard": "BT2-050",
+      "style": "Midrange / Digisorción",
+      "tiers": {},
+      "winrate": {},
+      "cp": {},
+      "summary": "La línea completa de Argomon (Digi-Huevo y niveles 3 a 6) gira alrededor de suspender tus propios Digimon. Todavía no tiene listas propias: hoy sus cartas son el motor del mazo de Ceresmon.",
+      "plan": "Empieza con el Digi-Huevo Argomon (BT2-004), que da 1 de memoria cada vez que se reactiva en tu fase de reactivación. Sube Argomon nivel 3 → 4 → 5 → 6 usando <Digisorción> (‑2, ‑3 y ‑3): suspendes uno de tus Digimon para abaratar la digievolución. Argomon nivel 5 (BT2-047), al atacar, saca gratis un Digimon verde de nivel 3 suspendido, listo para pagar la siguiente Digisorción. Argomon nivel 6 (BT2-050) gana Security A. +1 por cada otro Digimon tuyo suspendido, así que cuanto más suspendes, más fuerte golpea.",
+      "strengths": [
+        "Digievoluciones casi gratis gracias a la Digisorción.",
+        "Las cartas de Argomon son comunes e infrecuentes: la línea entera cuesta poco CP.",
+        "Argomon nivel 6 convierte tus Digimon suspendidos en chequeos extra de seguridad."
+      ],
+      "weaknesses": [
+        "Argomon nivel 5 (BT2-047) y Hidden Potential Discovered! están restringidas: máximo 1 copia por mazo.",
+        "Necesita Digimon propios en mesa para suspender; sin ellos pagas el coste completo.",
+        "Sin apoyo propio todavía: hoy se juega dentro del mazo de Ceresmon (Blossomon, Ceresmon)."
+      ],
+      "keyCards": [
+        "BT2-050",
+        "BT2-047",
+        "BT2-045",
+        "BT2-042",
+        "BT2-004",
+        "BT3-103"
+      ],
+      "packs": [],
+      "deckCodes": [],
+      "deckMatch": [],
+      "related": [
+        "ceresmon"
+      ],
+      "outlook": {
+        "label": "En desarrollo",
+        "text": "Ninguna fuente lo valora todavía como mazo propio, así que no tiene tier. Lo seguimos porque el juego irá añadiendo sets; hasta entonces, su mejor base es el mazo de Ceresmon, que ya juega toda la línea de Argomon.",
+        "sources": [
+          {
+            "name": "digimonalysion.com · Ceresmon",
+            "url": "https://digimonalysion.com/decks/ceresmon"
+          },
+          {
+            "name": "simbozz.gg · Green Ceresmon",
+            "url": "https://simbozz.gg/digimon-alysion/decks/green-ceresmon-deck-guide-digisorption-and-board-control"
+          }
+        ]
+      }
     },
     {
       "id": "beelzemon",
@@ -1834,5 +1907,110 @@
     ],
     "restrictedNote": "Carta restringida (máx. 1 copia por mazo). La Tienda vende 1 copia por cuenta, por monedas.",
     "storyDecks": "SD-01 (Gemmon) y SD-02 (Renamon/Yukinamon) se consiguen gratis en el Modo Historia."
-  }
+  },
+  "extraDecks": [
+    {
+      "id": "dac-diaboromon",
+      "source": "digimonalysion.com",
+      "url": "https://digimonalysion.com/decks/diaboromon",
+      "name": "Diaboromon (Black Token Swarm)",
+      "author": "Dad's Memory Curve, verificada por digimonalysion.com",
+      "official": false,
+      "archetype": "Swarm",
+      "notes": [
+        "Lista teórica de lanzamiento, comprobada carta a carta contra el juego (1 de diciembre de 2026).",
+        "Juega 8 Super Raras: no es un mazo barato. La mayoría salen en BD-02.",
+        "Juego temprano: Keramon roba y Kurisarimon da memoria cuando juegas otro con el mismo nombre. Infermon abarata la digievolución a Diaboromon.",
+        "Final: Diaboromon P-016 gana Security A. +1 por cada Diaboromon que tengas; CresGarurumon, Millenniummon e Infinity Cannon responden a los jefes rivales."
+      ],
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BT2-006",
+          "name": "Tsumemon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-053",
+          "name": "Keramon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-055",
+          "name": "ToyAgumon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-061",
+          "name": "Chuumon"
+        },
+        {
+          "qty": 3,
+          "id": "BT2-056",
+          "name": "Numemon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-059",
+          "name": "Kurisarimon"
+        },
+        {
+          "qty": 4,
+          "id": "ST5-08",
+          "name": "DarkTyrannomon"
+        },
+        {
+          "qty": 2,
+          "id": "BD2-006",
+          "name": "Andromon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-062",
+          "name": "Infermon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-063",
+          "name": "MetalGreymon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-082",
+          "name": "Diaboromon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-073",
+          "name": "CresGarurumon"
+        },
+        {
+          "qty": 1,
+          "id": "P-016",
+          "name": "Diaboromon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-083",
+          "name": "Millenniummon"
+        },
+        {
+          "qty": 4,
+          "id": "BD2-010",
+          "name": "Spreading Despair"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-105",
+          "name": "Spider Shooter"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-106",
+          "name": "Infinity Cannon"
+        }
+      ],
+      "total": 54
+    }
+  ]
 }

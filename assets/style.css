@@ -293,3 +293,12 @@ ul.clean li { margin-bottom: 4px; }
 .shopdeck { display: flex; gap: 12px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
 .shopdeck .packart.thumb { width: 46px; height: 64px; }
 .shopdeck .packart.thumb:not(.cardcover):not(.shopicon) { height: 92px; }
+/* Mazos en desarrollo */
+.devtag { display: inline-block; padding: 1px 8px; border-radius: 999px; background: rgba(56, 189, 248, .15); border: 1px solid rgba(56, 189, 248, .5); color: var(--accent2); font-size: .7rem; font-weight: 700; vertical-align: 3px; white-space: nowrap; }
+h1 .devtag { font-size: .8rem; vertical-align: 6px; }
+.devpanel { border-color: rgba(56, 189, 248, .45); margin-bottom: 18px; }
+.devcard { display: flex; gap: 12px; padding: 10px; border-radius: 10px; background: var(--panel2); border: 1px solid transparent; color: var(--text); }
+.devcard:hover { border-color: var(--accent2); text-decoration: none; }
+.devnotice { border-left-color: var(--accent2); color: var(--text); }
+.devmeta { margin: 4px 0; }
+.devmeta > .row { display: inline-flex; vertical-align: middle; margin-right: 6px; }
