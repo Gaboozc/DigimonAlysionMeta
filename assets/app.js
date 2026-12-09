@@ -1470,6 +1470,9 @@
     drawMine();
 
     const custom = DB.decks.filter((d) => d.proposal);
+    // «Mazos de la web»: los personalizados y las listas de fuentes que se guardan aquí (meta.featuredDecks).
+    const webDecks = [...custom.map((d) => ({ d })),
+      ...(meta.featuredDecks || []).map((f) => ({ d: DB.decks.find((x) => x.id === f.id), label: f.label })).filter((x) => x.d)];
     const starts = [...DB.decks].filter((d) => !d.proposal && d.archetype_id && archById.get(d.archetype_id).n)
       .sort((a, b) => archById.get(b.archetype_id).score - archById.get(a.archetype_id).score);
     const seen = new Set();
@@ -1487,32 +1490,17 @@
       h("p", { class: "small muted" }, "Se guardan solo en este navegador: no hace falta cuenta. Para enseñarle un mazo a alguien usa «Compartir»: el enlace abre una copia en su Deck Builder."),
       mine,
 
-      custom.length ? [
-        h("h2", null, "Mazos de la web"),
-        h("p", { class: "small muted" }, "Mazos armados en esta web a partir del texto de las cartas. Son ideas para probar: no salen de las tier lists ni de partidas reales."),
-        h("div", { class: "mydecks" }, custom.map((d) => deckCard({ name: d.name, cards: listToMap(d.cards), href: `#/deck/${encodeURIComponent(d.id)}`,
-          badge: h("span", { class: "devtag" }, "Deck personalizado"),
-          meta: (d.notes || [])[1] || (d.notes || [])[0],
+      webDecks.length ? [
+        h("h2", null, `Mazos de la web (${webDecks.length})`),
+        h("p", { class: "small muted" }, "Mazos guardados en la web para todos: los marcados «Deck personalizado» están armados aquí a partir del texto de las cartas (ideas para probar); el resto son listas publicadas por la fuente que indica cada ficha. Pulsa «Editar» para guardar una copia en «Mis mazos» y cambiarla."),
+        h("div", { class: "mydecks" }, webDecks.map(({ d, label }) => deckCard({ name: label || d.name, cards: listToMap(d.cards), href: `#/deck/${encodeURIComponent(d.id)}`,
+          badge: d.proposal ? h("span", { class: "devtag" }, "Deck personalizado") : h("span", { class: "pill" }, d.source),
+          meta: d.proposal ? (d.notes || [])[1] || (d.notes || [])[0] : `${d.name}${d.author ? " · " + d.author : ""}`,
           actions: [
             h("a", { class: "btn mini wide primary", href: `#/deck/${encodeURIComponent(d.id)}` }, "Ver mazo"),
             h("a", { class: "btn mini wide", href: `#/builder/${encodeURIComponent(d.id)}` }, "Editar"),
             shareBtn(listToMap(d.cards)),
           ] })))] : null,
-
-      (meta.featuredDecks || []).length ? [
-        h("h2", null, "Listas del meta destacadas"),
-        h("p", { class: "small muted" }, "Listas publicadas por las fuentes (no armadas aquí). Ábrelas para verlas o pulsa «Editar» para guardar una copia en «Mis mazos» y cambiarla."),
-        h("div", { class: "mydecks" }, meta.featuredDecks.map((f) => DB.decks.find((d) => d.id === f.id)).filter(Boolean).map((d) => {
-          const f = meta.featuredDecks.find((x) => x.id === d.id);
-          return deckCard({ name: f.label || d.name, cards: listToMap(d.cards), href: `#/deck/${encodeURIComponent(d.id)}`,
-            badge: h("span", { class: "pill" }, d.source),
-            meta: `${d.name}${d.author ? " · " + d.author : ""}`,
-            actions: [
-              h("a", { class: "btn mini wide primary", href: `#/deck/${encodeURIComponent(d.id)}` }, "Ver mazo"),
-              h("a", { class: "btn mini wide", href: `#/builder/${encodeURIComponent(d.id)}` }, "Editar"),
-              shareBtn(listToMap(d.cards)),
-            ] });
-        }))] : null,
 
       h("h2", null, "Empieza desde una lista del meta"),
       h("p", { class: "small muted" }, "Abre una copia en el Deck Builder y cámbiala a tu gusto; la lista original no se toca."),
