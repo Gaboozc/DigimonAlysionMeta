@@ -1499,6 +1499,21 @@
             shareBtn(listToMap(d.cards)),
           ] })))] : null,
 
+      (meta.featuredDecks || []).length ? [
+        h("h2", null, "Listas del meta destacadas"),
+        h("p", { class: "small muted" }, "Listas publicadas por las fuentes (no armadas aquí). Ábrelas para verlas o pulsa «Editar» para guardar una copia en «Mis mazos» y cambiarla."),
+        h("div", { class: "mydecks" }, meta.featuredDecks.map((f) => DB.decks.find((d) => d.id === f.id)).filter(Boolean).map((d) => {
+          const f = meta.featuredDecks.find((x) => x.id === d.id);
+          return deckCard({ name: f.label || d.name, cards: listToMap(d.cards), href: `#/deck/${encodeURIComponent(d.id)}`,
+            badge: h("span", { class: "pill" }, d.source),
+            meta: `${d.name}${d.author ? " · " + d.author : ""}`,
+            actions: [
+              h("a", { class: "btn mini wide primary", href: `#/deck/${encodeURIComponent(d.id)}` }, "Ver mazo"),
+              h("a", { class: "btn mini wide", href: `#/builder/${encodeURIComponent(d.id)}` }, "Editar"),
+              shareBtn(listToMap(d.cards)),
+            ] });
+        }))] : null,
+
       h("h2", null, "Empieza desde una lista del meta"),
       h("p", { class: "small muted" }, "Abre una copia en el Deck Builder y cámbiala a tu gusto; la lista original no se toca."),
       h("div", { class: "row", style: "gap:6px" }, topStarts.map((d) => {
@@ -1540,6 +1555,7 @@
             mine ? h("button", { class: "btn", type: "button", onclick: () => { const d = newDeck(`${name} (copia)`, new Map(cards)); location.hash = `#/deck/mio:${d.id}`; } }, "Duplicar") : null,
             clipBtn("Copiar lista", () => deckText(cards), "¡Copiada!", "btn"),
             shareBtn(cards, "btn"),
+            site && site.url ? h("a", { class: "btn", href: site.url, target: "_blank", rel: "noopener" }, "Fuente ↗") : null,
             mine ? h("button", { class: "btn", type: "button", onclick: () => { if (confirm(`¿Borrar «${name}»? No se puede deshacer.`)) { deleteDeck(mine.id); location.hash = "#/decks"; } } }, "Borrar") : null),
           !mine ? h("p", { class: "small faint", style: "margin-bottom:0" }, "«Editar» guarda una copia en «Mis mazos»; este mazo no se modifica.") : null),
         h("div")),

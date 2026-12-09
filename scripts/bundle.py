@@ -112,6 +112,8 @@ bad_mu = [(p["vs"], x) for p in meta.get("matchups", {}).get("plans", [])
 bad_mu += [(p["vs"], o) for p in meta.get("matchups", {}).get("plans", []) for n in p.get("notes", []) for o in n["vs"] if o not in arch_ids]
 bad_mu += [(p["vs"], cid) for p in meta.get("matchups", {}).get("plans", []) for t in p.get("tech", []) for cid in t["cards"] if cid not in byId]
 
+bad_feat = [f["id"] for f in meta.get("featuredDecks", []) if f["id"] not in {d["id"] for d in decks}]
+print("destacados no encontrados:", bad_feat)
 bundle = {"cards": cards, "packs": packs, "decks": decks, "meta": meta, "usage": usage}
 with open(os.path.join(D, "bundle.js"), "w", encoding="utf-8") as f:
     f.write("/* Generado por scripts/bundle.py — no editar a mano */\nwindow.ALYSION=")

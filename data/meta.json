@@ -944,7 +944,7 @@
       "tiers": {},
       "winrate": {},
       "cp": {},
-      "summary": "La línea completa de Argomon (Digi-Huevo y niveles 3 a 6) gira alrededor de suspender tus propios Digimon. Todavía no tiene listas propias: hoy sus cartas son el motor del mazo de Ceresmon.",
+      "summary": "La línea completa de Argomon (Digi-Huevo y niveles 3 a 6) gira alrededor de suspender tus propios Digimon. Ninguna fuente publica todavía una lista propia (sus cartas son el motor del mazo de Ceresmon); en Decks personalizados hay una lista teórica armada en esta web.",
       "plan": "Empieza con el Digi-Huevo Argomon (BT2-004), que da 1 de memoria cada vez que se reactiva en tu fase de reactivación. Sube Argomon nivel 3 → 4 → 5 → 6 usando <Digisorción> (‑2, ‑3 y ‑3): suspendes uno de tus Digimon para abaratar la digievolución. Argomon nivel 5 (BT2-047), al atacar, saca gratis un Digimon verde de nivel 3 suspendido, listo para pagar la siguiente Digisorción. Argomon nivel 6 (BT2-050) gana Security A. +1 por cada otro Digimon tuyo suspendido, así que cuanto más suspendes, más fuerte golpea.",
       "strengths": [
         "Digievoluciones casi gratis gracias a la Digisorción.",
@@ -966,7 +966,9 @@
       ],
       "packs": [],
       "deckCodes": [],
-      "deckMatch": [],
+      "deckMatch": [
+        "Argomon Digisorción"
+      ],
       "related": [
         "ceresmon"
       ],
@@ -2118,6 +2120,242 @@
         }
       ],
       "total": 54
+    },
+    {
+      "id": "am-metalgarurumon-morado",
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "name": "MetalGarurumon Morado",
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "archetype": "Recursión / Doble ataque",
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BT2-008",
+          "name": "Yaamon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-069",
+          "name": "Gabumon"
+        },
+        {
+          "qty": 4,
+          "id": "ST6-03",
+          "name": "Gabumon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-070",
+          "name": "Tapirmon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-073",
+          "name": "Garurumon"
+        },
+        {
+          "qty": 4,
+          "id": "ST6-06",
+          "name": "Garurumon"
+        },
+        {
+          "qty": 2,
+          "id": "BT4-081",
+          "name": "Devimon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-078",
+          "name": "WereGarurumon"
+        },
+        {
+          "qty": 3,
+          "id": "ST6-11",
+          "name": "WereGarurumon"
+        },
+        {
+          "qty": 3,
+          "id": "BD2-007",
+          "name": "Myotismon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-081",
+          "name": "MetalGarurumon"
+        },
+        {
+          "qty": 2,
+          "id": "P-027",
+          "name": "MetalGarurumon"
+        },
+        {
+          "qty": 2,
+          "id": "ST6-13",
+          "name": "CresGarurumon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-090",
+          "name": "Matt Ishida"
+        },
+        {
+          "qty": 2,
+          "id": "ST6-14",
+          "name": "Matt Ishida"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-108",
+          "name": "Night Raid"
+        },
+        {
+          "qty": 2,
+          "id": "ST6-15",
+          "name": "Death Claw"
+        },
+        {
+          "qty": 2,
+          "id": "BT4-112",
+          "name": "Hell's Gate"
+        }
+      ],
+      "notes": [
+        "Lista teórica montada con el texto de las cartas, basada en la idea del WarGreymon rojo (Omnimon): la otra mitad de Omnimon es MetalGarurumon, y su línea es morada. Úsala como punto de partida y pruébala.",
+        "Omnimon no entra: digievoluciona desde un Digimon rojo de nivel 6. Este mazo cambia el remate por un doble ataque con MetalGarurumon, igual que WarGreymon busca atacar dos veces.",
+        "Pila ideal: Gabumon → Garurumon (BT2-073) → WereGarurumon (BT2-078) → MetalGarurumon (BT2-081). Al atacar, MetalGarurumon saca gratis un Digimon morado de nivel 3 del cementerio (por ejemplo Tapirmon).",
+        "Combo: el heredado de WereGarurumon (una vez por turno, al atacar) te deja borrar a uno de tus otros Digimon para reactivar al atacante. Borra a ese Tapirmon: robas 1 (su On Deletion), el heredado de Garurumon BT2-073 te da 1 de memoria y MetalGarurumon vuelve a atacar.",
+        "Para llenar el cementerio: Gabumon ST6-03 y Garurumon ST6-06 roban y descartan al atacar, y Yaamon gana +1000 DP con 5 cartas en el cementerio. Night Raid vuelve a sacar un nivel 3; CresGarurumon (Digi-Burst) y MetalGarurumon P-027 (usa una Option morada gratis) dan alternativas.",
+        "Removal: Myotismon (BD2-007) borra un nivel 3 al digievolucionar, Devimon BT4-081 con Digi-Burst, Death Claw y Hell's Gate contra niveles 6 o más. Matt Ishida BT2-090 sube tu memoria a 3 y Matt ST6-14 te da memoria cuando borras a tus propios Digimon.",
+        "Los promos (P-027) se compran en la Tienda con monedas."
+      ]
+    },
+    {
+      "id": "am-argomon-verde",
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "name": "Argomon Digisorción",
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "archetype": "Digisorción",
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BT2-004",
+          "name": "Argomon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-042",
+          "name": "Argomon"
+        },
+        {
+          "qty": 3,
+          "id": "BT2-043",
+          "name": "Agumon"
+        },
+        {
+          "qty": 3,
+          "id": "BT1-064",
+          "name": "Goblimon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-046",
+          "name": "Terriermon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-047",
+          "name": "Wormmon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-045",
+          "name": "Argomon"
+        },
+        {
+          "qty": 3,
+          "id": "BT1-071",
+          "name": "Vegiemon"
+        },
+        {
+          "qty": 3,
+          "id": "BT3-048",
+          "name": "Gargomon"
+        },
+        {
+          "qty": 1,
+          "id": "BT2-047",
+          "name": "Argomon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-054",
+          "name": "Blossomon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-046",
+          "name": "MetalTyrannomon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-052",
+          "name": "Rapidmon"
+        },
+        {
+          "qty": 1,
+          "id": "BT3-053",
+          "name": "JewelBeemon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-050",
+          "name": "Argomon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-056",
+          "name": "Ceresmon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-057",
+          "name": "MegaGargomon"
+        },
+        {
+          "qty": 1,
+          "id": "BT4-090",
+          "name": "Chaosmon"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-089",
+          "name": "Mimi Tachikawa"
+        },
+        {
+          "qty": 1,
+          "id": "BT3-103",
+          "name": "Hidden Potential Discovered!"
+        },
+        {
+          "qty": 4,
+          "id": "BT1-110",
+          "name": "Flower Cannon"
+        }
+      ],
+      "notes": [
+        "Lista teórica montada con el texto de las cartas: ninguna fuente publica todavía un mazo de Argomon (sus cartas aparecen dentro del Ceresmon de simbozz.gg). Úsala como punto de partida y pruébala.",
+        "Toda la línea de Argomon: Digi-Huevo (BT2-004) → nivel 3 (BT2-042) → nivel 4 (BT2-045, Digisorción -2) → nivel 5 (BT2-047, Digisorción -3) → nivel 6 (BT2-050, Digisorción -3). Digisorción abarata la digievolución suspendiendo a uno de tus Digimon.",
+        "Argomon nivel 6 gana Security A. +1 por cada otro Digimon tuyo suspendido: cuantos más hayas suspendido para pagar Digisorción, más seguridad rompe de un golpe.",
+        "Muchos niveles 3 baratos (Argomon, Agumon, Goblimon) para tener a quién suspender. Argomon nivel 5 (BT2-047), al atacar, saca uno gratis desde la mano; está restringido a 1 copia, por eso Blossomon (Digisorción -3) cubre el nivel 5.",
+        "El Digi-Huevo Argomon da 1 de memoria cada vez que el Digimon se reactiva en tu fase de reactivación: suspenderlo para Digisorción no lo desperdicia.",
+        "Remate y control: Ceresmon cambia la Digisorción para suspender a un Digimon rival, MegaGargomon bloquea a un rival un turno y Chaosmon cierra. Hidden Potential Discovered! (restringida a 1) reduce 5 una digievolución; Flower Cannon suspende rivales."
+      ]
     }
   ],
   "matchups": {
@@ -3491,5 +3729,27 @@
       }
     ],
     "guidesNote": "Notas de las guías de mazo de simbozz.gg (diciembre de 2026), resumidas. Las guías avisan de que se basan en las mecánicas de cada mazo, no en estadísticas de partidas; «ventaja» o «desventaja» solo se marca cuando la guía lo dice claramente."
-  }
+  },
+  "featuredDecks": [
+    {
+      "id": "sb-black-d-brigade-deck-guide-commandramon-swarm-and-darkdramon-rush",
+      "label": "D-Brigade"
+    },
+    {
+      "id": "ma-1001",
+      "label": "WarGreymon Amarillo"
+    },
+    {
+      "id": "sb-yellow-security-control-deck-guide-recovery-and-removal-strategy",
+      "label": "Amarillo de recuperación"
+    },
+    {
+      "id": "ma-1009",
+      "label": "WarGreymon Rojo (Omnimon)"
+    },
+    {
+      "id": "sb-green-ceresmon-deck-guide-digisorption-and-board-control",
+      "label": "Verde de Digisorción (Ceresmon)"
+    }
+  ]
 }
