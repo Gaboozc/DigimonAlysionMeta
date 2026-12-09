@@ -2356,6 +2356,111 @@
         "El Digi-Huevo Argomon da 1 de memoria cada vez que el Digimon se reactiva en tu fase de reactivación: suspenderlo para Digisorción no lo desperdicia.",
         "Remate y control: Ceresmon cambia la Digisorción para suspender a un Digimon rival, MegaGargomon bloquea a un rival un turno y Chaosmon cierra. Hidden Potential Discovered! (restringida a 1) reduce 5 una digievolución; Flower Cannon suspende rivales."
       ]
+    },
+    {
+      "id": "am-d-brigade-reboot",
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "name": "D-Brigade Reboot",
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "archetype": "Swarm / Reboot",
+      "cards": [
+        {
+          "qty": 3,
+          "id": "BT4-005",
+          "name": "Missimon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-005",
+          "name": "Kapurimon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-059",
+          "name": "Commandramon"
+        },
+        {
+          "qty": 4,
+          "id": "BT4-063",
+          "name": "Commandramon"
+        },
+        {
+          "qty": 4,
+          "id": "ST5-05",
+          "name": "Commandramon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-055",
+          "name": "ToyAgumon"
+        },
+        {
+          "qty": 4,
+          "id": "BT4-067",
+          "name": "Sealsdramon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-057",
+          "name": "Greymon"
+        },
+        {
+          "qty": 2,
+          "id": "BT4-068",
+          "name": "Baboongamon"
+        },
+        {
+          "qty": 4,
+          "id": "BT4-071",
+          "name": "Tankdramon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-063",
+          "name": "MetalGreymon"
+        },
+        {
+          "qty": 4,
+          "id": "BT4-074",
+          "name": "Darkdramon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-065",
+          "name": "WarGreymon"
+        },
+        {
+          "qty": 4,
+          "id": "BT4-096",
+          "name": "Izzy Izumi"
+        },
+        {
+          "qty": 2,
+          "id": "ST5-16",
+          "name": "Dark Side Attack"
+        },
+        {
+          "qty": 1,
+          "id": "BT4-110",
+          "name": "Dark Roar"
+        },
+        {
+          "qty": 3,
+          "id": "BT3-105",
+          "name": "Breath of the Gods"
+        }
+      ],
+      "notes": [
+        "Lista teórica montada con el texto de las cartas a partir del D-Brigade de simbozz.gg: ninguna fuente publica todavía un D-Brigade con Reboot. Úsala como punto de partida y pruébala.",
+        "Se queda el núcleo D-Brigade: los 12 Commandramon, Sealsdramon, Tankdramon, Darkdramon, Missimon, Izzy Izumi ×4 y Dark Side Attack. Salen los rellenos que no son D-Brigade (Hagurumon, Jazamon, Agumon, Numemon, Andromon) para meter las piezas de Reboot.",
+        "Dos planes en el mismo mazo. Enjambre: Commandramon BT4-063 saca otro Commandramon al ser eliminado y Tankdramon repone uno cada vez que cae un D-Brigade, como en la lista normal.",
+        "Remate con Reboot: Kapurimon → ToyAgumon (BT2-055, heredado: Reboot) → Greymon (BT2-057, con Reboot gana Jamming) → MetalGreymon (BT2-063, con Reboot gana Security A. +1) → Darkdramon. Tu Darkdramon ataca con un chequeo extra y se desgira en el turno rival para defender, en vez de quedarse expuesto tras el golpe.",
+        "Missimon da +1000 DP en tu turno si el Digimon de arriba es D-Brigade (Sealsdramon, Tankdramon, Darkdramon); Kapurimon (BT2-005) +1000 si la pila tiene Reboot. WarGreymon (BT2-065) trae Blocker y Reboot propios como segundo cierre.",
+        "Breath of the Gods ×3 da Reboot a cualquier Digimon (también a un Darkdramon sin ToyAgumon debajo) y lo protege del -DP y de volver a la mano o al mazo. Removal: Dark Side Attack, Dark Roar (más alcance cuantos más D-Brigade tengas) y Baboongamon con Digi-Burst."
+      ]
     }
   ],
   "matchups": {
