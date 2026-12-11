@@ -3000,6 +3000,121 @@
         "Sin Stingmon/Dinobeemon no puedes usar el DNA verde ni Imperialdramon verde; a cambio el mazo es mono-azul y más consistente con los Tamers.",
         "Los promos (P-011, P-012) se compran en la Tienda con monedas."
       ]
+    },
+    {
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "id": "am-fortaleza-millenniummon",
+      "name": "Fortaleza Negra (Millenniummon)",
+      "archetype": "Control / Muro",
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BT2-005",
+          "name": "Kapurimon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-055",
+          "name": "ToyAgumon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-054",
+          "name": "Gotsumon"
+        },
+        {
+          "qty": 3,
+          "id": "BT3-061",
+          "name": "Chuumon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-057",
+          "name": "Greymon"
+        },
+        {
+          "qty": 3,
+          "id": "BT4-067",
+          "name": "Sealsdramon"
+        },
+        {
+          "qty": 2,
+          "id": "BT4-068",
+          "name": "Baboongamon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-063",
+          "name": "MetalGreymon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-071",
+          "name": "MetalMamemon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-061",
+          "name": "Andromon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-065",
+          "name": "WarGreymon"
+        },
+        {
+          "qty": 3,
+          "id": "BT3-075",
+          "name": "Craniamon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-066",
+          "name": "Machinedramon"
+        },
+        {
+          "qty": 3,
+          "id": "BT2-083",
+          "name": "Millenniummon"
+        },
+        {
+          "qty": 3,
+          "id": "BT2-089",
+          "name": "Tai Kamiya"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-095",
+          "name": "Joe Kido"
+        },
+        {
+          "qty": 3,
+          "id": "BT3-105",
+          "name": "Breath of the Gods"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-107",
+          "name": "Looking Back on the Good Times"
+        }
+      ],
+      "notes": [
+        "Mazo diseñado sin mirar el meta: elegido carta a carta por sus efectos, heredados, Tamers y Options. No existe un mazo imbatible, pero este busca que el rival no tenga por dónde romperlo. Pruébalo y ajústalo.",
+        "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
+        "Idea: un muro de Blockers que se levantan en el turno rival (Reboot) y que no se pueden borrar con efectos, y un remate que no se puede quitar de en medio de forma definitiva: Millenniummon.",
+        "La pieza central es Craniamon: mientras esté en juego, ninguno de tus Digimon con Blocker puede ser borrado por efectos del rival. WarGreymon BT2-065 es Blocker con Reboot: bloquea, se levanta en el turno rival y vuelve a bloquear. Machinedramon, Andromon, Sealsdramon y Gotsumon también son Blockers.",
+        "Pila de Reboot: Kapurimon → ToyAgumon (heredado: Reboot) → Greymon BT2-057 (con Reboot gana Jamming) → MetalGreymon BT2-063 (Reboot; heredado: con Reboot, Security A. +1) → WarGreymon. Cualquier Digimon encima de esa pila ataca con un chequeo extra y sigue defendiendo en el turno rival.",
+        "Remate: Millenniummon (nivel 7, digievoluciona desde un nivel 6 negro) manda un Digimon rival al fondo del mazo al digievolucionar, y si lo borran con fuentes debajo vuelve a salir gratis del cementerio. Si aun así termina en el cementerio, MetalMamemon lo devuelve a tu mano al digievolucionar (Millenniummon tiene el rasgo Virus).",
+        "Disrupción: Chuumon impide al rival ganar memoria salvo con Tamers (corta Hammer Spark, Blinding Ray, Gravity Crush, Digimon que ganan memoria al atacar, UlforceVeedramon, Lilithmon...). Machinedramon (al jugarlo desde la mano) y Baboongamon hacen De-Digivolve, y Looking Back on the Good Times deshace y borra lo que se quede en coste 4 o menos.",
+        "Breath of the Gods da Reboot y hace que tu Digimon no pueda perder DP ni volver a la mano o al mazo: cubre a Millenniummon o a un atacante clave contra el azul (devoluciones) y el amarillo (-DP). En seguridad, impide que el rival ataque al jugador ese turno.",
+        "Memoria: Tai Kamiya BT2-089 pone tu memoria a 3 al empezar el turno y da +1000 DP a tus negros en el turno rival; Joe Kido BT3-095 da 1 memoria al empezar tu turno si tienes un Blocker. Los dos se juegan gratis si salen en seguridad.",
+        "Puntos débiles: Piercing y ataques a Digimon suspendidos siguen haciendo daño, y las devoluciones al mazo o a la mano (no son borrar) saltan la protección de Craniamon; ahí es donde entra Breath of the Gods.",
+        "Los promos no hacen falta: todas las cartas salen de sobres."
+      ]
     }
   ],
   "matchups": {
