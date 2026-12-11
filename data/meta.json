@@ -2461,6 +2461,132 @@
         "Missimon da +1000 DP en tu turno si el Digimon de arriba es D-Brigade (Sealsdramon, Tankdramon, Darkdramon); Kapurimon (BT2-005) +1000 si la pila tiene Reboot. WarGreymon (BT2-065) trae Blocker y Reboot propios como segundo cierre.",
         "Breath of the Gods ×3 da Reboot a cualquier Digimon (también a un Darkdramon sin ToyAgumon debajo) y lo protege del -DP y de volver a la mano o al mazo. Removal: Dark Side Attack, Dark Roar (más alcance cuantos más D-Brigade tengas) y Baboongamon con Digi-Burst."
       ]
+    },
+    {
+      "id": "am-dedigivolve-azul-negro",
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "name": "De-Digivolve Azul/Negro",
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "archetype": "Control / De-Digivolve",
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BT4-002",
+          "name": "Bukamon"
+        },
+        {
+          "qty": 1,
+          "id": "BT1-003",
+          "name": "Upamon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-023",
+          "name": "Gomamon"
+        },
+        {
+          "qty": 4,
+          "id": "SD02-02",
+          "name": "Renamon"
+        },
+        {
+          "qty": 2,
+          "id": "P-003",
+          "name": "Gabumon"
+        },
+        {
+          "qty": 2,
+          "id": "P-004",
+          "name": "Gomamon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-025",
+          "name": "Ikkakumon"
+        },
+        {
+          "qty": 3,
+          "id": "BT3-023",
+          "name": "Angemon"
+        },
+        {
+          "qty": 3,
+          "id": "BD2-003",
+          "name": "Tenkomon"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-041",
+          "name": "Zudomon"
+        },
+        {
+          "qty": 3,
+          "id": "BT4-028",
+          "name": "Piranimon"
+        },
+        {
+          "qty": 3,
+          "id": "SD02-04",
+          "name": "Sekkamon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-031",
+          "name": "Vikemon"
+        },
+        {
+          "qty": 2,
+          "id": "BT4-034",
+          "name": "Regalecusmon"
+        },
+        {
+          "qty": 3,
+          "id": "BT4-096",
+          "name": "Izzy Izumi"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-085",
+          "name": "Joe Kido"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-105",
+          "name": "Spider Shooter"
+        },
+        {
+          "qty": 2,
+          "id": "ST5-15",
+          "name": "Laser Eye"
+        },
+        {
+          "qty": 1,
+          "id": "BT2-106",
+          "name": "Infinity Cannon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-100",
+          "name": "Death Parade Blaster"
+        },
+        {
+          "qty": 2,
+          "id": "BT4-101",
+          "name": "I'll Drag You Into the Depths!"
+        }
+      ],
+      "notes": [
+        "Lista teórica montada con el texto de las cartas: ninguna fuente publica todavía un mazo de De-Digivolve. Úsala como punto de partida y pruébala.",
+        "La idea: dejar a los Digimon rivales sin fuentes. El De-Digivolve negro (Spider Shooter, Laser Eye, Infinity Cannon) quita cartas de arriba de la pila, pero se detiene en el nivel 3: el Digi-Huevo de abajo se queda. Las cartas azules quitan justo la de abajo (Renamon, Angemon, Tenkomon, Sekkamon, Death Parade Blaster). Juntas dejan al rival en un nivel 3 pelado.",
+        "Contra un Digimon sin fuentes, el azul castiga: Vikemon gana +1000 DP y Security A. +1, Ikkakumon no puede ser bloqueado por ellos, I'll Drag You Into the Depths! los borra al atacarlos, Gomamon BT2-023 cuesta 1 menos por cada uno y Upamon roba al atacar.",
+        "Pila azul: Bukamon (heredado: quita la de abajo a un nivel 4 o menos) → Gomamon / Renamon → Ikkakumon BT2-025 (heredado: quita la de arriba al atacar) → Sekkamon / Piranimon / Zudomon → Vikemon. Regalecusmon roba y da memoria cada vez que quita una fuente.",
+        "Memoria: Joe Kido (BT2-085, azul) te da 1 de memoria cuando se descarta una fuente rival, y Gomamon P-004 lo mismo como heredado. Izzy Izumi (BT4-096) es negro a propósito: sube tu memoria a 3 y, al ser negro, cumple el requisito de color de las Options negras.",
+        "Ojo con el color: las Options negras necesitan una carta negra en juego, y en este mazo solo lo son los 3 Izzy. Si te resulta poco fiable, cámbialas por más Options azules (Arctic Blizzard quita la fuente que elijas).",
+        "Los promos (P-003, P-004) se compran en la Tienda con monedas."
+      ]
     }
   ],
   "matchups": {

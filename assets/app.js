@@ -776,7 +776,7 @@
     ["bounce", /return[^.]*?opponent[^.]*?to (?:its|their) owner'?s?'? hand/i],
     ["bottom", /bottom of (?:its|their) owner'?s?'? deck/i],
     ["suspend", /suspend[^.]*opponent'?s?'? digimon|opponent'?s?'? digimon[^.]*\bsuspend/i],
-    ["strip", /trash[^.]*digivolution cards/i],
+    ["strip", /trash[^.]*digivolution cards?\b[^.]*opponent|digivolution cards? of [^.]*opponent[^.]*\btrash it/i],
     ["draw", /\bdraw \d|add [^.]*to (?:your|the) hand/i],
     ["memory", /gain \d+ memory|\+\d+ memory/i],
     ["recovery", /top of your security|to your security stack|recovery \+/i],
@@ -1008,7 +1008,7 @@
       if (r.c.colors.includes("White")) { multi.push(r); continue; }
       if (!have) gaps.push({ r, need: froms.map((m) => `${COLOR_ES[m[1]] || m[1]} Lv.${m[2]}`).join(" o ") });
     }
-    const lv3noEgg = main.filter((x) => x.c.type === "Digimon" && x.c.level === 3 && !(x.c.digivolve || []).some((d) => { const m = d.from.match(/^(\w+) Lv\.2/); return m && cnt(m[1], 2); }));
+    const lv3noEgg = main.filter((x) => x.c.type === "Digimon" && x.c.level === 3 && (x.c.digivolve || []).length && !x.c.digivolve.some((d) => { const m = d.from.match(/^(\w+) Lv\.2/); return m && cnt(m[1], 2); }));
 
     // Referencias a nombres y rasgos dentro del mazo.
     const refs = [];
