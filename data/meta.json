@@ -2463,14 +2463,129 @@
       ]
     },
     {
-      "id": "am-dedigivolve-azul-negro",
       "source": "Deck personalizado · AlysionMeta",
       "url": null,
-      "name": "De-Digivolve Azul/Negro",
       "author": "Armado en esta web, sin probar en ranked",
       "official": false,
       "proposal": true,
+      "id": "am-dedigivolve-negro",
+      "name": "De-Digivolve Negro",
       "archetype": "Control / De-Digivolve",
+      "cards": [
+        {
+          "qty": 4,
+          "id": "ST5-01",
+          "name": "Kapurimon"
+        },
+        {
+          "qty": 4,
+          "id": "ST5-03",
+          "name": "Agumon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-054",
+          "name": "Gotsumon"
+        },
+        {
+          "qty": 4,
+          "id": "ST5-05",
+          "name": "Commandramon"
+        },
+        {
+          "qty": 4,
+          "id": "BT4-068",
+          "name": "Baboongamon"
+        },
+        {
+          "qty": 3,
+          "id": "BT4-067",
+          "name": "Sealsdramon"
+        },
+        {
+          "qty": 3,
+          "id": "ST5-08",
+          "name": "DarkTyrannomon"
+        },
+        {
+          "qty": 4,
+          "id": "P-015",
+          "name": "Infermon"
+        },
+        {
+          "qty": 3,
+          "id": "BT2-061",
+          "name": "Andromon"
+        },
+        {
+          "qty": 2,
+          "id": "ST5-09",
+          "name": "MetalGreymon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-066",
+          "name": "Machinedramon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-075",
+          "name": "Craniamon"
+        },
+        {
+          "qty": 1,
+          "id": "BT2-065",
+          "name": "WarGreymon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-095",
+          "name": "Joe Kido"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-089",
+          "name": "Tai Kamiya"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-105",
+          "name": "Spider Shooter"
+        },
+        {
+          "qty": 2,
+          "id": "ST5-15",
+          "name": "Laser Eye"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-106",
+          "name": "Infinity Cannon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-107",
+          "name": "Looking Back on the Good Times"
+        }
+      ],
+      "notes": [
+        "Lista teórica montada con el texto de las cartas: ninguna fuente publica todavía un mazo de De-Digivolve. Úsala como punto de partida y pruébala.",
+        "De-Digivolve quita cartas empezando por la de arriba, la de nivel más alto: un WarGreymon con De-Digivolve 1 se queda en la carta que tenía debajo (su nivel 5). Nunca pasa del nivel 3. Así deshaces las digievoluciones del rival y le haces perder la memoria que invirtió.",
+        "Fuentes de De-Digivolve: Machinedramon (al jugarlo, De-Digivolve 2 a dos Digimon), Infermon P-015 (al jugarlo, De-Digivolve 1), Baboongamon (Digi-Burst: De-Digivolve 1 a un Digimon de coste 7 o menos) y las Options Spider Shooter, Laser Eye (a dos Digimon), Infinity Cannon (De-Digivolve 4) y Looking Back on the Good Times.",
+        "Remate: con el rival reducido a niveles bajos, Looking Back on the Good Times lo borra si se queda en coste 4 o menos, y tus Digimon grandes ganan los combates. Ojo: Machinedramon e Infermon P-015 solo hacen De-Digivolve si los juegas desde la mano (On Play), no al digievolucionar.",
+        "Mientras tanto aguantas con Blockers (Agumon, Gotsumon, Sealsdramon, DarkTyrannomon, Andromon, Craniamon); Kapurimon ST5-01 les da +1000 DP con Blocker. Joe Kido (BT3-095) da memoria si tienes un Blocker y Tai Kamiya (BT2-089) sube tu memoria a 3 para pagar a Machinedramon.",
+        "Los promos (P-015) se compran en la Tienda con monedas."
+      ]
+    },
+    {
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "id": "am-quitar-fuentes-azul",
+      "name": "Quitar fuentes Azul",
+      "archetype": "Control / Fuentes",
       "cards": [
         {
           "qty": 4,
@@ -2484,11 +2599,6 @@
         },
         {
           "qty": 4,
-          "id": "BT2-023",
-          "name": "Gomamon"
-        },
-        {
-          "qty": 4,
           "id": "SD02-02",
           "name": "Renamon"
         },
@@ -2498,17 +2608,17 @@
           "name": "Gabumon"
         },
         {
+          "qty": 4,
+          "id": "BT2-023",
+          "name": "Gomamon"
+        },
+        {
           "qty": 2,
           "id": "P-004",
           "name": "Gomamon"
         },
         {
           "qty": 4,
-          "id": "BT2-025",
-          "name": "Ikkakumon"
-        },
-        {
-          "qty": 3,
           "id": "BT3-023",
           "name": "Angemon"
         },
@@ -2519,18 +2629,28 @@
         },
         {
           "qty": 2,
-          "id": "BT1-041",
-          "name": "Zudomon"
+          "id": "BT2-025",
+          "name": "Ikkakumon"
         },
         {
-          "qty": 3,
-          "id": "BT4-028",
-          "name": "Piranimon"
+          "qty": 2,
+          "id": "BT1-034",
+          "name": "Ikkakumon"
         },
         {
-          "qty": 3,
+          "qty": 4,
           "id": "SD02-04",
           "name": "Sekkamon"
+        },
+        {
+          "qty": 3,
+          "id": "BT3-026",
+          "name": "MagnaAngemon"
+        },
+        {
+          "qty": 2,
+          "id": "BT4-028",
+          "name": "Piranimon"
         },
         {
           "qty": 4,
@@ -2543,34 +2663,24 @@
           "name": "Regalecusmon"
         },
         {
-          "qty": 3,
-          "id": "BT4-096",
-          "name": "Izzy Izumi"
-        },
-        {
           "qty": 2,
           "id": "BT2-085",
           "name": "Joe Kido"
         },
         {
           "qty": 2,
-          "id": "BT2-105",
-          "name": "Spider Shooter"
+          "id": "ST2-12",
+          "name": "Matt Ishida"
         },
         {
-          "qty": 2,
-          "id": "ST5-15",
-          "name": "Laser Eye"
-        },
-        {
-          "qty": 1,
-          "id": "BT2-106",
-          "name": "Infinity Cannon"
-        },
-        {
-          "qty": 2,
+          "qty": 3,
           "id": "BT3-100",
           "name": "Death Parade Blaster"
+        },
+        {
+          "qty": 3,
+          "id": "BT2-094",
+          "name": "Arctic Blizzard"
         },
         {
           "qty": 2,
@@ -2579,12 +2689,11 @@
         }
       ],
       "notes": [
-        "Lista teórica montada con el texto de las cartas: ninguna fuente publica todavía un mazo de De-Digivolve. Úsala como punto de partida y pruébala.",
-        "La idea: dejar a los Digimon rivales sin fuentes. El De-Digivolve negro (Spider Shooter, Laser Eye, Infinity Cannon) quita cartas de arriba de la pila, pero se detiene en el nivel 3: el Digi-Huevo de abajo se queda. Las cartas azules quitan justo la de abajo (Renamon, Angemon, Tenkomon, Sekkamon, Death Parade Blaster). Juntas dejan al rival en un nivel 3 pelado.",
-        "Contra un Digimon sin fuentes, el azul castiga: Vikemon gana +1000 DP y Security A. +1, Ikkakumon no puede ser bloqueado por ellos, I'll Drag You Into the Depths! los borra al atacarlos, Gomamon BT2-023 cuesta 1 menos por cada uno y Upamon roba al atacar.",
-        "Pila azul: Bukamon (heredado: quita la de abajo a un nivel 4 o menos) → Gomamon / Renamon → Ikkakumon BT2-025 (heredado: quita la de arriba al atacar) → Sekkamon / Piranimon / Zudomon → Vikemon. Regalecusmon roba y da memoria cada vez que quita una fuente.",
-        "Memoria: Joe Kido (BT2-085, azul) te da 1 de memoria cuando se descarta una fuente rival, y Gomamon P-004 lo mismo como heredado. Izzy Izumi (BT4-096) es negro a propósito: sube tu memoria a 3 y, al ser negro, cumple el requisito de color de las Options negras.",
-        "Ojo con el color: las Options negras necesitan una carta negra en juego, y en este mazo solo lo son los 3 Izzy. Si te resulta poco fiable, cámbialas por más Options azules (Arctic Blizzard quita la fuente que elijas).",
+        "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala.",
+        "A diferencia del De-Digivolve negro, el azul no toca la carta de arriba: descarta cartas de digievolución que están debajo (la de abajo del todo o la inmediatamente debajo). El Digimon rival se queda con su nivel y su DP, pero va perdiendo los efectos heredados y, al final, se queda sin fuentes.",
+        "Quitan fuentes: Renamon y Gabumon P-003 al jugarlos; Bukamon, Angemon, Tenkomon, Ikkakumon BT2-025, MagnaAngemon y Piranimon como heredado al atacar; Sekkamon (2 al digievolucionar), Regalecusmon (al atacar, y además robas y ganas memoria), Death Parade Blaster (hasta 2 a todos los Digimon rivales) y Arctic Blizzard (la que elijas).",
+        "Contra un Digimon sin fuentes: Vikemon gana +1000 DP y Security A. +1, Ikkakumon BT1-034 no puede ser bloqueado por ellos, I'll Drag You Into the Depths! los borra al atacarlos, Gomamon BT2-023 cuesta 1 menos por cada uno y Upamon roba al atacar.",
+        "Memoria: Joe Kido (BT2-085) y el heredado de Gomamon P-004 dan 1 cada vez que se descarta una fuente rival; Matt Ishida (ST2-12) da 1 al empezar tu turno si el rival tiene un Digimon sin fuentes.",
         "Los promos (P-003, P-004) se compran en la Tienda con monedas."
       ]
     }
