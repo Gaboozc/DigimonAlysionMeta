@@ -2142,9 +2142,14 @@
           "name": "Gabumon"
         },
         {
-          "qty": 4,
-          "id": "ST6-03",
+          "qty": 2,
+          "id": "BT4-076",
           "name": "Gabumon"
+        },
+        {
+          "qty": 2,
+          "id": "BT4-079",
+          "name": "Labramon"
         },
         {
           "qty": 4,
@@ -2158,8 +2163,8 @@
         },
         {
           "qty": 4,
-          "id": "ST6-06",
-          "name": "Garurumon"
+          "id": "BT3-081",
+          "name": "Devidramon"
         },
         {
           "qty": 2,
@@ -2173,8 +2178,8 @@
         },
         {
           "qty": 3,
-          "id": "ST6-11",
-          "name": "WereGarurumon"
+          "id": "BT2-076",
+          "name": "Pumpkinmon"
         },
         {
           "qty": 3,
@@ -2187,23 +2192,13 @@
           "name": "MetalGarurumon"
         },
         {
-          "qty": 2,
+          "qty": 4,
           "id": "P-027",
           "name": "MetalGarurumon"
         },
         {
-          "qty": 2,
-          "id": "ST6-13",
-          "name": "CresGarurumon"
-        },
-        {
-          "qty": 2,
+          "qty": 4,
           "id": "BT2-090",
-          "name": "Matt Ishida"
-        },
-        {
-          "qty": 2,
-          "id": "ST6-14",
           "name": "Matt Ishida"
         },
         {
@@ -2213,8 +2208,8 @@
         },
         {
           "qty": 2,
-          "id": "ST6-15",
-          "name": "Death Claw"
+          "id": "BT2-107",
+          "name": "Darkness Claw"
         },
         {
           "qty": 2,
@@ -2224,11 +2219,12 @@
       ],
       "notes": [
         "Lista teórica montada con el texto de las cartas, basada en la idea del WarGreymon rojo (Omnimon): la otra mitad de Omnimon es MetalGarurumon, y su línea es morada. Úsala como punto de partida y pruébala.",
+        "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
         "Omnimon no entra: digievoluciona desde un Digimon rojo de nivel 6. Este mazo cambia el remate por un doble ataque con MetalGarurumon, igual que WarGreymon busca atacar dos veces.",
         "Pila ideal: Gabumon → Garurumon (BT2-073) → WereGarurumon (BT2-078) → MetalGarurumon (BT2-081). Al atacar, MetalGarurumon saca gratis un Digimon morado de nivel 3 del cementerio (por ejemplo Tapirmon).",
         "Combo: el heredado de WereGarurumon (una vez por turno, al atacar) te deja borrar a uno de tus otros Digimon para reactivar al atacante. Borra a ese Tapirmon: robas 1 (su On Deletion), el heredado de Garurumon BT2-073 te da 1 de memoria y MetalGarurumon vuelve a atacar.",
-        "Para llenar el cementerio: Gabumon ST6-03 y Garurumon ST6-06 roban y descartan al atacar, y Yaamon gana +1000 DP con 5 cartas en el cementerio. Night Raid vuelve a sacar un nivel 3; CresGarurumon (Digi-Burst) y MetalGarurumon P-027 (usa una Option morada gratis) dan alternativas.",
-        "Removal: Myotismon (BD2-007) borra un nivel 3 al digievolucionar, Devimon BT4-081 con Digi-Burst, Death Claw y Hell's Gate contra niveles 6 o más. Matt Ishida BT2-090 sube tu memoria a 3 y Matt ST6-14 te da memoria cuando borras a tus propios Digimon.",
+        "Para llenar el cementerio y sacar valor del combo: Labramon roba y descarta, Gabumon BT2-069 y Pumpkinmon roban al ser borrados, Devidramon da 1 de memoria al ser borrado. Yaamon gana +1000 DP con 5 cartas en el cementerio. Night Raid vuelve a sacar un nivel 3 y MetalGarurumon P-027 (Digi-Burst) usa gratis una Option morada.",
+        "Removal: Myotismon (BD2-007) borra un nivel 3 al digievolucionar, Devimon BT4-081 con Digi-Burst y Hell's Gate contra niveles 6 o más. Matt Ishida BT2-090 sube tu memoria a 3 y recupera una carta morada del cementerio.",
         "Los promos (P-027) se compran en la Tienda con monedas."
       ]
     },
@@ -2389,11 +2385,6 @@
         },
         {
           "qty": 4,
-          "id": "ST5-05",
-          "name": "Commandramon"
-        },
-        {
-          "qty": 4,
           "id": "BT2-055",
           "name": "ToyAgumon"
         },
@@ -2408,7 +2399,7 @@
           "name": "Greymon"
         },
         {
-          "qty": 2,
+          "qty": 4,
           "id": "BT4-068",
           "name": "Baboongamon"
         },
@@ -2428,7 +2419,7 @@
           "name": "Darkdramon"
         },
         {
-          "qty": 2,
+          "qty": 3,
           "id": "BT2-065",
           "name": "WarGreymon"
         },
@@ -2438,28 +2429,24 @@
           "name": "Izzy Izumi"
         },
         {
-          "qty": 2,
-          "id": "ST5-16",
-          "name": "Dark Side Attack"
-        },
-        {
-          "qty": 1,
+          "qty": 3,
           "id": "BT4-110",
           "name": "Dark Roar"
         },
         {
-          "qty": 3,
+          "qty": 4,
           "id": "BT3-105",
           "name": "Breath of the Gods"
         }
       ],
       "notes": [
         "Lista teórica montada con el texto de las cartas a partir del D-Brigade de simbozz.gg: ninguna fuente publica todavía un D-Brigade con Reboot. Úsala como punto de partida y pruébala.",
-        "Se queda el núcleo D-Brigade: los 12 Commandramon, Sealsdramon, Tankdramon, Darkdramon, Missimon, Izzy Izumi ×4 y Dark Side Attack. Salen los rellenos que no son D-Brigade (Hagurumon, Jazamon, Agumon, Numemon, Andromon) para meter las piezas de Reboot.",
+        "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
+        "Se queda el núcleo D-Brigade: 8 Commandramon (BT3-059 y BT4-063), Sealsdramon, Tankdramon, Darkdramon, Missimon e Izzy Izumi ×4. Salen los rellenos que no son D-Brigade para meter las piezas de Reboot.",
         "Dos planes en el mismo mazo. Enjambre: Commandramon BT4-063 saca otro Commandramon al ser eliminado y Tankdramon repone uno cada vez que cae un D-Brigade, como en la lista normal.",
         "Remate con Reboot: Kapurimon → ToyAgumon (BT2-055, heredado: Reboot) → Greymon (BT2-057, con Reboot gana Jamming) → MetalGreymon (BT2-063, con Reboot gana Security A. +1) → Darkdramon. Tu Darkdramon ataca con un chequeo extra y se desgira en el turno rival para defender, en vez de quedarse expuesto tras el golpe.",
         "Missimon da +1000 DP en tu turno si el Digimon de arriba es D-Brigade (Sealsdramon, Tankdramon, Darkdramon); Kapurimon (BT2-005) +1000 si la pila tiene Reboot. WarGreymon (BT2-065) trae Blocker y Reboot propios como segundo cierre.",
-        "Breath of the Gods ×3 da Reboot a cualquier Digimon (también a un Darkdramon sin ToyAgumon debajo) y lo protege del -DP y de volver a la mano o al mazo. Removal: Dark Side Attack, Dark Roar (más alcance cuantos más D-Brigade tengas) y Baboongamon con Digi-Burst."
+        "Breath of the Gods ×4 da Reboot a cualquier Digimon (también a un Darkdramon sin ToyAgumon debajo) y lo protege del -DP y de volver a la mano o al mazo. Removal: Dark Roar ×3 (más alcance cuantos más D-Brigade tengas) y Baboongamon ×4 con Digi-Burst."
       ]
     },
     {
@@ -2474,13 +2461,13 @@
       "cards": [
         {
           "qty": 4,
-          "id": "ST5-01",
+          "id": "BT2-005",
           "name": "Kapurimon"
         },
         {
           "qty": 4,
-          "id": "ST5-03",
-          "name": "Agumon"
+          "id": "BT2-055",
+          "name": "ToyAgumon"
         },
         {
           "qty": 4,
@@ -2489,8 +2476,8 @@
         },
         {
           "qty": 4,
-          "id": "ST5-05",
-          "name": "Commandramon"
+          "id": "BT4-065",
+          "name": "Gotsumon"
         },
         {
           "qty": 4,
@@ -2504,8 +2491,8 @@
         },
         {
           "qty": 3,
-          "id": "ST5-08",
-          "name": "DarkTyrannomon"
+          "id": "BT2-058",
+          "name": "Guardromon"
         },
         {
           "qty": 4,
@@ -2519,7 +2506,7 @@
         },
         {
           "qty": 2,
-          "id": "ST5-09",
+          "id": "BT2-063",
           "name": "MetalGreymon"
         },
         {
@@ -2548,14 +2535,9 @@
           "name": "Tai Kamiya"
         },
         {
-          "qty": 2,
+          "qty": 4,
           "id": "BT2-105",
           "name": "Spider Shooter"
-        },
-        {
-          "qty": 2,
-          "id": "ST5-15",
-          "name": "Laser Eye"
         },
         {
           "qty": 2,
@@ -2570,10 +2552,11 @@
       ],
       "notes": [
         "Lista teórica montada con el texto de las cartas: ninguna fuente publica todavía un mazo de De-Digivolve. Úsala como punto de partida y pruébala.",
+        "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
         "De-Digivolve quita cartas empezando por la de arriba, la de nivel más alto: un WarGreymon con De-Digivolve 1 se queda en la carta que tenía debajo (su nivel 5). Nunca pasa del nivel 3. Así deshaces las digievoluciones del rival y le haces perder la memoria que invirtió.",
-        "Fuentes de De-Digivolve: Machinedramon (al jugarlo, De-Digivolve 2 a dos Digimon), Infermon P-015 (al jugarlo, De-Digivolve 1), Baboongamon (Digi-Burst: De-Digivolve 1 a un Digimon de coste 7 o menos) y las Options Spider Shooter, Laser Eye (a dos Digimon), Infinity Cannon (De-Digivolve 4) y Looking Back on the Good Times.",
+        "Fuentes de De-Digivolve: Machinedramon (al jugarlo, De-Digivolve 2 a dos Digimon), Infermon P-015 (al jugarlo, De-Digivolve 1), Baboongamon (Digi-Burst: De-Digivolve 1 a un Digimon de coste 7 o menos) y las Options Spider Shooter ×4, Infinity Cannon (De-Digivolve 4) y Looking Back on the Good Times.",
         "Remate: con el rival reducido a niveles bajos, Looking Back on the Good Times lo borra si se queda en coste 4 o menos, y tus Digimon grandes ganan los combates. Ojo: Machinedramon e Infermon P-015 solo hacen De-Digivolve si los juegas desde la mano (On Play), no al digievolucionar.",
-        "Mientras tanto aguantas con Blockers (Agumon, Gotsumon, Sealsdramon, DarkTyrannomon, Andromon, Craniamon); Kapurimon ST5-01 les da +1000 DP con Blocker. Joe Kido (BT3-095) da memoria si tienes un Blocker y Tai Kamiya (BT2-089) sube tu memoria a 3 para pagar a Machinedramon.",
+        "Mientras tanto aguantas con Blockers (Gotsumon, Sealsdramon, Guardromon, Andromon, Machinedramon, Craniamon, WarGreymon). ToyAgumon → MetalGreymon BT2-063 aporta Reboot para defender también. Joe Kido (BT3-095) da memoria si tienes un Blocker y Tai Kamiya (BT2-089) sube tu memoria a 3 para pagar a Machinedramon.",
         "Los promos (P-015) se compran en la Tienda con monedas."
       ]
     },
@@ -2599,13 +2582,13 @@
         },
         {
           "qty": 4,
-          "id": "SD02-02",
-          "name": "Renamon"
+          "id": "P-003",
+          "name": "Gabumon"
         },
         {
           "qty": 2,
-          "id": "P-003",
-          "name": "Gabumon"
+          "id": "BT3-020",
+          "name": "Patamon"
         },
         {
           "qty": 4,
@@ -2639,7 +2622,7 @@
         },
         {
           "qty": 4,
-          "id": "SD02-04",
+          "id": "BD2-004",
           "name": "Sekkamon"
         },
         {
@@ -2669,7 +2652,7 @@
         },
         {
           "qty": 2,
-          "id": "ST2-12",
+          "id": "BT1-086",
           "name": "Matt Ishida"
         },
         {
@@ -2690,10 +2673,11 @@
       ],
       "notes": [
         "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala.",
+        "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
         "A diferencia del De-Digivolve negro, el azul no toca la carta de arriba: descarta cartas de digievolución que están debajo (la de abajo del todo o la inmediatamente debajo). El Digimon rival se queda con su nivel y su DP, pero va perdiendo los efectos heredados y, al final, se queda sin fuentes.",
-        "Quitan fuentes: Renamon y Gabumon P-003 al jugarlos; Bukamon, Angemon, Tenkomon, Ikkakumon BT2-025, MagnaAngemon y Piranimon como heredado al atacar; Sekkamon (2 al digievolucionar), Regalecusmon (al atacar, y además robas y ganas memoria), Death Parade Blaster (hasta 2 a todos los Digimon rivales) y Arctic Blizzard (la que elijas).",
-        "Contra un Digimon sin fuentes: Vikemon gana +1000 DP y Security A. +1, Ikkakumon BT1-034 no puede ser bloqueado por ellos, I'll Drag You Into the Depths! los borra al atacarlos, Gomamon BT2-023 cuesta 1 menos por cada uno y Upamon roba al atacar.",
-        "Memoria: Joe Kido (BT2-085) y el heredado de Gomamon P-004 dan 1 cada vez que se descarta una fuente rival; Matt Ishida (ST2-12) da 1 al empezar tu turno si el rival tiene un Digimon sin fuentes.",
+        "Quitan fuentes: Gabumon P-003 al jugarlo; Bukamon, Angemon, Tenkomon, Ikkakumon BT2-025, MagnaAngemon y Piranimon como heredado al atacar; Matt Ishida BT1-086 (al jugar un Digimon azul), Regalecusmon (al atacar, y además robas y ganas memoria), Death Parade Blaster (hasta 2 a todos los Digimon rivales) y Arctic Blizzard (la que elijas).",
+        "Contra un Digimon sin fuentes: Vikemon gana +1000 DP y Security A. +1, Ikkakumon BT1-034 no puede ser bloqueado por ellos, Sekkamon BD2-004 se reactiva al atacar si el rival no tiene Digimon con fuentes, I'll Drag You Into the Depths! los borra al atacarlos, Gomamon BT2-023 cuesta 1 menos por cada uno y Upamon roba al atacar.",
+        "Memoria: Joe Kido (BT2-085) y el heredado de Gomamon P-004 dan 1 cada vez que se descarta una fuente rival; Matt Ishida (BT1-086) pone tu memoria a 3 al empezar el turno.",
         "Los promos (P-003, P-004) se compran en la Tienda con monedas."
       ]
     },
@@ -2719,23 +2703,18 @@
         },
         {
           "qty": 4,
-          "id": "ST8-04",
-          "name": "Veemon"
-        },
-        {
-          "qty": 4,
           "id": "BT3-021",
           "name": "Veemon"
         },
         {
-          "qty": 2,
+          "qty": 4,
           "id": "BT2-021",
           "name": "Veemon"
         },
         {
           "qty": 2,
-          "id": "ST8-03",
-          "name": "Dracomon"
+          "id": "BT1-029",
+          "name": "Gabumon"
         },
         {
           "qty": 4,
@@ -2743,12 +2722,12 @@
           "name": "Veedramon"
         },
         {
-          "qty": 3,
+          "qty": 4,
           "id": "BT1-115",
           "name": "Veedramon"
         },
         {
-          "qty": 3,
+          "qty": 4,
           "id": "P-011",
           "name": "Veedramon Zero"
         },
@@ -2758,18 +2737,13 @@
           "name": "AeroVeedramon"
         },
         {
-          "qty": 3,
-          "id": "ST8-08",
-          "name": "AeroVeedramon"
+          "qty": 2,
+          "id": "BT1-041",
+          "name": "Zudomon"
         },
         {
           "qty": 4,
           "id": "BT2-032",
-          "name": "UlforceVeedramon"
-        },
-        {
-          "qty": 4,
-          "id": "ST8-10",
           "name": "UlforceVeedramon"
         },
         {
@@ -2783,24 +2757,35 @@
           "name": "Tai Kamiya (V-Tamer)"
         },
         {
-          "qty": 2,
+          "qty": 3,
           "id": "BT3-093",
           "name": "Davis Motomiya"
         },
         {
+          "qty": 2,
+          "id": "BT2-096",
+          "name": "The Ray of Victory"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-096",
+          "name": "Mad Dog Fire"
+        },
+        {
           "qty": 3,
-          "id": "ST8-11",
-          "name": "Victory Sword"
+          "id": "BT1-097",
+          "name": "Boring Storm"
         }
       ],
       "notes": [
         "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala.",
-        "Plan: Veemon → Veedramon → AeroVeedramon → UlforceVeedramon. Casi todo son Digimon con Veedramon en el nombre y Tamers azules, así que no hay opciones de relleno.",
+        "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
+        "Plan: Veemon → Veedramon → AeroVeedramon → UlforceVeedramon BT2-032. Fuera de los starters solo existe esa UlforceVeedramon, así que va a 4 y el mazo gira alrededor de sus Tamers.",
         "UlforceVeedramon BT2-032 se reactiva cada vez que suspendes un Tamer azul y gana 1 memoria la primera vez que se reactiva en tu turno. Tai Kamiya (V-Tamer) y Rina Shinomiya se suspenden con sus propios efectos: cada uno es un ataque extra.",
-        "UlforceVeedramon ST8-10 devuelve a la mano un Digimon nivel 4 o menor al digievolucionar y se reactiva atacando si tienes 8 o más cartas en la mano.",
-        "Veemon ST8-04: si el rival tiene un nivel 6 o más, digievoluciona directamente a UlforceVeedramon desde la mano por 4 de memoria.",
-        "Rina Shinomiya y Dracomon buscan piezas; Davis pone la memoria a 3 al empezar el turno. Victory Sword reactiva a un Digimon azul más.",
-        "AeroVeedramon BT2-028 da Jamming como heredado al reactivarse, y ST8-08 tiene Jamming propio: atacas a la seguridad sin perder la pila."
+        "Rina Shinomiya busca cartas con Vee en el nombre al jugarla; Davis pone la memoria a 3 al empezar el turno. The Ray of Victory devuelve un nivel 5 o menos y, con un Tamer azul, reactiva a uno de los tuyos.",
+        "AeroVeedramon BT2-028 reactiva a un Digimon azul al digievolucionar y su heredado da Jamming al reactivarse: Ulforce ataca a la seguridad sin miedo a los Digimon de seguridad.",
+        "Zudomon BT1-041 roba 2 al jugarlo y sirve de nivel 5 de reserva para subir a UlforceVeedramon. Veedramon BT1-115 se reactiva al atacar si tienes un Tamer.",
+        "Los promos (Veedramon Zero P-011, Tai Kamiya V-Tamer P-012) se compran en la Tienda con monedas."
       ]
     },
     {
@@ -2889,23 +2874,19 @@
           "name": "DNA Digivolution - Hearts United"
         },
         {
-          "qty": 2,
+          "qty": 3,
           "id": "BT3-100",
           "name": "Death Parade Blaster"
         },
         {
-          "qty": 2,
+          "qty": 3,
           "id": "BT1-112",
           "name": "Dimension Scissor"
-        },
-        {
-          "qty": 2,
-          "id": "ST2-13",
-          "name": "Hammer Spark"
         }
       ],
       "notes": [
         "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala.",
+        "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
         "Las dos ramas del DNA: Veemon → ExVeemon (azul) y Wormmon → Stingmon (verde) acaban en Paildramon o Dinobeemon, y de ahí a Imperialdramon Dragon Mode con 2 de memoria menos.",
         "Imperialdramon azul (BT3-031) tiene Jamming y al digievolucionar reactiva a todos tus Digimon con Jamming (Veemon BT3-021, Paildramon, Dinobeemon): turno de varios ataques.",
         "Imperialdramon verde (BT3-111) tiene Piercing y se reactiva una vez por turno cuando gana una batalla; Dimension Scissor le da ese efecto a otro Digimon.",
@@ -2941,13 +2922,13 @@
         },
         {
           "qty": 4,
-          "id": "ST8-04",
+          "id": "BT2-021",
           "name": "Veemon"
         },
         {
           "qty": 2,
-          "id": "BT2-021",
-          "name": "Veemon"
+          "id": "BT1-029",
+          "name": "Gabumon"
         },
         {
           "qty": 4,
@@ -2965,18 +2946,18 @@
           "name": "Veedramon"
         },
         {
+          "qty": 2,
+          "id": "P-011",
+          "name": "Veedramon Zero"
+        },
+        {
           "qty": 4,
           "id": "BT3-027",
           "name": "Paildramon"
         },
         {
-          "qty": 3,
+          "qty": 4,
           "id": "BT2-028",
-          "name": "AeroVeedramon"
-        },
-        {
-          "qty": 2,
-          "id": "ST8-08",
           "name": "AeroVeedramon"
         },
         {
@@ -2985,13 +2966,8 @@
           "name": "Imperialdramon Dragon Mode"
         },
         {
-          "qty": 3,
+          "qty": 4,
           "id": "BT2-032",
-          "name": "UlforceVeedramon"
-        },
-        {
-          "qty": 2,
-          "id": "ST8-10",
           "name": "UlforceVeedramon"
         },
         {
@@ -3000,33 +2976,29 @@
           "name": "Davis Motomiya"
         },
         {
-          "qty": 3,
+          "qty": 4,
           "id": "BT2-086",
           "name": "Rina Shinomiya"
         },
         {
-          "qty": 2,
+          "qty": 3,
           "id": "P-012",
           "name": "Tai Kamiya (V-Tamer)"
         },
         {
           "qty": 2,
-          "id": "ST8-11",
-          "name": "Victory Sword"
-        },
-        {
-          "qty": 2,
-          "id": "ST2-13",
-          "name": "Hammer Spark"
+          "id": "BT2-096",
+          "name": "The Ray of Victory"
         }
       ],
       "notes": [
         "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala.",
+        "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
         "Sí se pueden juntar: los dos salen de Veemon. Rama Imperial: Veemon → ExVeemon → Paildramon → Imperialdramon Dragon Mode. Rama Ulforce: Veemon → Veedramon → AeroVeedramon → UlforceVeedramon. Todo es azul.",
-        "La gracia es la reactivación en cadena: Imperialdramon reactiva a todo lo que tenga Jamming (Veemon BT3-021, Paildramon, AeroVeedramon ST8-08) y UlforceVeedramon BT2-032 se reactiva cada vez que suspendes un Tamer azul (Tai V-Tamer, Rina).",
-        "Veemon ST8-04 salta a UlforceVeedramon por 4 si el rival tiene un nivel 6; así no necesitas completar la rama Veedramon.",
-        "Davis busca 1 azul (y 1 verde si lo hubiera; aquí solo encuentra azules). Rina busca cartas con Vee en el nombre: sirve para las dos ramas (Veemon, ExVeemon, Veedramon, UlforceVeedramon).",
-        "Sin Stingmon/Dinobeemon no puedes usar el DNA verde ni Imperialdramon verde; a cambio el mazo es mono-azul y más consistente con los Tamers."
+        "La gracia es la reactivación en cadena: Imperialdramon reactiva a todo lo que tenga Jamming (Veemon BT3-021, Paildramon) y UlforceVeedramon BT2-032 se reactiva cada vez que suspendes un Tamer azul (Tai V-Tamer, Rina). AeroVeedramon BT2-028 reactiva a otro azul al digievolucionar.",
+        "Rina busca cartas con Vee en el nombre: sirve para las dos ramas (Veemon, ExVeemon, Veedramon, AeroVeedramon, UlforceVeedramon). Davis pone la memoria a 3.",
+        "Sin Stingmon/Dinobeemon no puedes usar el DNA verde ni Imperialdramon verde; a cambio el mazo es mono-azul y más consistente con los Tamers.",
+        "Los promos (P-011, P-012) se compran en la Tienda con monedas."
       ]
     }
   ],
