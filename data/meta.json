@@ -2696,6 +2696,338 @@
         "Memoria: Joe Kido (BT2-085) y el heredado de Gomamon P-004 dan 1 cada vez que se descarta una fuente rival; Matt Ishida (ST2-12) da 1 al empezar tu turno si el rival tiene un Digimon sin fuentes.",
         "Los promos (P-003, P-004) se compran en la Tienda con monedas."
       ]
+    },
+    {
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "id": "am-ulforceveedramon",
+      "name": "UlforceVeedramon Azul (Tamers)",
+      "archetype": "Tempo / Tamers",
+      "cards": [
+        {
+          "qty": 3,
+          "id": "BT3-002",
+          "name": "DemiVeemon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-002",
+          "name": "DemiVeemon"
+        },
+        {
+          "qty": 4,
+          "id": "ST8-04",
+          "name": "Veemon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-021",
+          "name": "Veemon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-021",
+          "name": "Veemon"
+        },
+        {
+          "qty": 2,
+          "id": "ST8-03",
+          "name": "Dracomon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-026",
+          "name": "Veedramon"
+        },
+        {
+          "qty": 3,
+          "id": "BT1-115",
+          "name": "Veedramon"
+        },
+        {
+          "qty": 3,
+          "id": "P-011",
+          "name": "Veedramon Zero"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-028",
+          "name": "AeroVeedramon"
+        },
+        {
+          "qty": 3,
+          "id": "ST8-08",
+          "name": "AeroVeedramon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-032",
+          "name": "UlforceVeedramon"
+        },
+        {
+          "qty": 4,
+          "id": "ST8-10",
+          "name": "UlforceVeedramon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-086",
+          "name": "Rina Shinomiya"
+        },
+        {
+          "qty": 4,
+          "id": "P-012",
+          "name": "Tai Kamiya (V-Tamer)"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-093",
+          "name": "Davis Motomiya"
+        },
+        {
+          "qty": 3,
+          "id": "ST8-11",
+          "name": "Victory Sword"
+        }
+      ],
+      "notes": [
+        "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala.",
+        "Plan: Veemon → Veedramon → AeroVeedramon → UlforceVeedramon. Casi todo son Digimon con Veedramon en el nombre y Tamers azules, así que no hay opciones de relleno.",
+        "UlforceVeedramon BT2-032 se reactiva cada vez que suspendes un Tamer azul y gana 1 memoria la primera vez que se reactiva en tu turno. Tai Kamiya (V-Tamer) y Rina Shinomiya se suspenden con sus propios efectos: cada uno es un ataque extra.",
+        "UlforceVeedramon ST8-10 devuelve a la mano un Digimon nivel 4 o menor al digievolucionar y se reactiva atacando si tienes 8 o más cartas en la mano.",
+        "Veemon ST8-04: si el rival tiene un nivel 6 o más, digievoluciona directamente a UlforceVeedramon desde la mano por 4 de memoria.",
+        "Rina Shinomiya y Dracomon buscan piezas; Davis pone la memoria a 3 al empezar el turno. Victory Sword reactiva a un Digimon azul más.",
+        "AeroVeedramon BT2-028 da Jamming como heredado al reactivarse, y ST8-08 tiene Jamming propio: atacas a la seguridad sin perder la pila."
+      ]
+    },
+    {
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "id": "am-imperialdramon-dna",
+      "name": "Imperialdramon DNA Azul/Verde",
+      "archetype": "Aggro / Jamming",
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BT3-002",
+          "name": "DemiVeemon"
+        },
+        {
+          "qty": 1,
+          "id": "BT3-004",
+          "name": "Minomon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-021",
+          "name": "Veemon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-021",
+          "name": "Veemon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-047",
+          "name": "Wormmon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-025",
+          "name": "ExVeemon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-050",
+          "name": "Stingmon"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-037",
+          "name": "Gorillamon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-027",
+          "name": "Paildramon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-055",
+          "name": "Dinobeemon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-031",
+          "name": "Imperialdramon Dragon Mode"
+        },
+        {
+          "qty": 3,
+          "id": "BT3-111",
+          "name": "Imperialdramon Dragon Mode"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-093",
+          "name": "Davis Motomiya"
+        },
+        {
+          "qty": 3,
+          "id": "BT3-094",
+          "name": "Ken Ichijoji"
+        },
+        {
+          "qty": 2,
+          "id": "P-022",
+          "name": "DNA Digivolution - Hearts United"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-100",
+          "name": "Death Parade Blaster"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-112",
+          "name": "Dimension Scissor"
+        },
+        {
+          "qty": 2,
+          "id": "ST2-13",
+          "name": "Hammer Spark"
+        }
+      ],
+      "notes": [
+        "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala.",
+        "Las dos ramas del DNA: Veemon → ExVeemon (azul) y Wormmon → Stingmon (verde) acaban en Paildramon o Dinobeemon, y de ahí a Imperialdramon Dragon Mode con 2 de memoria menos.",
+        "Imperialdramon azul (BT3-031) tiene Jamming y al digievolucionar reactiva a todos tus Digimon con Jamming (Veemon BT3-021, Paildramon, Dinobeemon): turno de varios ataques.",
+        "Imperialdramon verde (BT3-111) tiene Piercing y se reactiva una vez por turno cuando gana una batalla; Dimension Scissor le da ese efecto a otro Digimon.",
+        "Paildramon heredado: si el Digimon de arriba es un Imperialdramon, se reactiva al atacar una vez por turno.",
+        "Davis busca 1 azul y 1 verde; Ken gana memoria cuando ganas batallas. Con los dos en juego, DNA Digivolution - Hearts United juega Paildramon gratis mandando ExVeemon + Stingmon al fondo del mazo.",
+        "Wormmon, al ser borrado, busca un nivel 4 o 5 entre las 3 de arriba. Death Parade Blaster quita fuentes y, con un verde en juego, suspende a un rival sin fuentes."
+      ]
+    },
+    {
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "id": "am-ulforce-imperialdramon",
+      "name": "UlforceVeedramon + Imperialdramon Azul",
+      "archetype": "Tempo / Reactivación",
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BT3-002",
+          "name": "DemiVeemon"
+        },
+        {
+          "qty": 1,
+          "id": "BT2-002",
+          "name": "DemiVeemon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-021",
+          "name": "Veemon"
+        },
+        {
+          "qty": 4,
+          "id": "ST8-04",
+          "name": "Veemon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-021",
+          "name": "Veemon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-025",
+          "name": "ExVeemon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-026",
+          "name": "Veedramon"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-115",
+          "name": "Veedramon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-027",
+          "name": "Paildramon"
+        },
+        {
+          "qty": 3,
+          "id": "BT2-028",
+          "name": "AeroVeedramon"
+        },
+        {
+          "qty": 2,
+          "id": "ST8-08",
+          "name": "AeroVeedramon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-031",
+          "name": "Imperialdramon Dragon Mode"
+        },
+        {
+          "qty": 3,
+          "id": "BT2-032",
+          "name": "UlforceVeedramon"
+        },
+        {
+          "qty": 2,
+          "id": "ST8-10",
+          "name": "UlforceVeedramon"
+        },
+        {
+          "qty": 3,
+          "id": "BT3-093",
+          "name": "Davis Motomiya"
+        },
+        {
+          "qty": 3,
+          "id": "BT2-086",
+          "name": "Rina Shinomiya"
+        },
+        {
+          "qty": 2,
+          "id": "P-012",
+          "name": "Tai Kamiya (V-Tamer)"
+        },
+        {
+          "qty": 2,
+          "id": "ST8-11",
+          "name": "Victory Sword"
+        },
+        {
+          "qty": 2,
+          "id": "ST2-13",
+          "name": "Hammer Spark"
+        }
+      ],
+      "notes": [
+        "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala.",
+        "Sí se pueden juntar: los dos salen de Veemon. Rama Imperial: Veemon → ExVeemon → Paildramon → Imperialdramon Dragon Mode. Rama Ulforce: Veemon → Veedramon → AeroVeedramon → UlforceVeedramon. Todo es azul.",
+        "La gracia es la reactivación en cadena: Imperialdramon reactiva a todo lo que tenga Jamming (Veemon BT3-021, Paildramon, AeroVeedramon ST8-08) y UlforceVeedramon BT2-032 se reactiva cada vez que suspendes un Tamer azul (Tai V-Tamer, Rina).",
+        "Veemon ST8-04 salta a UlforceVeedramon por 4 si el rival tiene un nivel 6; así no necesitas completar la rama Veedramon.",
+        "Davis busca 1 azul (y 1 verde si lo hubiera; aquí solo encuentra azules). Rina busca cartas con Vee en el nombre: sirve para las dos ramas (Veemon, ExVeemon, Veedramon, UlforceVeedramon).",
+        "Sin Stingmon/Dinobeemon no puedes usar el DNA verde ni Imperialdramon verde; a cambio el mazo es mono-azul y más consistente con los Tamers."
+      ]
     }
   ],
   "matchups": {
