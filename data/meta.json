@@ -3115,6 +3115,124 @@
         "Puntos débiles: Piercing y ataques a Digimon suspendidos siguen haciendo daño, y las devoluciones al mazo o a la mano (no son borrar) saltan la protección de Craniamon; ahí es donde entra Breath of the Gods.",
         "Los promos no hacen falta: todas las cartas salen de sobres."
       ]
+    },
+    {
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "id": "am-yukinamon-alysion-plus",
+      "name": "Yukinamon ALYSION Azul (mejorado)",
+      "archetype": "Control / Quitar fuentes",
+      "cards": [
+        {
+          "qty": 3,
+          "id": "BD2-001",
+          "name": "Viximon"
+        },
+        {
+          "qty": 2,
+          "id": "SD02-01",
+          "name": "Viximon"
+        },
+        {
+          "qty": 4,
+          "id": "BD2-002",
+          "name": "Renamon"
+        },
+        {
+          "qty": 4,
+          "id": "SD02-02",
+          "name": "Renamon"
+        },
+        {
+          "qty": 2,
+          "id": "P-003",
+          "name": "Gabumon"
+        },
+        {
+          "qty": 2,
+          "id": "P-004",
+          "name": "Gomamon"
+        },
+        {
+          "qty": 4,
+          "id": "SD02-03",
+          "name": "Tenkomon"
+        },
+        {
+          "qty": 4,
+          "id": "BD2-003",
+          "name": "Tenkomon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-023",
+          "name": "Angemon"
+        },
+        {
+          "qty": 4,
+          "id": "SD02-04",
+          "name": "Sekkamon"
+        },
+        {
+          "qty": 4,
+          "id": "BD2-004",
+          "name": "Sekkamon"
+        },
+        {
+          "qty": 4,
+          "id": "BD2-005",
+          "name": "Yukinamon"
+        },
+        {
+          "qty": 3,
+          "id": "SD02-05",
+          "name": "Yukinamon"
+        },
+        {
+          "qty": 3,
+          "id": "BD2-008",
+          "name": "Valner Dragnogh"
+        },
+        {
+          "qty": 2,
+          "id": "SD02-06",
+          "name": "Valner Dragnogh"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-085",
+          "name": "Joe Kido"
+        },
+        {
+          "qty": 2,
+          "id": "SD02-07",
+          "name": "Pale Death"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-100",
+          "name": "Death Parade Blaster"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-094",
+          "name": "Arctic Blizzard"
+        }
+      ],
+      "notes": [
+        "Mejora del mazo de Renamon/Yukinamon que viene por defecto (starter SD-02). Lista teórica: pruébala y ajústala.",
+        "Se quedan las cartas del starter que ya tienes (Viximon, Renamon, Tenkomon, Sekkamon, Yukinamon, Valner Dragnogh y Pale Death, todas con código SD02). Todo lo que se añade sale de sobres o de la Tienda: ninguna carta de otros starters (ST).",
+        "Plan: vaciar las fuentes del rival. Yukinamon compara número de fuentes en vez de DP, así que un rival sin fuentes pierde cualquier combate contra ella aunque tenga mucho más DP.",
+        "Lo que añade cada mejora: Yukinamon BD2-005 descarta 3 fuentes al digievolucionar y da Blocker a uno de los tuyos hasta el final del turno rival. Renamon BD2-002 busca una carta ALYSION (Valner, Pale Death...) entre las 5 de arriba. Valner BD2-008 te da 1 memoria al empezar cada fase principal y Piercing a un ALYSION azul. Sekkamon BD2-004 y Tenkomon BD2-003 descartan fuentes y reactivan como heredados.",
+        "Motor de memoria y robo: cada vez que se descarta una fuente rival, Joe Kido (BT2-085) y el heredado de Gomamon P-004 dan 1 memoria, y Viximon BD2-001 roba 1. Este mazo descarta fuentes casi en cada acción, así que se paga solo.",
+        "Más fuentes fuera: Gabumon P-003 y Renamon SD02-02 al jugarlos, Angemon como heredado al atacar, Valner SD02-06 (2 de abajo) y las Options Death Parade Blaster (hasta 2 a todos los rivales) y Arctic Blizzard (la que elijas, +2000 DP).",
+        "Cuando el rival se queda sin fuentes, Sekkamon se reactiva al atacar y Valner le da Piercing: dos ataques que además chequean seguridad.",
+        "Salen las cartas de otros starters que usan las listas del meta (Hammer Spark, Cocytus Breath, Grizzlymon y Gomamon de ST-02).",
+        "Los promos (P-003, P-004) se compran en la Tienda con monedas."
+      ]
     }
   ],
   "matchups": {
