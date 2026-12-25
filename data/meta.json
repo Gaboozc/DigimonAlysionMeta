@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04",
-  "season": "Ranked Temporada 1 · Pool de lanzamiento BD-01 a BD-04",
+  "updated": "2026-12-25",
+  "season": "Ranked Temporada 2 · Pool BD-01 a BD-05",
   "sources": [
     {
       "id": "ma",
@@ -506,7 +506,8 @@
       ],
       "deckMatch": [
         "Plutomon",
-        "MetalGarurumon & Plutomon"
+        "MetalGarurumon & Plutomon",
+        "MetalGarurumon & Lilithmon"
       ]
     },
     {
@@ -1233,7 +1234,9 @@
           "source": "g8"
         }
       ],
-      "deckMatch": []
+      "deckMatch": [
+        "RustTyrannomon"
+      ]
     },
     {
       "id": "chaosmon",
@@ -1360,7 +1363,9 @@
       ],
       "packs": [],
       "deckCodes": [],
-      "deckMatch": []
+      "deckMatch": [
+        "RagnaLoardmon"
+      ]
     },
     {
       "id": "cerberusmon",
@@ -1419,6 +1424,137 @@
       "packs": [],
       "deckCodes": [],
       "deckMatch": []
+    },
+    {
+      "id": "shoutmon-dx",
+      "name": "Shoutmon DX Rojo",
+      "colors": [
+        "Red"
+      ],
+      "keyCard": "BT5-019",
+      "style": "Agresivo / Blitz",
+      "tiers": {},
+      "cp": {},
+      "outlook": {
+        "label": "Nuevo BD-05",
+        "text": "Llegó con BD-05 (23-12-2026). Las fuentes aún no lo han puntuado en una tier list."
+      },
+      "summary": "El mazo rojo de BD-05: ataca en el turno en que digievoluciona gracias a <Blitz>, suma chequeos de seguridad con OmniShoutmon y elimina Digimon con Shoutmon DX. Remata con Omnimon (BT5-086).",
+      "plan": "Sube Shoutmon → OmniShoutmon (desde la mano por 4 de memoria, sin cumplir requisitos) → Shoutmon DX. Shoutmon DX ataca con Blitz y, por cada OmniShoutmon o ZeigGreymon en sus fuentes, borra un Digimon rival de 5000 DP o menos. Shoutmon (King Version), exclusivo de ALYSION, da Piercing a los Digimon con Blitz. Omnimon entra desde un nivel 6 rojo o azul, ataca con Blitz y se reactiva.",
+      "strengths": [
+        "Ataca en el mismo turno en que digievoluciona: castiga al rival que se queda con memoria.",
+        "OmniShoutmon heredado da Security A. +1 con Blitz: varios chequeos por ataque.",
+        "Shoutmon DX limpia blockers pequeños antes de atacar."
+      ],
+      "weaknesses": [
+        "Blitz exige que el rival tenga al menos 1 de memoria: un rival que pasa turno a 0 lo frena.",
+        "Depende de juntar OmniShoutmon y ZeigGreymon en las fuentes para borrar varios Digimon.",
+        "Cuatro Super Raras de BD-05 (Shoutmon DX) más Omnimon: caro."
+      ],
+      "keyCards": [
+        "BT5-019",
+        "BT5-014",
+        "BT5-017",
+        "BT5-086",
+        "BD5-002"
+      ],
+      "packs": [
+        "BD-05"
+      ],
+      "deckCodes": [],
+      "deckMatch": [
+        "Shoutmon DX"
+      ]
+    },
+    {
+      "id": "lilithmon-zwart",
+      "name": "Lilithmon / Omnimon Zwart Morado",
+      "colors": [
+        "Purple"
+      ],
+      "keyCard": "BT5-087",
+      "style": "Combo / Reciclaje de papelera",
+      "tiers": {},
+      "cp": {},
+      "outlook": {
+        "label": "Nuevo BD-05",
+        "text": "Llegó con BD-05 (23-12-2026). Las fuentes aún no lo han puntuado en una tier list."
+      },
+      "summary": "Usa la papelera como segunda mano: Omnimon Zwart tira 3 cartas y revive hasta 2 Digimon negros o morados de coste 8 o menos, mientras Lilithmon recicla Options y ChaosGallantmon convierte cada baja propia en un Digimon nuevo.",
+      "plan": "Llena la papelera con DemiDevimon, Gabumon y Meramon. BlackWarGrowlmon (Digi-Burst 3) revive niveles 3 morados; ChaosGallantmon borra un Digimon propio para borrar uno rival de nivel 5 o menos y, cuando cae uno de los tuyos, juega otro nivel 3 desde la papelera. Mega Digimon Fusion! reduce 6 la digievolución a nivel 7 para sacar Omnimon Zwart, que revive 2 Digimon al entrar y borra un Digimon rival de coste 12 o menos al atacar.",
+      "strengths": [
+        "Recupera recursos sin parar: cada Digimon borrado vuelve desde la papelera.",
+        "Omnimon Zwart entra desde nivel 6 negro o morado y genera ventaja de mesa inmediata.",
+        "Turnos de combo muy explosivos con Mega Digimon Fusion!."
+      ],
+      "weaknesses": [
+        "Mega Digimon Fusion! devuelve al fondo del mazo el Digimon que digievolucionó al final del turno.",
+        "Necesita tiempo para llenar la papelera; sufre contra Rookie Rush.",
+        "Varias Super Raras (Lilithmon, ChaosGallantmon, Omnimon Zwart)."
+      ],
+      "keyCards": [
+        "BT5-087",
+        "BT3-091",
+        "BT5-081",
+        "BT5-079",
+        "BT5-109"
+      ],
+      "packs": [
+        "BD-05",
+        "BD-03",
+        "BD-02"
+      ],
+      "deckCodes": [],
+      "deckMatch": [
+        "Lilithmon Zwart"
+      ]
+    },
+    {
+      "id": "lordknightmon",
+      "name": "LordKnightmon Amarillo",
+      "colors": [
+        "Yellow"
+      ],
+      "keyCard": "BT5-045",
+      "style": "Despliegue / Reducción de DP",
+      "tiers": {},
+      "cp": {},
+      "outlook": {
+        "label": "Nuevo BD-05",
+        "text": "Llegó con BD-05 (23-12-2026). simbozz.gg lo presenta como posible mejor mazo amarillo del set; aún sin tier list."
+      },
+      "summary": "Llena la mesa de Digimon gratis y reduce DP en masa. LordKnightmon juega un nivel 3 amarillo o un Warrior desde la mano en cada ataque y gana +1000 DP por cada otro Digimon tuyo.",
+      "plan": "Starmons, Knightmon y Spiral Masquerade restan DP según cuántos Digimon tengas (Knightmon resta 4000 al entrar). LordKnightmon digievoluciona desde un nivel 5 amarillo y, al atacar, saca gratis otro Digimon desde la mano, que vuelve a disparar sus efectos de [On Play]. WarGreymon BT4-048 y Chaosmon: Valdur Arm siguen como remates; Pulsemon y Yellow Memory Boost! aportan robo y memoria.",
+      "strengths": [
+        "Cada ataque de LordKnightmon añade un Digimon gratis a la mesa.",
+        "La reducción de DP escala con el tamaño de tu mesa y limpia blockers.",
+        "Aprovecha cartas amarillas de BD-03/BD-04 que ya tienes (WarGreymon, Angewomon)."
+      ],
+      "weaknesses": [
+        "Los efectos de borrado en masa del rival desmontan la mesa y el DP de LordKnightmon.",
+        "Necesita mano llena de niveles 3 o Warriors para seguir sacando Digimon.",
+        "Tres LordKnightmon (Super Rara) más WarGreymon y Chaosmon."
+      ],
+      "keyCards": [
+        "BT5-045",
+        "BT5-042",
+        "BT5-035",
+        "BT5-099",
+        "BT4-048"
+      ],
+      "packs": [
+        "BD-05",
+        "BD-04"
+      ],
+      "deckCodes": [
+        {
+          "code": "102083797",
+          "source": "sb"
+        }
+      ],
+      "deckMatch": [
+        "LordKnightmon"
+      ]
     }
   ],
   "rules": {

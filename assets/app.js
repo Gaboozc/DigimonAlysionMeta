@@ -32,6 +32,7 @@
     "BD-02": "Llegan las cartas negras y moradas. Originales de ALYSION: Valner Dragnogh y Renamon.",
     "BD-03": "Muchos Digimon con efectos de seguridad. Originales de ALYSION: Shoto Kazama (Negro) y Pteromon.",
     "BD-04": "Muchos Digimon relacionados con Greymon. Originales de ALYSION: Shishiko Sakigake y Liollmon.",
+    "BD-05": "Nuevas versiones de Omnimon (Omnimon y Omnimon Zwart), Shoutmon DX, LordKnightmon y apoyo para mazos existentes. Originales de ALYSION: Tactimon y Mukuro Kasukabe, con una línea morada de Wizard.",
   };
   const fmt = (n) => (n == null ? "—" : Number(n).toLocaleString("es-ES"));
 
@@ -52,7 +53,9 @@
   }
   const ranked = [...meta.archetypes].sort((x, y) => y.score - x.score || y.n - x.n);
   const rated = ranked.filter((a) => a.n);
-  const developing = meta.archetypes.filter((a) => a.outlook);
+  const isNewSet = (a) => a.outlook && /^Nuevo /.test(a.outlook.label || "");
+  const developing = meta.archetypes.filter((a) => a.outlook && !isNewSet(a));
+  const newSet = meta.archetypes.filter(isNewSet);
   const scoreText = (a) => (a.n ? `${a.score.toFixed(2)} pts` : "Sin valorar");
   const devBadge = (a) => (a.outlook ? h("span", { class: "devtag", title: a.outlook.text }, a.outlook.label || "En desarrollo") : null);
 
@@ -129,7 +132,7 @@
   const KIND_ES = { booster: "Sobre", starter: "Mazo de inicio", entry: "Mazo de entrada" };
   const ALYSION_STARTERS = { SD01: "Mazo de inicio de ALYSION SD-01 (Gemmon)", SD02: "Mazo de inicio de ALYSION SD-02 (Yukinamon)" };
   // Portada del sobre: arte real para BD-01..04; para mazos ST/EN, su carta de portada (el Digimon de más nivel).
-  const PACK_ART = { "BD-01": "assets/packs/BD-01.webp", "BD-02": "assets/packs/BD-02.webp", "BD-03": "assets/packs/BD-03.webp", "BD-04": "assets/packs/BD-04.webp" };
+  const PACK_ART = { "BD-01": "assets/packs/BD-01.webp", "BD-02": "assets/packs/BD-02.webp", "BD-03": "assets/packs/BD-03.webp", "BD-04": "assets/packs/BD-04.webp", "BD-05": "https://assets.simbozz.gg/Digimon_Alysion/BT5-086.webp" };
   function packCover(p) {
     let best = null;
     for (const id of p.cards) {
@@ -370,6 +373,15 @@
     return [
       h("h1", null, "Mazos del meta"),
       h("p", { class: "muted" }, "Todos los arquetipos que aparecen en alguna tier list, ordenados por consenso, más los mazos en desarrollo. Entra en uno para ver estrategia, listas completas y códigos de mazo."),
+      newSet.length ? h("section", { class: "panel devpanel" },
+        h("h2", { style: "margin:0 0 4px" }, "Nuevos de BD-05 (Battle of Omni)"),
+        h("p", { class: "muted small", style: "margin:0 0 12px" }, "Arquetipos que llegan con el último sobre. Las tier lists aún no los han puntuado: tienen estrategia y listas de guía, pero no tier."),
+        h("div", { class: "grid cols-2" }, newSet.map((a) => h("a", { class: "devcard", href: `#/mazo/${a.id}` },
+          a.keyCard ? h("div", { class: "deck-thumb", style: "width:64px;flex:none" }, cardImg(a.keyCard, a.name)) : null,
+          h("div", null,
+            h("div", { class: "row" }, h("b", null, a.name)),
+            h("div", { class: "small muted devmeta" }, dots(a.colors), `${a.style} · Sin valorar`),
+            h("p", { class: "small", style: "margin:0" }, a.summary)))))) : null,
       developing.length ? h("section", { class: "panel devpanel" },
         h("h2", { style: "margin:0 0 4px" }, "Mazos en desarrollo"),
         h("p", { class: "muted small", style: "margin:0 0 12px" }, "Arquetipos que hoy no dominan el meta pero que crecerán con las próximas expansiones del juego. Los seguimos aparte para tenerlos listos cuando lleguen sus cartas."),

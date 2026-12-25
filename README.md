@@ -7,7 +7,7 @@ Web estática para seguir el meta de **Digimon Alysion** (el juego de cartas dig
 - **Meta**: tier list de consenso a partir de 5 fuentes de la comunidad, comparativa por fuente, resultados de torneo, peso de cada color y cartas más jugadas.
 - **Mazos**: 30 arquetipos con plan de juego, puntos fuertes y débiles, cartas clave, sobres prioritarios, códigos de mazo y listas completas (curva, colores, coste en CP). Incluye una sección de **mazos en desarrollo** (por ahora Diaboromon y Argomon): arquetipos que crecerán con las próximas expansiones.
 - **Cartas**: base de datos de las 655 cartas, con búsqueda por texto de efecto y filtros por color, tipo, nivel, rareza, set y sobre.
-- **Sobres**: probabilidades de cada sobre BD-01 a BD-04, qué mazos necesitan cada uno y qué cartas del meta contiene.
+- **Sobres**: probabilidades de cada sobre BD-01 a BD-05, qué mazos necesitan cada uno y qué cartas del meta contiene.
 - **Tienda**: qué vende la tienda del juego (mazos ST/EN por 250 DigiGems, las 27 cartas promo por monedas y las cartas restringidas), con su tier y misión de desbloqueo.
 - **Deck Builder** (`#/builder`): buscas cartas y pulsas «+»; van cayendo en un **mat** visual (o en vista de lista). Comprueba las reglas y enseña estadísticas: validación 50 + 5, curva frente a la media del meta, colores, costes, CP, probabilidades de robo, huecos en las líneas de digievolución, cartas que buscan nombres o rasgos, perfil de efectos, arquetipo más parecido y qué mazos y colores le hacen counter.
 - **Decks personalizados** (`#/decks`): donde se guardan los mazos de cada visitante (en su navegador, sin cuenta) y los mazos personalizados de la web (Diaboromon Reboot, D-Brigade Reboot, MetalGarurumon Morado, Argomon Digisorción, De-Digivolve Negro, Quitar fuentes Azul, UlforceVeedramon Azul, Imperialdramon DNA y UlforceVeedramon + Imperialdramon, Fortaleza Negra (Millenniummon), Yukinamon ALYSION Azul (mejorado), en `extraDecks` con `proposal: true`). Al abrir uno se ve el mazo tal cual (`#/deck/…`) con «Editar», que lo lleva al Deck Builder; también duplicar, borrar, copiar lista y compartir por enlace. En «Mazos de la web» también salen las listas de fuentes que se indiquen en `featuredDecks` de `meta.json` (`{id, label}`), con su fuente en la ficha.
@@ -40,6 +40,8 @@ scripts/scrape.sh /tmp/alysion-raw                    # descarga páginas (lento
 python3 -I scripts/build_data.py /tmp/alysion-raw data # cartas, sobres y listas
 python3 -I scripts/bundle.py data                      # genera data/bundle.js
 ```
+
+BD-05 (Battle of Omni) y las promos P-028 a P-040 aún no están en MetaAlysion: las añade `scripts/import_bd05.py` a partir de la base de cartas de simbozz.gg y la API pública de digimoncard.io (el docstring explica los ficheros que necesita). Las 10 exclusivas de ALYSION (BD5-001 a BD5-010) están transcritas a mano en ese script desde la imagen de cada carta, y su rareza aún no se conoce. Arquetipos con `outlook.label` que empieza por «Nuevo » se muestran en su propio panel de novedades.
 
 Para marcar un arquetipo como **mazo en desarrollo**, añádele en `data/meta.json` un campo `outlook` con `label`, `text` y `sources`. Un arquetipo sin ningún tier en `tiers` se muestra como «Sin valorar» y no entra en la tier list. Las listas añadidas a mano van en `extraDecks` (mismo formato que `decks.json`) y se asignan al arquetipo por `deckMatch`.
 

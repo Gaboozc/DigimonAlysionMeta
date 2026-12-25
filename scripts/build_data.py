@@ -219,7 +219,7 @@ for f in sorted(os.listdir(sdir)) if os.path.isdir(sdir) else []:
     t = re.search(r"<h1[^>]*>(.*?)</h1>", h, re.S)
     title = clean(t.group(1)) if t else f
     lines, seen = [], set()
-    for m in re.finditer(r'alt="(.+?) \(([A-Za-z0-9-]+)\) Digimon Alysion card"[^>]*/?>\s*<span[^>]*>×(?:<!-- -->)?\s*(\d+)', h):
+    for m in re.finditer(r'alt="([^"]+?) \(([A-Za-z0-9-]+)\) Digimon Alysion card"[^>]*/?>\s*<span[^>]*>×(?:<!-- -->)?\s*(\d+)', h):
         if m.group(2) not in seen:
             seen.add(m.group(2))
             lines.append({"qty": int(m.group(3)), "name": htmllib.unescape(m.group(1)), "id": m.group(2)})
