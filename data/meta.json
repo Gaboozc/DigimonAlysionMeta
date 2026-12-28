@@ -3501,13 +3501,15 @@
       "proposal": true,
       "archetype": "Swarm / Reboot",
       "notes": [
-        "Lista teórica montada con el texto de las cartas a partir del Diaboromon de MetaAlysion: ninguna fuente publica todavía un Diaboromon con Reboot. Úsala como punto de partida y pruébala.",
-        "Misma cima que el Diaboromon normal, sin Machinedramon: Diaboromon BT2-082 ×4 y P-016 ×4, Millenniummon ×2, Izzy Izumi ×2 y solo las 4 Spreading Despair. Lo que cambia son los niveles 3 a 5, que ahora preparan una pila con Reboot.",
-        "Pila ideal: Kapurimon (BT2-005, con Reboot +1000 DP) → ToyAgumon (BT2-055, heredado: Reboot) → Greymon (BT2-057, con Reboot gana Jamming) → MetalGreymon (BT2-063, con Reboot gana Security A. +1) → Diaboromon. Son las cuatro únicas cartas con heredado ligado al Reboot: tu Diaboromon ataca con un chequeo extra, no muere contra la seguridad y se desgira en el turno rival.",
-        "Huevos: 3 Kapurimon para la pila de Reboot y 2 Tsumemon, que dan +2000 DP en tu turno mientras tengas otro Digimon con su mismo nombre (los tokens de Diaboromon cuentan) para cuando no llegue ToyAgumon. GrandGalemon (BD3-005) suma +1000 DP heredado en todos los turnos, y Keramon P-013 +1000 en el turno rival.",
-        "Sin Blockers fuera de la línea de Diaboromon: la defensa la ponen los tokens con el Blocker de Spreading Despair y Kurisarimon P-014, que es parte de la línea. Infermon BT2-062 ×4 abarata en 1 la digievolución a Diaboromon y Keramon BT2-053 / Kurisarimon BT2-059 dan robo y memoria como en la lista normal; Andromon (BD2-006) aporta removal al digievolucionar.",
-        "Tamers: se mantienen los 2 Izzy Izumi de la lista base. Alternativa a probar: Joe Kido (BT3-095), que da 1 memoria por turno si tienes un Blocker en juego.",
-        "Los promos (P-013, P-014, P-016) se compran en la Tienda con monedas."
+        "Lista teórica montada con el texto de las cartas a partir del Diaboromon de MetaAlysion. Actualizada con BD-05: ninguna fuente publica todavía un Diaboromon con Reboot, así que pruébala.",
+        "Novedades de BD-05: Arata Sanada, Keramon BT5-059, Kurisarimon BT5-063, Infermon BT5-067, Diaboromon BT5-084, Armageddemon y Catastrophe Cannon. Sigue sin Blockers fuera de la línea de Diaboromon y se queda la pila de Reboot en los niveles 3 a 5.",
+        "Pila de Reboot: Kapurimon (BT2-005) → ToyAgumon (BT2-055, heredado: Reboot) → Greymon (BT2-057, con Reboot gana Jamming) → MetalGreymon (BT2-063, con Reboot gana Security A. +1) → Diaboromon.",
+        "Atajo nuevo: Keramon → Infermon BT5-067 desde la mano por 4 de memoria, sin pasar por el nivel 4. Si ese Infermon cae, su heredado saca un token de Diaboromon. Keramon BT5-059 busca un Unidentified y un Arata Sanada entre las 5 de arriba.",
+        "Arata Sanada (×3) es el nuevo Tamer: 1 memoria al empezar tu turno si hay un Unidentified en tu papelera y, al digievolucionar a Diaboromon, se suspende para sacar otro token. Kurisarimon BT5-063 lo juega gratis desde la mano. Sustituye a Izzy Izumi.",
+        "Cima: Diaboromon BT2-082 ×4 y P-016 ×2 (tus copias) + Diaboromon BT5-084 ×2, que saca un token al digievolucionar. Con Arata, cada Diaboromon nuevo son dos tokens, y P-016 gana un chequeo extra por cada Diaboromon.",
+        "Remates: Millenniummon ×2 y Armageddemon ×1, que borra uno de tus Diaboromon (vale un token) para bajar a 3 de memoria y entra con Rush y 15000 DP. Spreading Despair ×3 y Catastrophe Cannon (De-Digivolve 2 + token si tienes Diaboromon).",
+        "Huevos: 3 Kapurimon para la pila de Reboot y 2 Tsumemon BT5-005, que roba 1 al atacar si el Digimon de arriba es Unidentified (todo Keramon → Diaboromon lo es).",
+        "Los promos (P-014, P-016) se compran en la Tienda con monedas."
       ],
       "cards": [
         {
@@ -3517,7 +3519,7 @@
         },
         {
           "qty": 2,
-          "id": "BT2-006",
+          "id": "BT5-005",
           "name": "Tsumemon"
         },
         {
@@ -3527,12 +3529,12 @@
         },
         {
           "qty": 4,
-          "id": "BT2-053",
+          "id": "BT5-059",
           "name": "Keramon"
         },
         {
           "qty": 3,
-          "id": "P-013",
+          "id": "BT2-053",
           "name": "Keramon"
         },
         {
@@ -3541,13 +3543,13 @@
           "name": "Greymon"
         },
         {
-          "qty": 4,
+          "qty": 3,
           "id": "P-014",
           "name": "Kurisarimon"
         },
         {
           "qty": 3,
-          "id": "BT2-059",
+          "id": "BT5-063",
           "name": "Kurisarimon"
         },
         {
@@ -3556,14 +3558,14 @@
           "name": "MetalGreymon"
         },
         {
-          "qty": 4,
+          "qty": 3,
           "id": "BT2-062",
           "name": "Infermon"
         },
         {
           "qty": 3,
-          "id": "BD3-005",
-          "name": "GrandGalemon"
+          "id": "BT5-067",
+          "name": "Infermon"
         },
         {
           "qty": 1,
@@ -3572,12 +3574,17 @@
         },
         {
           "qty": 4,
+          "id": "BT2-082",
+          "name": "Diaboromon"
+        },
+        {
+          "qty": 2,
           "id": "P-016",
           "name": "Diaboromon"
         },
         {
-          "qty": 4,
-          "id": "BT2-082",
+          "qty": 2,
+          "id": "BT5-084",
           "name": "Diaboromon"
         },
         {
@@ -3586,14 +3593,24 @@
           "name": "Millenniummon"
         },
         {
-          "qty": 2,
-          "id": "BT4-096",
-          "name": "Izzy Izumi"
+          "qty": 1,
+          "id": "BT5-085",
+          "name": "Armageddemon"
         },
         {
-          "qty": 4,
+          "qty": 3,
+          "id": "BT5-090",
+          "name": "Arata Sanada"
+        },
+        {
+          "qty": 3,
           "id": "BD2-010",
           "name": "Spreading Despair"
+        },
+        {
+          "qty": 1,
+          "id": "BT5-104",
+          "name": "Catastrophe Cannon"
         }
       ],
       "total": 54
@@ -3609,9 +3626,14 @@
       "archetype": "Recursión / Doble ataque",
       "cards": [
         {
-          "qty": 4,
+          "qty": 2,
           "id": "BT2-008",
           "name": "Yaamon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-006",
+          "name": "Gigimon"
         },
         {
           "qty": 4,
@@ -3619,19 +3641,19 @@
           "name": "Gabumon"
         },
         {
-          "qty": 2,
-          "id": "BT4-076",
-          "name": "Gabumon"
-        },
-        {
-          "qty": 2,
-          "id": "BT4-079",
-          "name": "Labramon"
-        },
-        {
           "qty": 4,
           "id": "BT2-070",
           "name": "Tapirmon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-071",
+          "name": "Guilmon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-072",
+          "name": "Fake Agumon Expert"
         },
         {
           "qty": 4,
@@ -3654,14 +3676,19 @@
           "name": "WereGarurumon"
         },
         {
-          "qty": 3,
+          "qty": 2,
           "id": "BT2-076",
           "name": "Pumpkinmon"
         },
         {
-          "qty": 3,
+          "qty": 2,
           "id": "BD2-007",
           "name": "Myotismon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-078",
+          "name": "Jokermon"
         },
         {
           "qty": 4,
@@ -3669,9 +3696,14 @@
           "name": "MetalGarurumon"
         },
         {
-          "qty": 4,
+          "qty": 3,
           "id": "P-027",
           "name": "MetalGarurumon"
+        },
+        {
+          "qty": 1,
+          "id": "BT5-081",
+          "name": "ChaosGallantmon"
         },
         {
           "qty": 4,
@@ -3685,8 +3717,8 @@
         },
         {
           "qty": 2,
-          "id": "BT2-107",
-          "name": "Darkness Claw"
+          "id": "BT5-106",
+          "name": "Demonic Disaster"
         },
         {
           "qty": 2,
@@ -3695,14 +3727,14 @@
         }
       ],
       "notes": [
-        "Lista teórica montada con el texto de las cartas, basada en la idea del WarGreymon rojo (Omnimon): la otra mitad de Omnimon es MetalGarurumon, y su línea es morada. Úsala como punto de partida y pruébala.",
-        "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
-        "Omnimon no entra: digievoluciona desde un Digimon rojo de nivel 6. Este mazo cambia el remate por un doble ataque con MetalGarurumon, igual que WarGreymon busca atacar dos veces.",
-        "Pila ideal: Gabumon → Garurumon (BT2-073) → WereGarurumon (BT2-078) → MetalGarurumon (BT2-081). Al atacar, MetalGarurumon saca gratis un Digimon morado de nivel 3 del cementerio (por ejemplo Tapirmon).",
-        "Combo: el heredado de WereGarurumon (una vez por turno, al atacar) te deja borrar a uno de tus otros Digimon para reactivar al atacante. Borra a ese Tapirmon: robas 1 (su On Deletion), el heredado de Garurumon BT2-073 te da 1 de memoria y MetalGarurumon vuelve a atacar.",
-        "Para llenar el cementerio y sacar valor del combo: Labramon roba y descarta, Gabumon BT2-069 y Pumpkinmon roban al ser borrados, Devidramon da 1 de memoria al ser borrado. Yaamon gana +1000 DP con 5 cartas en el cementerio. Night Raid vuelve a sacar un nivel 3 y MetalGarurumon P-027 (Digi-Burst) usa gratis una Option morada.",
-        "Removal: Myotismon (BD2-007) borra un nivel 3 al digievolucionar, Devimon BT4-081 con Digi-Burst y Hell's Gate contra niveles 6 o más. Matt Ishida BT2-090 sube tu memoria a 3 y recupera una carta morada del cementerio.",
-        "Los promos (P-027) se compran en la Tienda con monedas."
+        "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala. Actualizada con BD-05.",
+        "Sin cartas de mazos de inicio ni especiales (ST/SD/ED): todo sale de sobres o de la Tienda.",
+        "Plan de siempre: borrar tus propios Digimon para sacar ventaja. WereGarurumon se borra uno de los tuyos para reactivarse, MetalGarurumon BT2-081 juega un nivel 3 morado de la papelera al atacar y Garurumon gana 1 memoria cada vez que cae uno de los tuyos.",
+        "Novedades de BD-05: Jokermon ×2 (al caer juega un nivel 3 morado de la papelera), ChaosGallantmon ×1 (borra uno tuyo para borrar un nivel 5 o menos rival y repone niveles 3 desde la papelera), Guilmon ×2 (1 memoria si lo borra un efecto), Fake Agumon Expert ×2 (recupera un nivel 3 con [On Deletion]) y Demonic Disaster ×2.",
+        "Demonic Disaster cuesta 1: borra uno de tus Digimon (un Gabumon, un Tapirmon...) para reactivar a MetalGarurumon. Es un ataque extra que además dispara los [On Deletion] de robo y memoria.",
+        "Huevos: 2 Yaamon (+1000 con 5 o más cartas en la papelera) y 2 Gigimon (+2000 en el turno en que cae otro de tus Digimon).",
+        "Salen Labramon, el Gabumon sin efecto, 2 Darkness Claw, 1 Pumpkinmon, 1 Myotismon y 1 MetalGarurumon P-027. El removal sigue siendo Devimon, Myotismon y Hell's Gate.",
+        "El promo MetalGarurumon P-027 se compra en la Tienda con monedas."
       ]
     },
     {
@@ -3727,11 +3759,6 @@
         },
         {
           "qty": 3,
-          "id": "BT2-043",
-          "name": "Agumon"
-        },
-        {
-          "qty": 3,
           "id": "BT1-064",
           "name": "Goblimon"
         },
@@ -3752,16 +3779,16 @@
         },
         {
           "qty": 3,
-          "id": "BT1-071",
-          "name": "Vegiemon"
+          "id": "BT5-049",
+          "name": "Kiwimon"
         },
         {
-          "qty": 3,
+          "qty": 2,
           "id": "BT3-048",
           "name": "Gargomon"
         },
         {
-          "qty": 1,
+          "qty": 2,
           "id": "BT2-047",
           "name": "Argomon"
         },
@@ -3772,18 +3799,13 @@
         },
         {
           "qty": 2,
-          "id": "BT2-046",
-          "name": "MetalTyrannomon"
-        },
-        {
-          "qty": 2,
           "id": "BT3-052",
           "name": "Rapidmon"
         },
         {
           "qty": 1,
-          "id": "BT3-053",
-          "name": "JewelBeemon"
+          "id": "BT2-046",
+          "name": "MetalTyrannomon"
         },
         {
           "qty": 4,
@@ -3792,11 +3814,16 @@
         },
         {
           "qty": 2,
+          "id": "BT5-058",
+          "name": "Argomon"
+        },
+        {
+          "qty": 2,
           "id": "BT3-056",
           "name": "Ceresmon"
         },
         {
-          "qty": 2,
+          "qty": 1,
           "id": "BT3-057",
           "name": "MegaGargomon"
         },
@@ -3806,28 +3833,40 @@
           "name": "Chaosmon"
         },
         {
-          "qty": 2,
+          "qty": 3,
+          "id": "BT5-089",
+          "name": "Izzy Izumi & Mimi Tachikawa"
+        },
+        {
+          "qty": 1,
           "id": "BT1-089",
           "name": "Mimi Tachikawa"
+        },
+        {
+          "qty": 3,
+          "id": "BT5-100",
+          "name": "Royal Nuts"
+        },
+        {
+          "qty": 3,
+          "id": "BT1-110",
+          "name": "Flower Cannon"
         },
         {
           "qty": 1,
           "id": "BT3-103",
           "name": "Hidden Potential Discovered!"
-        },
-        {
-          "qty": 4,
-          "id": "BT1-110",
-          "name": "Flower Cannon"
         }
       ],
       "notes": [
-        "Lista teórica montada con el texto de las cartas: ninguna fuente publica todavía un mazo de Argomon (sus cartas aparecen dentro del Ceresmon de simbozz.gg). Úsala como punto de partida y pruébala.",
-        "Toda la línea de Argomon: Digi-Huevo (BT2-004) → nivel 3 (BT2-042) → nivel 4 (BT2-045, Digisorción -2) → nivel 5 (BT2-047, Digisorción -3) → nivel 6 (BT2-050, Digisorción -3). Digisorción abarata la digievolución suspendiendo a uno de tus Digimon.",
-        "Argomon nivel 6 gana Security A. +1 por cada otro Digimon tuyo suspendido: cuantos más hayas suspendido para pagar Digisorción, más seguridad rompe de un golpe.",
-        "Muchos niveles 3 baratos (Argomon, Agumon, Goblimon) para tener a quién suspender. Argomon nivel 5 (BT2-047), al atacar, saca uno gratis desde la mano; está restringido a 1 copia, por eso Blossomon (Digisorción -3) cubre el nivel 5.",
-        "El Digi-Huevo Argomon da 1 de memoria cada vez que el Digimon se reactiva en tu fase de reactivación: suspenderlo para Digisorción no lo desperdicia.",
-        "Remate y control: Ceresmon cambia la Digisorción para suspender a un Digimon rival, MegaGargomon bloquea a un rival un turno y Chaosmon cierra. Hidden Potential Discovered! (restringida a 1) reduce 5 una digievolución; Flower Cannon suspende rivales."
+        "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala. Actualizada con BD-05.",
+        "Sin cartas de mazos de inicio ni especiales (ST/SD/ED): todo sale de sobres o de la Tienda.",
+        "Plan: suspender Digimon (tuyos y del rival) para pagar Digisorción y abaratar la línea de Argomon hasta Argomon BT2-050, que gana un chequeo extra por cada uno de tus Digimon suspendidos.",
+        "Novedades de BD-05: Izzy Izumi & Mimi Tachikawa ×3, Kiwimon ×3, Royal Nuts ×3 y Argomon BT5-058 ×2.",
+        "Izzy & Mimi da 2 memorias al empezar tu turno si el rival tiene un Digimon suspendido (Flower Cannon, MegaGargomon y Ceresmon se lo dan). Cuando atacas con un nivel 5 verde, mira las 3 de arriba y digievoluciona gratis a un nivel 6 verde.",
+        "Consistencia: Kiwimon (nivel 4) añade a la mano todos los Digimon con Digisorción entre las 3 de arriba y Royal Nuts (1 de memoria) busca uno entre las 5 de arriba. Sustituyen a Vegiemon y a Agumon.",
+        "Argomon BT5-058 (Digisorción -2) suspende a todos los Tamers rivales al digievolucionar y no les deja reactivarse: corta los Tamers de memoria del meta.",
+        "Se quedan Ceresmon, MegaGargomon, Chaosmon y Flower Cannon. Mimi Tachikawa baja a 1, Flower Cannon a 3 y MetalTyrannomon a 1."
       ]
     },
     {
@@ -3852,21 +3891,26 @@
         },
         {
           "qty": 4,
-          "id": "BT3-059",
-          "name": "Commandramon"
-        },
-        {
-          "qty": 4,
           "id": "BT4-063",
           "name": "Commandramon"
         },
         {
-          "qty": 4,
+          "qty": 2,
+          "id": "BT3-059",
+          "name": "Commandramon"
+        },
+        {
+          "qty": 3,
+          "id": "BT5-061",
+          "name": "Commandramon"
+        },
+        {
+          "qty": 3,
           "id": "BT2-055",
           "name": "ToyAgumon"
         },
         {
-          "qty": 4,
+          "qty": 3,
           "id": "BT4-067",
           "name": "Sealsdramon"
         },
@@ -3876,9 +3920,14 @@
           "name": "Greymon"
         },
         {
-          "qty": 4,
+          "qty": 3,
           "id": "BT4-068",
           "name": "Baboongamon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-064",
+          "name": "BlackGaogamon"
         },
         {
           "qty": 4,
@@ -3886,9 +3935,14 @@
           "name": "Tankdramon"
         },
         {
-          "qty": 4,
+          "qty": 2,
           "id": "BT2-063",
           "name": "MetalGreymon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-068",
+          "name": "BlackMachGaogamon"
         },
         {
           "qty": 4,
@@ -3896,12 +3950,17 @@
           "name": "Darkdramon"
         },
         {
-          "qty": 3,
+          "qty": 2,
           "id": "BT2-065",
           "name": "WarGreymon"
         },
         {
-          "qty": 4,
+          "qty": 2,
+          "id": "BT5-069",
+          "name": "BlackWarGreymon"
+        },
+        {
+          "qty": 3,
           "id": "BT4-096",
           "name": "Izzy Izumi"
         },
@@ -3911,19 +3970,24 @@
           "name": "Dark Roar"
         },
         {
-          "qty": 4,
+          "qty": 2,
           "id": "BT3-105",
           "name": "Breath of the Gods"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-103",
+          "name": "A Blazing Storm of Metal!"
         }
       ],
       "notes": [
-        "Lista teórica montada con el texto de las cartas a partir del D-Brigade de simbozz.gg: ninguna fuente publica todavía un D-Brigade con Reboot. Úsala como punto de partida y pruébala.",
-        "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
-        "Se queda el núcleo D-Brigade: 8 Commandramon (BT3-059 y BT4-063), Sealsdramon, Tankdramon, Darkdramon, Missimon e Izzy Izumi ×4. Salen los rellenos que no son D-Brigade para meter las piezas de Reboot.",
-        "Dos planes en el mismo mazo. Enjambre: Commandramon BT4-063 saca otro Commandramon al ser eliminado y Tankdramon repone uno cada vez que cae un D-Brigade, como en la lista normal.",
-        "Remate con Reboot: Kapurimon → ToyAgumon (BT2-055, heredado: Reboot) → Greymon (BT2-057, con Reboot gana Jamming) → MetalGreymon (BT2-063, con Reboot gana Security A. +1) → Darkdramon. Tu Darkdramon ataca con un chequeo extra y se desgira en el turno rival para defender, en vez de quedarse expuesto tras el golpe.",
-        "Missimon da +1000 DP en tu turno si el Digimon de arriba es D-Brigade (Sealsdramon, Tankdramon, Darkdramon); Kapurimon (BT2-005) +1000 si la pila tiene Reboot. WarGreymon (BT2-065) trae Blocker y Reboot propios como segundo cierre.",
-        "Breath of the Gods ×4 da Reboot a cualquier Digimon (también a un Darkdramon sin ToyAgumon debajo) y lo protege del -DP y de volver a la mano o al mazo. Removal: Dark Roar ×3 (más alcance cuantos más D-Brigade tengas) y Baboongamon ×4 con Digi-Burst."
+        "Lista teórica montada con el texto de las cartas a partir del D-Brigade de simbozz.gg. Actualizada con BD-05: ninguna fuente publica todavía un D-Brigade con Reboot, así que pruébala.",
+        "Sin cartas de mazos de inicio ni especiales (ST/SD/ED): todo sale de sobres o de la Tienda.",
+        "Novedades de BD-05: Commandramon BT5-061 ×3 (Blocker y rasgo D-Brigade), BlackGaogamon ×2, BlackMachGaogamon ×2, BlackWarGreymon ×2 y A Blazing Storm of Metal! ×2. Es la línea de Reboot que faltaba en negro.",
+        "Enjambre: Commandramon BT4-063 saca otro Commandramon al ser eliminado y Tankdramon repone uno cada vez que cae un D-Brigade. Commandramon BT5-061 lleva el rasgo D-Brigade escrito, así que alimenta a Tankdramon, Dark Roar y Darkdramon.",
+        "Reboot: ToyAgumon (heredado: Reboot) → Greymon o BlackGaogamon (los dos ganan Jamming si tienen Reboot) → MetalGreymon o BlackMachGaogamon (Reboot propio, +2000 DP) → Darkdramon, BlackWarGreymon (Reboot, Security A. +1) o WarGreymon (Reboot, Blocker).",
+        "A Blazing Storm of Metal! cuesta 1: todos tus Digimon con Reboot ganan +1000 DP y Blocker hasta el final del turno rival. Atacas, te reactivas en su turno y bloqueas. Si sale de la seguridad, el rival no puede atacarte ese turno.",
+        "Removal: Dark Roar ×3 y Baboongamon ×3 con Digi-Burst. Breath of the Gods baja a 2 (con BlackMachGaogamon y BlackWarGreymon ya no hace falta para tener Reboot). Izzy Izumi baja a 3."
       ]
     },
     {
@@ -3952,9 +4016,14 @@
           "name": "Gotsumon"
         },
         {
-          "qty": 4,
+          "qty": 2,
           "id": "BT4-065",
           "name": "Gotsumon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-061",
+          "name": "Commandramon"
         },
         {
           "qty": 4,
@@ -3962,14 +4031,19 @@
           "name": "Baboongamon"
         },
         {
-          "qty": 3,
+          "qty": 2,
           "id": "BT4-067",
           "name": "Sealsdramon"
         },
         {
-          "qty": 3,
+          "qty": 2,
           "id": "BT2-058",
           "name": "Guardromon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-062",
+          "name": "Mekanorimon"
         },
         {
           "qty": 4,
@@ -4012,29 +4086,40 @@
           "name": "Tai Kamiya"
         },
         {
-          "qty": 4,
+          "qty": 3,
           "id": "BT2-105",
           "name": "Spider Shooter"
         },
         {
           "qty": 2,
+          "id": "BT5-104",
+          "name": "Catastrophe Cannon"
+        },
+        {
+          "qty": 1,
           "id": "BT2-106",
           "name": "Infinity Cannon"
         },
         {
-          "qty": 2,
+          "qty": 1,
+          "id": "BT5-105",
+          "name": "Ultimate Flare"
+        },
+        {
+          "qty": 1,
           "id": "BT3-107",
           "name": "Looking Back on the Good Times"
         }
       ],
       "notes": [
-        "Lista teórica montada con el texto de las cartas: ninguna fuente publica todavía un mazo de De-Digivolve. Úsala como punto de partida y pruébala.",
-        "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
-        "De-Digivolve quita cartas empezando por la de arriba, la de nivel más alto: un WarGreymon con De-Digivolve 1 se queda en la carta que tenía debajo (su nivel 5). Nunca pasa del nivel 3. Así deshaces las digievoluciones del rival y le haces perder la memoria que invirtió.",
-        "Fuentes de De-Digivolve: Machinedramon (al jugarlo, De-Digivolve 2 a dos Digimon), Infermon P-015 (al jugarlo, De-Digivolve 1), Baboongamon (Digi-Burst: De-Digivolve 1 a un Digimon de coste 7 o menos) y las Options Spider Shooter ×4, Infinity Cannon (De-Digivolve 4) y Looking Back on the Good Times.",
-        "Remate: con el rival reducido a niveles bajos, Looking Back on the Good Times lo borra si se queda en coste 4 o menos, y tus Digimon grandes ganan los combates. Ojo: Machinedramon e Infermon P-015 solo hacen De-Digivolve si los juegas desde la mano (On Play), no al digievolucionar.",
-        "Mientras tanto aguantas con Blockers (Gotsumon, Sealsdramon, Guardromon, Andromon, Machinedramon, Craniamon, WarGreymon). ToyAgumon → MetalGreymon BT2-063 aporta Reboot para defender también. Joe Kido (BT3-095) da memoria si tienes un Blocker y Tai Kamiya (BT2-089) sube tu memoria a 3 para pagar a Machinedramon.",
-        "Los promos (P-015) se compran en la Tienda con monedas."
+        "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala. Actualizada con BD-05.",
+        "Sin cartas de mazos de inicio ni especiales (ST/SD/ED): todo sale de sobres o de la Tienda.",
+        "Plan: quitar niveles al rival con De-Digivolve (descartar las cartas de arriba de su pila) y aguantar con Blockers mientras Machinedramon y Craniamon cierran.",
+        "Novedades de BD-05: Catastrophe Cannon ×2 (De-Digivolve 2 por 4 de memoria; también desde la seguridad), Ultimate Flare ×1 (De-Digivolve 3 y borra todos los rivales de coste 3 o menos), Mekanorimon ×2 y Commandramon BT5-061 ×2.",
+        "Mekanorimon es un Blocker de nivel 4 con 6000 DP que se reactiva si gana el combate en el turno rival y sobrevive: bloquea dos veces. Commandramon BT5-061 es un Blocker de nivel 3 para los primeros turnos.",
+        "Joe Kido da 1 memoria por turno con un Blocker en juego y Craniamon hace que tus Blockers no puedan ser borrados por efectos rivales.",
+        "Salen 1 Spider Shooter, 1 Infinity Cannon, 1 Looking Back on the Good Times, 2 Gotsumon BT4-065, 1 Sealsdramon y 1 Guardromon.",
+        "El promo Infermon P-015 se compra en la Tienda con monedas."
       ]
     },
     {
@@ -4063,12 +4148,12 @@
           "name": "Gabumon"
         },
         {
-          "qty": 2,
-          "id": "BT3-020",
-          "name": "Patamon"
+          "qty": 3,
+          "id": "BT5-022",
+          "name": "Bulucomon"
         },
         {
-          "qty": 4,
+          "qty": 3,
           "id": "BT2-023",
           "name": "Gomamon"
         },
@@ -4078,9 +4163,14 @@
           "name": "Gomamon"
         },
         {
-          "qty": 4,
+          "qty": 3,
           "id": "BT3-023",
           "name": "Angemon"
+        },
+        {
+          "qty": 3,
+          "id": "BT5-025",
+          "name": "Paledramon"
         },
         {
           "qty": 3,
@@ -4089,46 +4179,46 @@
         },
         {
           "qty": 2,
-          "id": "BT2-025",
-          "name": "Ikkakumon"
-        },
-        {
-          "qty": 2,
           "id": "BT1-034",
           "name": "Ikkakumon"
         },
         {
-          "qty": 4,
+          "qty": 3,
           "id": "BD2-004",
           "name": "Sekkamon"
         },
         {
           "qty": 3,
+          "id": "BT5-028",
+          "name": "CrysPaledramon"
+        },
+        {
+          "qty": 2,
           "id": "BT3-026",
           "name": "MagnaAngemon"
         },
         {
-          "qty": 2,
-          "id": "BT4-028",
-          "name": "Piranimon"
+          "qty": 3,
+          "id": "BT5-032",
+          "name": "Hexeblaumon"
         },
         {
-          "qty": 4,
+          "qty": 3,
           "id": "BT2-031",
           "name": "Vikemon"
         },
         {
-          "qty": 2,
+          "qty": 1,
           "id": "BT4-034",
           "name": "Regalecusmon"
         },
         {
-          "qty": 2,
-          "id": "BT2-085",
-          "name": "Joe Kido"
+          "qty": 3,
+          "id": "BT5-088",
+          "name": "Sora Takenouchi & Joe Kido"
         },
         {
-          "qty": 2,
+          "qty": 1,
           "id": "BT1-086",
           "name": "Matt Ishida"
         },
@@ -4138,23 +4228,29 @@
           "name": "Death Parade Blaster"
         },
         {
-          "qty": 3,
+          "qty": 2,
           "id": "BT2-094",
           "name": "Arctic Blizzard"
         },
         {
           "qty": 2,
+          "id": "BT5-097",
+          "name": "Absolute Blast"
+        },
+        {
+          "qty": 1,
           "id": "BT4-101",
           "name": "I'll Drag You Into the Depths!"
         }
       ],
       "notes": [
-        "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala.",
-        "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
-        "A diferencia del De-Digivolve negro, el azul no toca la carta de arriba: descarta cartas de digievolución que están debajo (la de abajo del todo o la inmediatamente debajo). El Digimon rival se queda con su nivel y su DP, pero va perdiendo los efectos heredados y, al final, se queda sin fuentes.",
-        "Quitan fuentes: Gabumon P-003 al jugarlo; Bukamon, Angemon, Tenkomon, Ikkakumon BT2-025, MagnaAngemon y Piranimon como heredado al atacar; Matt Ishida BT1-086 (al jugar un Digimon azul), Regalecusmon (al atacar, y además robas y ganas memoria), Death Parade Blaster (hasta 2 a todos los Digimon rivales) y Arctic Blizzard (la que elijas).",
-        "Contra un Digimon sin fuentes: Vikemon gana +1000 DP y Security A. +1, Ikkakumon BT1-034 no puede ser bloqueado por ellos, Sekkamon BD2-004 se reactiva al atacar si el rival no tiene Digimon con fuentes, I'll Drag You Into the Depths! los borra al atacarlos, Gomamon BT2-023 cuesta 1 menos por cada uno y Upamon roba al atacar.",
-        "Memoria: Joe Kido (BT2-085) y el heredado de Gomamon P-004 dan 1 cada vez que se descarta una fuente rival; Matt Ishida (BT1-086) pone tu memoria a 3 al empezar el turno.",
+        "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala. Actualizada con BD-05.",
+        "Sin cartas de mazos de inicio ni especiales (ST/SD/ED): todo sale de sobres o de la Tienda.",
+        "Plan: dejar a los Digimon rivales sin fuentes. Vikemon gana +1000 DP y un chequeo extra si el rival tiene un Digimon sin fuentes, Sekkamon se reactiva y I'll Drag You Into the Depths! borra a lo que no tenga fuentes.",
+        "Novedades de BD-05: la línea Paledramon → CrysPaledramon → Hexeblaumon, Bulucomon, Sora Takenouchi & Joe Kido y Absolute Blast.",
+        "Paledramon descarta 2 fuentes de abajo al digievolucionar, CrysPaledramon descarta la de abajo de todos los rivales y Hexeblaumon descarta 2 al atacar. Mientras Hexeblaumon esté en juego, los Digimon rivales sin fuentes no pueden atacar ni bloquear.",
+        "Memoria: Sora & Joe da 2 al empezar tu turno si el rival tiene un Digimon sin fuentes y, cuando ataca uno de tus azules, se suspende para descartar 2 fuentes más. Bulucomon y el heredado de Gomamon P-004 dan 1 memoria cuando se descarta una fuente rival.",
+        "Absolute Blast descarta una fuente y manda al fondo del mazo a un Digimon rival sin fuentes. Salen los Ikkakumon BT2-025, 1 Patamon, Joe Kido BT2-085 y 1 Regalecusmon.",
         "Los promos (P-003, P-004) se compran en la Tienda con monedas."
       ]
     },
@@ -4249,14 +4345,20 @@
           "name": "Mad Dog Fire"
         },
         {
-          "qty": 3,
+          "qty": 1,
           "id": "BT1-097",
           "name": "Boring Storm"
+        },
+        {
+          "qty": 2,
+          "id": "P-036",
+          "name": "Blue Memory Boost!"
         }
       ],
       "notes": [
         "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala.",
         "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
+        "Cambios con BD-05: entran 2 Blue Memory Boost! (P-036) por 2 Boring Storm. Mira las 4 de arriba y añade un Digimon azul a la mano; luego queda en juego y con su Delay da 2 memorias. BD-05 no trae más piezas azules de Veemon fuera de ST-08.",
         "Plan: Veemon → Veedramon → AeroVeedramon → UlforceVeedramon BT2-032. Fuera de los starters solo existe esa UlforceVeedramon, así que va a 4 y el mazo gira alrededor de sus Tamers.",
         "UlforceVeedramon BT2-032 se reactiva cada vez que suspendes un Tamer azul y gana 1 memoria la primera vez que se reactiva en tu turno. Tai Kamiya (V-Tamer) y Rina Shinomiya se suspenden con sus propios efectos: cada uno es un ataque extra.",
         "Rina Shinomiya busca cartas con Vee en el nombre al jugarla; Davis pone la memoria a 3 al empezar el turno. The Ray of Victory devuelve un nivel 5 o menos y, con un Tamer azul, reactiva a uno de los tuyos.",
@@ -4351,19 +4453,30 @@
           "name": "DNA Digivolution - Hearts United"
         },
         {
-          "qty": 3,
+          "qty": 2,
           "id": "BT3-100",
           "name": "Death Parade Blaster"
         },
         {
-          "qty": 3,
+          "qty": 2,
           "id": "BT1-112",
           "name": "Dimension Scissor"
+        },
+        {
+          "qty": 1,
+          "id": "P-036",
+          "name": "Blue Memory Boost!"
+        },
+        {
+          "qty": 1,
+          "id": "P-038",
+          "name": "Green Memory Boost!"
         }
       ],
       "notes": [
         "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala.",
         "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
+        "Cambios con BD-05: entran Blue Memory Boost! (P-036) y Green Memory Boost! (P-038) por 1 Death Parade Blaster y 1 Dimension Scissor. Buscan un Digimon azul o verde entre las 4 de arriba y luego, con su Delay, dan 2 memorias.",
         "Las dos ramas del DNA: Veemon → ExVeemon (azul) y Wormmon → Stingmon (verde) acaban en Paildramon o Dinobeemon, y de ahí a Imperialdramon Dragon Mode con 2 de memoria menos.",
         "Imperialdramon azul (BT3-031) tiene Jamming y al digievolucionar reactiva a todos tus Digimon con Jamming (Veemon BT3-021, Paildramon, Dinobeemon): turno de varios ataques.",
         "Imperialdramon verde (BT3-111) tiene Piercing y se reactiva una vez por turno cuando gana una batalla; Dimension Scissor le da ese efecto a otro Digimon.",
@@ -4401,11 +4514,6 @@
           "qty": 4,
           "id": "BT2-021",
           "name": "Veemon"
-        },
-        {
-          "qty": 2,
-          "id": "BT1-029",
-          "name": "Gabumon"
         },
         {
           "qty": 4,
@@ -4466,11 +4574,17 @@
           "qty": 2,
           "id": "BT2-096",
           "name": "The Ray of Victory"
+        },
+        {
+          "qty": 2,
+          "id": "P-036",
+          "name": "Blue Memory Boost!"
         }
       ],
       "notes": [
         "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala.",
         "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
+        "Cambios con BD-05: entran 2 Blue Memory Boost! (P-036) por los 2 Gabumon BT1-029. Buscan un Digimon azul entre las 4 de arriba y luego, con su Delay, dan 2 memorias para el siguiente Imperialdramon o UlforceVeedramon.",
         "Sí se pueden juntar: los dos salen de Veemon. Rama Imperial: Veemon → ExVeemon → Paildramon → Imperialdramon Dragon Mode. Rama Ulforce: Veemon → Veedramon → AeroVeedramon → UlforceVeedramon. Todo es azul.",
         "La gracia es la reactivación en cadena: Imperialdramon reactiva a todo lo que tenga Jamming (Veemon BT3-021, Paildramon) y UlforceVeedramon BT2-032 se reactiva cada vez que suspendes un Tamer azul (Tai V-Tamer, Rina). AeroVeedramon BT2-028 reactiva a otro azul al digievolucionar.",
         "Rina busca cartas con Vee en el nombre: sirve para las dos ramas (Veemon, ExVeemon, Veedramon, AeroVeedramon, UlforceVeedramon). Davis pone la memoria a 3.",
@@ -4514,12 +4628,17 @@
           "name": "Greymon"
         },
         {
-          "qty": 3,
+          "qty": 2,
           "id": "BT4-067",
           "name": "Sealsdramon"
         },
         {
           "qty": 2,
+          "id": "BT5-062",
+          "name": "Mekanorimon"
+        },
+        {
+          "qty": 1,
           "id": "BT4-068",
           "name": "Baboongamon"
         },
@@ -4530,13 +4649,13 @@
         },
         {
           "qty": 2,
-          "id": "BT3-071",
-          "name": "MetalMamemon"
+          "id": "BT5-068",
+          "name": "BlackMachGaogamon"
         },
         {
           "qty": 2,
-          "id": "BT2-061",
-          "name": "Andromon"
+          "id": "BT3-071",
+          "name": "MetalMamemon"
         },
         {
           "qty": 4,
@@ -4544,12 +4663,17 @@
           "name": "WarGreymon"
         },
         {
-          "qty": 3,
+          "qty": 2,
+          "id": "BT5-069",
+          "name": "BlackWarGreymon"
+        },
+        {
+          "qty": 2,
           "id": "BT3-075",
           "name": "Craniamon"
         },
         {
-          "qty": 2,
+          "qty": 1,
           "id": "BT2-066",
           "name": "Machinedramon"
         },
@@ -4570,27 +4694,23 @@
         },
         {
           "qty": 3,
-          "id": "BT3-105",
-          "name": "Breath of the Gods"
+          "id": "BT5-103",
+          "name": "A Blazing Storm of Metal!"
         },
         {
           "qty": 2,
-          "id": "BT3-107",
-          "name": "Looking Back on the Good Times"
+          "id": "BT3-105",
+          "name": "Breath of the Gods"
         }
       ],
       "notes": [
-        "Mazo diseñado sin mirar el meta: elegido carta a carta por sus efectos, heredados, Tamers y Options. No existe un mazo imbatible, pero este busca que el rival no tenga por dónde romperlo. Pruébalo y ajústalo.",
-        "Sin cartas de mazos de inicio (ST/SD): todo sale de sobres o de la Tienda.",
-        "Idea: un muro de Blockers que se levantan en el turno rival (Reboot) y que no se pueden borrar con efectos, y un remate que no se puede quitar de en medio de forma definitiva: Millenniummon.",
-        "La pieza central es Craniamon: mientras esté en juego, ninguno de tus Digimon con Blocker puede ser borrado por efectos del rival. WarGreymon BT2-065 es Blocker con Reboot: bloquea, se levanta en el turno rival y vuelve a bloquear. Machinedramon, Andromon, Sealsdramon y Gotsumon también son Blockers.",
-        "Pila de Reboot: Kapurimon → ToyAgumon (heredado: Reboot) → Greymon BT2-057 (con Reboot gana Jamming) → MetalGreymon BT2-063 (Reboot; heredado: con Reboot, Security A. +1) → WarGreymon. Cualquier Digimon encima de esa pila ataca con un chequeo extra y sigue defendiendo en el turno rival.",
-        "Remate: Millenniummon (nivel 7, digievoluciona desde un nivel 6 negro) manda un Digimon rival al fondo del mazo al digievolucionar, y si lo borran con fuentes debajo vuelve a salir gratis del cementerio. Si aun así termina en el cementerio, MetalMamemon lo devuelve a tu mano al digievolucionar (Millenniummon tiene el rasgo Virus).",
-        "Disrupción: Chuumon impide al rival ganar memoria salvo con Tamers (corta Hammer Spark, Blinding Ray, Gravity Crush, Digimon que ganan memoria al atacar, UlforceVeedramon, Lilithmon...). Machinedramon (al jugarlo desde la mano) y Baboongamon hacen De-Digivolve, y Looking Back on the Good Times deshace y borra lo que se quede en coste 4 o menos.",
-        "Breath of the Gods da Reboot y hace que tu Digimon no pueda perder DP ni volver a la mano o al mazo: cubre a Millenniummon o a un atacante clave contra el azul (devoluciones) y el amarillo (-DP). En seguridad, impide que el rival ataque al jugador ese turno.",
-        "Memoria: Tai Kamiya BT2-089 pone tu memoria a 3 al empezar el turno y da +1000 DP a tus negros en el turno rival; Joe Kido BT3-095 da 1 memoria al empezar tu turno si tienes un Blocker. Los dos se juegan gratis si salen en seguridad.",
-        "Puntos débiles: Piercing y ataques a Digimon suspendidos siguen haciendo daño, y las devoluciones al mazo o a la mano (no son borrar) saltan la protección de Craniamon; ahí es donde entra Breath of the Gods.",
-        "Los promos no hacen falta: todas las cartas salen de sobres."
+        "Lista teórica montada con el texto de las cartas. Úsala como punto de partida y pruébala. Actualizada con BD-05.",
+        "Sin cartas de mazos de inicio ni especiales (ST/SD/ED): todo sale de sobres o de la Tienda.",
+        "Plan: aguantar con Blockers y Reboot (te reactivas en el turno rival) hasta cerrar con Millenniummon, que manda al fondo del mazo a un Digimon rival al digievolucionar y vuelve desde la papelera al ser borrado.",
+        "Novedades de BD-05: Mekanorimon ×2, BlackMachGaogamon ×2, BlackWarGreymon ×2 y A Blazing Storm of Metal! ×3.",
+        "A Blazing Storm of Metal! (1 de memoria) da +1000 DP y Blocker a todos tus Digimon con Reboot hasta el final del turno rival: WarGreymon, BlackWarGreymon, BlackMachGaogamon, MetalGreymon y MetalMamemon atacan y además defienden. Si sale de la seguridad, el rival no te puede atacar ese turno.",
+        "BlackWarGreymon (Reboot, Security A. +1) y BlackMachGaogamon (Reboot, +2000 DP heredado) suben la presión sin perder la defensa. Mekanorimon bloquea y se reactiva si sobrevive.",
+        "Salen Andromon, Looking Back on the Good Times, 1 Machinedramon, 1 Craniamon, 1 Sealsdramon y 1 Baboongamon."
       ]
     },
     {
@@ -4680,8 +4800,8 @@
         },
         {
           "qty": 2,
-          "id": "BT2-085",
-          "name": "Joe Kido"
+          "id": "BT5-088",
+          "name": "Sora Takenouchi & Joe Kido"
         },
         {
           "qty": 2,
@@ -4702,9 +4822,10 @@
       "notes": [
         "Mejora del mazo de Renamon/Yukinamon que viene por defecto (starter SD-02). Lista teórica: pruébala y ajústala.",
         "Se quedan las cartas del starter que ya tienes (Viximon, Renamon, Tenkomon, Sekkamon, Yukinamon, Valner Dragnogh y Pale Death, todas con código SD02). Todo lo que se añade sale de sobres o de la Tienda: ninguna carta de otros starters (ST).",
+        "Cambios con BD-05: Sora Takenouchi & Joe Kido (BT5-088) sustituye a los 2 Joe Kido BT2-085. Da 2 memorias al empezar tu turno si el rival tiene un Digimon sin fuentes (lo normal contra este mazo) y, cuando ataca uno de tus azules, se suspende para descartar 2 fuentes más.",
         "Plan: vaciar las fuentes del rival. Yukinamon compara número de fuentes en vez de DP, así que un rival sin fuentes pierde cualquier combate contra ella aunque tenga mucho más DP.",
         "Lo que añade cada mejora: Yukinamon BD2-005 descarta 3 fuentes al digievolucionar y da Blocker a uno de los tuyos hasta el final del turno rival. Renamon BD2-002 busca una carta ALYSION (Valner, Pale Death...) entre las 5 de arriba. Valner BD2-008 te da 1 memoria al empezar cada fase principal y Piercing a un ALYSION azul. Sekkamon BD2-004 y Tenkomon BD2-003 descartan fuentes y reactivan como heredados.",
-        "Motor de memoria y robo: cada vez que se descarta una fuente rival, Joe Kido (BT2-085) y el heredado de Gomamon P-004 dan 1 memoria, y Viximon BD2-001 roba 1. Este mazo descarta fuentes casi en cada acción, así que se paga solo.",
+        "Motor de memoria y robo: cada vez que se descarta una fuente rival, el heredado de Gomamon P-004 da 1 memoria, y Viximon BD2-001 roba 1. Este mazo descarta fuentes casi en cada acción, así que se paga solo.",
         "Más fuentes fuera: Gabumon P-003 y Renamon SD02-02 al jugarlos, Angemon como heredado al atacar, Valner SD02-06 (2 de abajo) y las Options Death Parade Blaster (hasta 2 a todos los rivales) y Arctic Blizzard (la que elijas, +2000 DP).",
         "Cuando el rival se queda sin fuentes, Sekkamon se reactiva al atacar y Valner le da Piercing: dos ataques que además chequean seguridad.",
         "Salen las cartas de otros starters que usan las listas del meta (Hammer Spark, Cocytus Breath, Grizzlymon y Gomamon de ST-02).",
