@@ -21,8 +21,13 @@ for d in meta.get("extraDecks", []):
 
 # Mazos de entrada (EN) con lista en meta.json (shop.entryDecks[].list): sustituyen a los de packs.json,
 # que para EN-01/EN-03 traían los mazos físicos ST-7/ST-8, no los del juego.
+# Lo mismo para los mazos de inicio (shop.starterLists) y los del Modo Historia (shop.storyLists).
 packByCode = {p["code"]: p for p in packs}
-for d in meta.get("shop", {}).get("entryDecks", []):
+shop = meta.get("shop", {})
+premades = [dict(d, kind="entry") for d in shop.get("entryDecks", [])]
+premades += [dict(d, code=code, kind="starter", name=(packByCode.get(code) or {}).get("name", code)) for code, d in shop.get("starterLists", {}).items()]
+premades += [dict(d, code=code, kind="story") for code, d in shop.get("storyLists", {}).items()]
+for d in premades:
     lst = d.get("list")
     if not lst:
         continue
@@ -39,16 +44,17 @@ for d in meta.get("shop", {}).get("entryDecks", []):
         byId[cid].setdefault("packs", [])
         if code not in byId[cid]["packs"]:
             byId[cid]["packs"].append(code)
-    pack = {"code": code, "name": d["name"], "kind": "entry", "description": old["description"] if old else "",
+    pack = {"code": code, "name": d["name"], "kind": d["kind"], "description": old["description"] if old else "",
             "info": old["info"] if old else "", "rates": [], "cards": ids,
-            "list": [{"id": cid, "qty": q} for cid, q in rows], "source": d.get("source", "")}
+            "list": [{"id": cid, "qty": q} for cid, q in rows], "source": d.get("source", ""),
+            "deckCode": d.get("deckCode")}
     if old:
         packs[packs.index(old)] = pack
     else:
         packs.append(pack)
     packByCode[code] = pack
     print(f"{code}: {sum(q for _, q in lst['main'])} + {sum(q for _, q in lst['eggs'])} huevos, {len(ids)} cartas distintas")
-packs.sort(key=lambda p: (["booster", "starter", "entry"].index(p["kind"]), p["code"]))
+packs.sort(key=lambda p: (["booster", "starter", "entry", "story"].index(p["kind"]), p["code"]))
 
 # Sobres prioritarios de cada arquetipo: los que contienen sus cartas clave,
 # ordenados por el valor en CP de esas cartas (lo más caro de conseguir primero).
@@ -63,11 +69,12 @@ for a in meta["archetypes"]:
 
 # Mazos -> arquetipo (por nombre del mazo)
 for d in decks:
-    d["archetype_id"] = None
+    # Gana la coincidencia más larga: «Omnimon Zwart Defeat» antes que «Omnimon».
+    d["archetype_id"], best = None, 0
     for a in meta["archetypes"]:
-        if any(m.lower() in d["name"].lower() for m in a.get("deckMatch", [])):
-            d["archetype_id"] = a["id"]
-            break
+        for m in a.get("deckMatch", []):
+            if m.lower() in d["name"].lower() and len(m) > best:
+                d["archetype_id"], best = a["id"], len(m)
     cp = 0
     unknown = 0
     curve = defaultdict(int)

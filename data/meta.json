@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "season": "Ranked Temporada 2 · Pool BD-01 a BD-05",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "id": "g8",
       "name": "Game8",
       "url": "https://game8.co/games/Digimon-Alysion/archives/557342",
-      "date": "2026-12",
+      "date": "2026-12-28",
       "method": "Tier list editorial con códigos de mazo; actualizada varias veces en diciembre."
     },
     {
@@ -181,7 +181,8 @@
         }
       ],
       "deckMatch": [
-        "Black Zephagamon"
+        "Black Zephagamon",
+        "Zephagamon"
       ]
     },
     {
@@ -233,7 +234,8 @@
         }
       ],
       "deckMatch": [
-        "Green Nidhoggmon"
+        "Green Nidhoggmon",
+        "Nidhoggmon"
       ]
     },
     {
@@ -290,7 +292,8 @@
         }
       ],
       "deckMatch": [
-        "Red Rubeusdramon"
+        "Red Rubeusdramon",
+        "Rubeusdramon Security"
       ]
     },
     {
@@ -560,7 +563,9 @@
       ],
       "deckMatch": [
         "Omnimon",
-        "Red Blitz"
+        "Red Blitz",
+        "Greymon Midrange",
+        "Red Greymon"
       ]
     },
     {
@@ -611,7 +616,8 @@
         }
       ],
       "deckMatch": [
-        "Anubismon"
+        "Anubismon",
+        "Lucemon"
       ]
     },
     {
@@ -845,7 +851,8 @@
         }
       ],
       "deckMatch": [
-        "HerculesKabuterimon"
+        "HerculesKabuterimon",
+        "MegaGargomon"
       ]
     },
     {
@@ -1270,7 +1277,9 @@
           "source": "g8"
         }
       ],
-      "deckMatch": []
+      "deckMatch": [
+        "Chaosmon Suspension"
+      ]
     },
     {
       "id": "mastemon",
@@ -1305,7 +1314,9 @@
           "source": "g8"
         }
       ],
-      "deckMatch": []
+      "deckMatch": [
+        "Mastemon"
+      ]
     },
     {
       "id": "volcanicdramon",
@@ -1336,7 +1347,9 @@
           "source": "g8"
         }
       ],
-      "deckMatch": []
+      "deckMatch": [
+        "Volcanicdramon"
+      ]
     },
     {
       "id": "ragnaloardmon",
@@ -1396,7 +1409,9 @@
           "source": "g8"
         }
       ],
-      "deckMatch": []
+      "deckMatch": [
+        "Cerberusmon"
+      ]
     },
     {
       "id": "blastmon",
@@ -1423,7 +1438,9 @@
       ],
       "packs": [],
       "deckCodes": [],
-      "deckMatch": []
+      "deckMatch": [
+        "Blastmon"
+      ]
     },
     {
       "id": "shoutmon-dx",
@@ -1463,7 +1480,8 @@
       ],
       "deckCodes": [],
       "deckMatch": [
-        "Shoutmon DX"
+        "Shoutmon DX",
+        "Shoutmon Blitz"
       ]
     },
     {
@@ -1555,6 +1573,281 @@
       "deckMatch": [
         "LordKnightmon"
       ]
+    },
+    {
+      "id": "omnimon-alysion",
+      "name": "Omnimon ALYSION Rojo",
+      "colors": [
+        "Red"
+      ],
+      "keyCard": "BD1-006",
+      "style": "Midrange / Eliminación",
+      "tiers": {
+        "g8": "A"
+      },
+      "cp": {
+        "g8": 9880
+      },
+      "summary": "El paquete rojo de ALYSION (Gemmon, Liskmon, Reptilimon, Rubeusdramon) con Omnimon de remate. Kanata Hondo sube el límite de DP de sus efectos de eliminación y asegura memoria.",
+      "plan": "Juega Kanata Hondo (SD01-06) lo antes posible: sube el DP que pueden borrar tus Digimon y te deja con al menos 3 de memoria al empezar la fase principal. Digievoluciona y ataca para disparar los borrados de Liskmon, Reptilimon y Rubeusdramon, y remata con Rubeusdramon u Omnimon BT1-084.",
+      "strengths": [
+        "Paquete rojo de ALYSION muy consistente.",
+        "Kanata Hondo amplía el rango de DP que puedes borrar.",
+        "Doble remate: Rubeusdramon y Omnimon."
+      ],
+      "weaknesses": [
+        "Sus Digimon flojean cuando no tienen nada que borrar.",
+        "Depende de Kanata Hondo para subir el DP.",
+        "Rookie Rush lo puede desbordar."
+      ],
+      "keyCards": [
+        "BD1-006",
+        "SD01-05",
+        "BT1-084",
+        "SD01-06",
+        "BD1-005"
+      ],
+      "packs": [
+        "BD-01",
+        "BD-03"
+      ],
+      "deckCodes": [
+        {
+          "code": "100749418",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": [
+        "Omnimon Alysion"
+      ]
+    },
+    {
+      "id": "magnadramon",
+      "name": "Magnadramon Control de Seguridad",
+      "colors": [
+        "Yellow",
+        "Purple"
+      ],
+      "keyCard": "BT2-039",
+      "style": "Control de seguridad",
+      "tiers": {
+        "g8": "A"
+      },
+      "cp": {
+        "g8": 13880
+      },
+      "summary": "Control amarillo con toques morados: Magnadramon recupera seguridad, Purge Shine y Mistymon limpian Digimon pequeños, y Mastemon con Kari prepara el remate con BushiAgumon.",
+      "plan": "Monta tus Tamers (T.K. Takaishi, Kari Kamiya, Mimi) y limpia atacantes pequeños con Purge Shine y Mistymon. Con 3 o menos cartas de seguridad, Magnadramon recupera 2. Para cerrar, Mastemon tira la última carta de seguridad del rival y trae de vuelta a BushiAgumon para el ataque final.",
+      "strengths": [
+        "Magnadramon recupera 2 cartas de seguridad.",
+        "Barridos de Digimon de poco DP contra mazos agresivos.",
+        "Remate con solo 3 de memoria usando Mastemon y Kari."
+      ],
+      "weaknesses": [
+        "Jugar Magnadramon directamente cuesta 11 de memoria.",
+        "Las Options moradas se atascan sin Digimon o Tamer morado en mesa.",
+        "Los efectos que impiden ganar memoria cortan sus combos."
+      ],
+      "keyCards": [
+        "BT2-039",
+        "BT3-090",
+        "BT1-061",
+        "BT4-097",
+        "BT4-106"
+      ],
+      "packs": [
+        "BD-02",
+        "BD-03",
+        "BD-01",
+        "BD-04"
+      ],
+      "deckCodes": [],
+      "deckMatch": [
+        "Magnadramon Security Control",
+        "Magnadramon"
+      ]
+    },
+    {
+      "id": "gaomon",
+      "name": "Gaomon Digi-Burst Azul",
+      "colors": [
+        "Blue"
+      ],
+      "keyCard": "BT4-032",
+      "style": "Quitar fuentes / Tempo",
+      "tiers": {
+        "g8": "B"
+      },
+      "cp": {
+        "g8": 7760
+      },
+      "summary": "Línea azul de Gaomon que quita fuentes de digievolución y devuelve Digimon a la mano del rival con Digi-Burst, hasta llegar a Omnimon.",
+      "plan": "Thomas H. Norstein reactiva un Digimon con «Gao» en el nombre, así que MachGaogamon ataca dos veces. Joe Kido da 1 de memoria cuando quitas una fuente rival. Ve quitando fuentes y devolviendo Digimon pequeños mientras subes a Omnimon, que asegura la mesa.",
+      "strengths": [
+        "Quita fuentes incluso a Digimon de nivel alto.",
+        "Gana tempo devolviendo Digimon a la mano.",
+        "Omnimon como remate."
+      ],
+      "weaknesses": [
+        "No puede devolver Digimon grandes a la mano.",
+        "Para quitar amenazas grandes depende de llegar a Omnimon.",
+        "Le cuesta remontar si va por detrás."
+      ],
+      "keyCards": [
+        "BT4-032",
+        "BT4-033",
+        "BT4-093",
+        "BT2-085",
+        "BT1-084"
+      ],
+      "packs": [
+        "BD-04",
+        "BD-01"
+      ],
+      "deckCodes": [
+        {
+          "code": "100745752",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": [
+        "Gaomon Digiburst",
+        "MirageGaogamon"
+      ]
+    },
+    {
+      "id": "purge-shine",
+      "name": "Purge Shine Control Amarillo",
+      "colors": [
+        "Yellow"
+      ],
+      "keyCard": "BT4-106",
+      "style": "Control / Barrido",
+      "tiers": {
+        "g8": "C"
+      },
+      "cp": {
+        "g8": 10720
+      },
+      "summary": "Control amarillo de partida larga: Purge Shine resta 3000 DP a todos los Digimon rivales, Rasielmon recupera seguridad y Chaosmon: Valdur Arm se encarga de las amenazas grandes.",
+      "plan": "Usa Purge Shine cuando el rival llene la mesa de Digimon baratos (Rookie Rush). Rasielmon recupera seguridad mientras deja una amenaza en mesa. Contra Digimon grandes, Chaosmon: Valdur Arm. WarGreymon BT4-048 y Tai Kamiya aportan presión.",
+      "strengths": [
+        "Barre Digimon pequeños con Purge Shine.",
+        "Chaosmon: Valdur Arm frena a los Digimon grandes.",
+        "Manipula su propia pila de seguridad."
+      ],
+      "weaknesses": [
+        "Pensado para el final de partida: sufre contra los rush.",
+        "Cuello de botella en nivel 5 (solo 4 cartas).",
+        "Purge Shine no sirve contra Digimon grandes."
+      ],
+      "keyCards": [
+        "BT4-106",
+        "BT4-047",
+        "BT4-091",
+        "BT4-048",
+        "BT4-094"
+      ],
+      "packs": [
+        "BD-04",
+        "BD-03"
+      ],
+      "deckCodes": [
+        {
+          "code": "100749203",
+          "source": "g8"
+        }
+      ],
+      "deckMatch": [
+        "Purge Shine"
+      ]
+    },
+    {
+      "id": "omnimon-zwart-defeat",
+      "name": "Omnimon Zwart Defeat Negro",
+      "colors": [
+        "Black"
+      ],
+      "keyCard": "BT5-112",
+      "style": "Control / Blockers",
+      "tiers": {},
+      "cp": {},
+      "outlook": {
+        "label": "Nuevo BD-05",
+        "text": "Llegó con BD-05 (23-12-2026). Game8 lo tiene «por clasificar»."
+      },
+      "summary": "Control negro de Blockers protegido por Craniamon, con Omnimon Zwart y Omnimon Zwart Defeat (Secreta de BD-05) como remates que también eliminan Tamers.",
+      "plan": "Digievoluciona rápido a Craniamon: tus Digimon con Blocker no pueden ser borrados por efectos rivales. Frena la partida con muchos Blockers (ToyAgumon con Reboot, Andromon, MetalMamemon) y elimina amenazas con Atomic Ray y All Delete. Remata con Omnimon Zwart, Omnimon Zwart Defeat, Machinedramon o Millenniummon.",
+      "strengths": [
+        "Craniamon hace muy difícil quitar sus Blockers.",
+        "Omnimon Zwart Defeat puede eliminar Tamers.",
+        "Ralentiza mucho la partida."
+      ],
+      "weaknesses": [
+        "Muchos de sus Blockers tienen poco DP.",
+        "Rookie Rush con Digimon bien armados lo castiga.",
+        "No tiene forma de recuperar seguridad."
+      ],
+      "keyCards": [
+        "BT5-112",
+        "BT5-087",
+        "BT3-075",
+        "BT2-066",
+        "BT5-110"
+      ],
+      "packs": [
+        "BD-05",
+        "BD-03",
+        "BD-02"
+      ],
+      "deckCodes": [],
+      "deckMatch": [
+        "Omnimon Zwart Defeat",
+        "Craniamon"
+      ]
+    },
+    {
+      "id": "jokermon",
+      "name": "Jokermon / Tactimon Morado",
+      "colors": [
+        "Purple"
+      ],
+      "keyCard": "BD5-008",
+      "style": "Reanimación",
+      "tiers": {},
+      "cp": {},
+      "outlook": {
+        "label": "Nuevo BD-05",
+        "text": "Llegó con BD-05 (23-12-2026). Game8 lo tiene «por clasificar»."
+      },
+      "summary": "Mazo morado de reanimación: Tactimon (exclusivo de ALYSION) se reactiva al digievolucionar y saca un nivel 3 desde la papelera en cada ataque; Jokermon y BlackWarGrowlmon reciclan Digimon, y Millenniummon remata.",
+      "plan": "Llega pronto a Tactimon: al digievolucionar se reactiva, así que ataca dos veces ese turno, y cada ataque devuelve a la mesa un Digimon de nivel 3 de la papelera. Jokermon, BlackWarGrowlmon y Revive From the Darkness! recuperan Digimon; las Options y los Digimon borrados dan memoria. Remata con Millenniummon o Mastemon.",
+      "strengths": [
+        "Devuelve una y otra vez Digimon de nivel bajo desde la papelera.",
+        "Gana memoria extra al usar Options o perder Digimon.",
+        "Dos remates fuertes: Millenniummon y Tactimon."
+      ],
+      "weaknesses": [
+        "Flojo si la papelera está vacía.",
+        "Débil contra mazos agresivos.",
+        "Casi no recupera seguridad."
+      ],
+      "keyCards": [
+        "BD5-008",
+        "BT5-078",
+        "BT5-079",
+        "BT2-083",
+        "BT5-107"
+      ],
+      "packs": [
+        "BD-05",
+        "BD-02",
+        "BD-03"
+      ],
+      "deckCodes": [],
+      "deckMatch": [
+        "Jokermon"
+      ]
     }
   ],
   "rules": {
@@ -1579,7 +1872,7 @@
     ]
   },
   "shop": {
-    "updated": "2026-12-06",
+    "updated": "2026-12-28",
     "sources": [
       {
         "name": "Game8 · Shop Guide",
@@ -1600,12 +1893,24 @@
       {
         "name": "MetaAlysion (cartas marcadas como «Shop card»)",
         "url": "https://metaalysion.com"
+      },
+      {
+        "name": "Game8 · Best Starter Decks",
+        "url": "https://game8.co/games/Digimon-Alysion/archives/634886"
+      },
+      {
+        "name": "Game8 · Best Entry Decks",
+        "url": "https://game8.co/games/Digimon-Alysion/archives/639393"
+      },
+      {
+        "name": "simbozz.gg · Season 02 Update",
+        "url": "https://simbozz.gg/news/digimon-alysion-season-02-update-december-23-2026"
       }
     ],
     "where": "Botón Tienda (Shop), abajo a la derecha de la pantalla de inicio. Las categorías están en las pestañas de la izquierda.",
     "sells": [
-      "Mazos de inicio (ST) y de entrada (EN), como llaves de misiones de mazo: 250 DigiGems cada uno.",
-      "Cartas promo (P-001 a P-027): se pagan con monedas, desde 500 por copia. No salen en sobres ni se pueden crear con CP.",
+      "Mazos de inicio (ST-01 a ST-08) y de entrada (EN-01 a EN-09), como llaves de misiones de mazo: 250 DigiGems cada uno. ST-07 Gallantmon y ST-08 UlforceVeedramon llegaron con la Temporada 2 (23-12-2026).",
+      "Cartas promo (P-001 a P-040; de P-028 a P-040 desde la Temporada 2): se pagan con monedas, desde 500 por copia. No salen en sobres ni se pueden crear con CP.",
       "Cartas restringidas: 1 copia por cuenta, por monedas (es el máximo que se puede llevar en un mazo).",
       "Pase de batalla premium: 750 DigiGems, o 1.700 DigiGems con 20.000 de EXP del pase y 1 Upgrade Chip.",
       "Fundas (sleeves) y paquetes de DigiGems."
@@ -1618,7 +1923,9 @@
       "ST-04": "A",
       "ST-06": "A",
       "ST-02": "B",
-      "ST-03": "B"
+      "ST-03": "B",
+      "ST-07": "B",
+      "ST-08": "A"
     },
     "entryDecks": [
       {
@@ -2006,34 +2313,462 @@
         "code": "EN-05",
         "name": "Gomamon",
         "mission": "Quedarte la mano inicial",
-        "tier": "B"
+        "tier": "B",
+        "list": {
+          "main": [
+            [
+              "BT1-030",
+              2
+            ],
+            [
+              "BT2-023",
+              4
+            ],
+            [
+              "ST2-02",
+              4
+            ],
+            [
+              "P-004",
+              4
+            ],
+            [
+              "BT1-034",
+              2
+            ],
+            [
+              "BT1-037",
+              3
+            ],
+            [
+              "BT2-025",
+              3
+            ],
+            [
+              "ST2-07",
+              3
+            ],
+            [
+              "BT1-041",
+              2
+            ],
+            [
+              "BT2-027",
+              4
+            ],
+            [
+              "ST2-09",
+              2
+            ],
+            [
+              "BT2-031",
+              2
+            ],
+            [
+              "BT4-034",
+              2
+            ],
+            [
+              "ST2-10",
+              2
+            ],
+            [
+              "BT2-085",
+              4
+            ],
+            [
+              "BT1-086",
+              2
+            ],
+            [
+              "BT2-094",
+              2
+            ],
+            [
+              "ST2-13",
+              1
+            ],
+            [
+              "ST2-14",
+              2
+            ]
+          ],
+          "eggs": [
+            [
+              "BT4-002",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/649214",
+        "deckCode": null
       },
       {
         "code": "EN-06",
         "name": "ShineGreymon",
         "mission": "Participar en 1 combate",
-        "tier": "S"
+        "tier": "S",
+        "list": {
+          "main": [
+            [
+              "BT1-010",
+              4
+            ],
+            [
+              "BT3-007",
+              2
+            ],
+            [
+              "BT4-008",
+              4
+            ],
+            [
+              "P-009",
+              4
+            ],
+            [
+              "BT1-015",
+              2
+            ],
+            [
+              "BT3-011",
+              2
+            ],
+            [
+              "BT4-012",
+              4
+            ],
+            [
+              "P-010",
+              4
+            ],
+            [
+              "BT1-023",
+              2
+            ],
+            [
+              "BT4-017",
+              2
+            ],
+            [
+              "BD3-002",
+              3
+            ],
+            [
+              "BT4-019",
+              2
+            ],
+            [
+              "BT4-020",
+              4
+            ],
+            [
+              "BT4-092",
+              4
+            ],
+            [
+              "BT2-084",
+              3
+            ],
+            [
+              "ST1-13",
+              2
+            ],
+            [
+              "BT4-100",
+              2
+            ]
+          ],
+          "eggs": [
+            [
+              "ST1-01",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/648196",
+        "deckCode": null
       },
       {
         "code": "EN-07",
         "name": "Palmon",
         "mission": "Robar 1 carta",
-        "tier": "A"
+        "tier": "A",
+        "list": {
+          "main": [
+            [
+              "BT1-066",
+              2
+            ],
+            [
+              "BT1-067",
+              4
+            ],
+            [
+              "BT4-052",
+              2
+            ],
+            [
+              "ST4-03",
+              2
+            ],
+            [
+              "ST4-04",
+              4
+            ],
+            [
+              "BT1-071",
+              2
+            ],
+            [
+              "BT4-054",
+              4
+            ],
+            [
+              "ST4-06",
+              4
+            ],
+            [
+              "BT1-079",
+              2
+            ],
+            [
+              "ST4-10",
+              2
+            ],
+            [
+              "BD1-009",
+              4
+            ],
+            [
+              "BT1-082",
+              2
+            ],
+            [
+              "BT2-049",
+              2
+            ],
+            [
+              "BT4-060",
+              2
+            ],
+            [
+              "ST4-12",
+              2
+            ],
+            [
+              "BT1-089",
+              4
+            ],
+            [
+              "BT4-095",
+              2
+            ],
+            [
+              "P-021",
+              2
+            ],
+            [
+              "BT1-110",
+              2
+            ]
+          ],
+          "eggs": [
+            [
+              "BT1-007",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/649874",
+        "deckCode": null
       },
       {
         "code": "EN-08",
         "name": "Devimon & Myotismon",
         "mission": "Digievolucionar 1 Digimon",
-        "tier": "B"
+        "tier": "B",
+        "list": {
+          "main": [
+            [
+              "BT2-067",
+              4
+            ],
+            [
+              "BT2-070",
+              4
+            ],
+            [
+              "BT3-077",
+              2
+            ],
+            [
+              "P-017",
+              4
+            ],
+            [
+              "BT2-072",
+              3
+            ],
+            [
+              "BT2-074",
+              2
+            ],
+            [
+              "ST6-08",
+              2
+            ],
+            [
+              "P-018",
+              4
+            ],
+            [
+              "BT2-075",
+              2
+            ],
+            [
+              "BD2-007",
+              3
+            ],
+            [
+              "P-019",
+              3
+            ],
+            [
+              "BT2-079",
+              2
+            ],
+            [
+              "BT2-080",
+              2
+            ],
+            [
+              "BT3-089",
+              2
+            ],
+            [
+              "P-020",
+              2
+            ],
+            [
+              "BT2-090",
+              3
+            ],
+            [
+              "BT2-108",
+              2
+            ],
+            [
+              "BT2-110",
+              4
+            ]
+          ],
+          "eggs": [
+            [
+              "BT3-006",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/648871",
+        "deckCode": null
       },
       {
         "code": "EN-09",
         "name": "Diaboromon",
         "mission": "Pagar 1 o más de memoria",
-        "tier": "B"
+        "tier": "B",
+        "list": {
+          "main": [
+            [
+              "BT2-053",
+              2
+            ],
+            [
+              "BT2-054",
+              2
+            ],
+            [
+              "BT2-055",
+              4
+            ],
+            [
+              "P-013",
+              4
+            ],
+            [
+              "BT2-057",
+              4
+            ],
+            [
+              "BT2-059",
+              4
+            ],
+            [
+              "BT3-067",
+              2
+            ],
+            [
+              "P-014",
+              2
+            ],
+            [
+              "BT2-062",
+              2
+            ],
+            [
+              "BT2-063",
+              4
+            ],
+            [
+              "P-015",
+              2
+            ],
+            [
+              "BT2-064",
+              2
+            ],
+            [
+              "BT2-082",
+              2
+            ],
+            [
+              "P-016",
+              2
+            ],
+            [
+              "BT4-096",
+              2
+            ],
+            [
+              "BT3-105",
+              2
+            ],
+            [
+              "BT2-106",
+              2
+            ],
+            [
+              "BT2-105",
+              3
+            ],
+            [
+              "BD2-010",
+              3
+            ]
+          ],
+          "eggs": [
+            [
+              "BT2-006",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/648812",
+        "deckCode": null
       }
     ],
-    "entryNote": "Los mazos de entrada se construyen con cartas de los sobres, de los mazos de inicio y algunas promo. Listas de EN-01 a EN-04 según Game8; de EN-05 a EN-09 aún no hay una lista completa en fuentes accesibles.",
+    "entryNote": "Los mazos de entrada se construyen con cartas de los sobres, de los mazos de inicio y algunas promo. Las listas de EN-01 a EN-09 son las de Game8.",
     "promoPrice": "desde 500 monedas por copia",
     "promoAlsoIn": {
       "P-010": "EN-06",
@@ -2044,7 +2779,613 @@
       "BT3-103"
     ],
     "restrictedNote": "Carta restringida (máx. 1 copia por mazo). La Tienda vende 1 copia por cuenta, por monedas.",
-    "storyDecks": "SD-01 (Gemmon) y SD-02 (Renamon/Yukinamon) se consiguen gratis en el Modo Historia."
+    "storyDecks": "SD-01 (Gemmon) y SD-02 (Renamon/Yukinamon) se consiguen gratis en el Modo Historia; sus listas también son las de Game8.",
+    "starterLists": {
+      "ST-01": {
+        "list": {
+          "main": [
+            [
+              "ST1-02",
+              4
+            ],
+            [
+              "ST1-03",
+              4
+            ],
+            [
+              "ST1-04",
+              4
+            ],
+            [
+              "ST1-05",
+              4
+            ],
+            [
+              "ST1-06",
+              4
+            ],
+            [
+              "ST1-07",
+              2
+            ],
+            [
+              "ST1-08",
+              4
+            ],
+            [
+              "ST1-09",
+              4
+            ],
+            [
+              "ST1-10",
+              2
+            ],
+            [
+              "ST1-11",
+              2
+            ],
+            [
+              "ST1-12",
+              4
+            ],
+            [
+              "ST1-16",
+              2
+            ],
+            [
+              "ST1-15",
+              2
+            ],
+            [
+              "ST1-13",
+              4
+            ],
+            [
+              "ST1-14",
+              4
+            ]
+          ],
+          "eggs": [
+            [
+              "ST1-01",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/649988",
+        "deckCode": "100166574"
+      },
+      "ST-02": {
+        "list": {
+          "main": [
+            [
+              "ST2-02",
+              4
+            ],
+            [
+              "ST2-03",
+              4
+            ],
+            [
+              "ST2-04",
+              4
+            ],
+            [
+              "ST2-05",
+              4
+            ],
+            [
+              "ST2-06",
+              2
+            ],
+            [
+              "ST2-07",
+              4
+            ],
+            [
+              "ST2-08",
+              4
+            ],
+            [
+              "ST2-09",
+              4
+            ],
+            [
+              "ST2-10",
+              2
+            ],
+            [
+              "ST2-11",
+              2
+            ],
+            [
+              "ST2-12",
+              4
+            ],
+            [
+              "ST2-16",
+              2
+            ],
+            [
+              "ST2-13",
+              4
+            ],
+            [
+              "ST2-15",
+              2
+            ],
+            [
+              "ST2-14",
+              4
+            ]
+          ],
+          "eggs": [
+            [
+              "ST2-01",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/651099",
+        "deckCode": "100316093"
+      },
+      "ST-03": {
+        "list": {
+          "main": [
+            [
+              "ST3-02",
+              4
+            ],
+            [
+              "ST3-03",
+              4
+            ],
+            [
+              "ST3-04",
+              4
+            ],
+            [
+              "ST3-05",
+              2
+            ],
+            [
+              "ST3-06",
+              4
+            ],
+            [
+              "ST3-07",
+              4
+            ],
+            [
+              "ST3-08",
+              4
+            ],
+            [
+              "ST3-09",
+              4
+            ],
+            [
+              "ST3-10",
+              2
+            ],
+            [
+              "ST3-11",
+              2
+            ],
+            [
+              "ST3-12",
+              4
+            ],
+            [
+              "ST3-14",
+              2
+            ],
+            [
+              "ST3-13",
+              4
+            ],
+            [
+              "ST3-15",
+              4
+            ],
+            [
+              "ST3-16",
+              2
+            ]
+          ],
+          "eggs": [
+            [
+              "ST3-01",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/648897",
+        "deckCode": "101046905"
+      },
+      "ST-04": {
+        "list": {
+          "main": [
+            [
+              "ST4-02",
+              4
+            ],
+            [
+              "ST4-03",
+              4
+            ],
+            [
+              "ST4-04",
+              4
+            ],
+            [
+              "ST4-05",
+              4
+            ],
+            [
+              "ST4-06",
+              4
+            ],
+            [
+              "ST4-07",
+              4
+            ],
+            [
+              "ST4-08",
+              2
+            ],
+            [
+              "ST4-09",
+              4
+            ],
+            [
+              "ST4-10",
+              4
+            ],
+            [
+              "ST4-11",
+              2
+            ],
+            [
+              "ST4-12",
+              2
+            ],
+            [
+              "ST4-13",
+              2
+            ],
+            [
+              "ST4-14",
+              4
+            ],
+            [
+              "ST4-16",
+              2
+            ],
+            [
+              "ST4-15",
+              4
+            ]
+          ],
+          "eggs": [
+            [
+              "ST4-01",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/641827",
+        "deckCode": null
+      },
+      "ST-05": {
+        "list": {
+          "main": [
+            [
+              "ST5-02",
+              4
+            ],
+            [
+              "ST5-03",
+              4
+            ],
+            [
+              "ST5-04",
+              4
+            ],
+            [
+              "ST5-05",
+              4
+            ],
+            [
+              "ST5-06",
+              4
+            ],
+            [
+              "ST5-07",
+              4
+            ],
+            [
+              "ST5-08",
+              2
+            ],
+            [
+              "ST5-09",
+              4
+            ],
+            [
+              "ST5-10",
+              4
+            ],
+            [
+              "ST5-11",
+              2
+            ],
+            [
+              "ST5-12",
+              2
+            ],
+            [
+              "ST5-13",
+              2
+            ],
+            [
+              "ST5-14",
+              4
+            ],
+            [
+              "ST5-16",
+              2
+            ],
+            [
+              "ST5-15",
+              4
+            ]
+          ],
+          "eggs": [
+            [
+              "ST5-01",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/642555",
+        "deckCode": "100071429"
+      },
+      "ST-06": {
+        "list": {
+          "main": [
+            [
+              "ST6-02",
+              4
+            ],
+            [
+              "ST6-03",
+              4
+            ],
+            [
+              "ST6-04",
+              4
+            ],
+            [
+              "ST6-05",
+              4
+            ],
+            [
+              "ST6-06",
+              4
+            ],
+            [
+              "ST6-07",
+              4
+            ],
+            [
+              "ST6-08",
+              2
+            ],
+            [
+              "ST6-09",
+              4
+            ],
+            [
+              "ST6-10",
+              4
+            ],
+            [
+              "ST6-11",
+              2
+            ],
+            [
+              "ST6-12",
+              2
+            ],
+            [
+              "ST6-13",
+              2
+            ],
+            [
+              "ST6-14",
+              4
+            ],
+            [
+              "ST6-15",
+              4
+            ],
+            [
+              "ST6-16",
+              2
+            ]
+          ],
+          "eggs": [
+            [
+              "ST6-01",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/649880",
+        "deckCode": "101133043"
+      }
+    },
+    "storyLists": {
+      "SD-01": {
+        "list": {
+          "main": [
+            [
+              "ST1-03",
+              4
+            ],
+            [
+              "BT1-010",
+              2
+            ],
+            [
+              "BT3-007",
+              2
+            ],
+            [
+              "SD01-02",
+              4
+            ],
+            [
+              "BT1-019",
+              2
+            ],
+            [
+              "ST1-07",
+              4
+            ],
+            [
+              "SD01-03",
+              4
+            ],
+            [
+              "BT1-023",
+              2
+            ],
+            [
+              "ST1-09",
+              4
+            ],
+            [
+              "SD01-04",
+              4
+            ],
+            [
+              "BT1-025",
+              2
+            ],
+            [
+              "SD01-05",
+              4
+            ],
+            [
+              "SD01-06",
+              4
+            ],
+            [
+              "SD01-07",
+              4
+            ],
+            [
+              "BT1-091",
+              2
+            ],
+            [
+              "BT2-091",
+              2
+            ]
+          ],
+          "eggs": [
+            [
+              "SD01-01",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/645665",
+        "deckCode": "100217906",
+        "name": "Gemmon"
+      },
+      "SD-02": {
+        "list": {
+          "main": [
+            [
+              "BT1-027",
+              2
+            ],
+            [
+              "BT1-029",
+              2
+            ],
+            [
+              "ST2-03",
+              4
+            ],
+            [
+              "SD02-02",
+              4
+            ],
+            [
+              "BT1-036",
+              4
+            ],
+            [
+              "BT1-037",
+              2
+            ],
+            [
+              "SD02-03",
+              4
+            ],
+            [
+              "BT1-039",
+              2
+            ],
+            [
+              "ST2-08",
+              4
+            ],
+            [
+              "SD02-04",
+              4
+            ],
+            [
+              "BT1-044",
+              2
+            ],
+            [
+              "SD02-05",
+              4
+            ],
+            [
+              "SD02-06",
+              4
+            ],
+            [
+              "BT1-100",
+              2
+            ],
+            [
+              "ST2-13",
+              2
+            ],
+            [
+              "SD02-07",
+              4
+            ]
+          ],
+          "eggs": [
+            [
+              "SD02-01",
+              4
+            ]
+          ]
+        },
+        "source": "https://game8.co/games/Digimon-Alysion/archives/645752",
+        "deckCode": "100376149",
+        "name": "Renamon"
+      }
+    }
   },
   "extraDecks": [
     {

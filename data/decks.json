@@ -4238,6 +4238,112 @@
   "total": 54
  },
  {
+  "id": "sb-blue-renamon-and-yukinamon-control-deck-guide-digimon-alysion",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/blue-renamon-and-yukinamon-control-deck-guide-digimon-alysion",
+  "name": "Blue Renamon & Yukinamon Control",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "A blue ALYSION control deck built around Renamon and both versions of Yukinamon. Remove your opponent's digivolution cards, generate additional memory, control battles and pressure security through powerful ALYSION-exclusive synergies. Built using the currently known BD-01 to BD-04 and Entry Deck card pool."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Renamon",
+    "id": "BD2-002"
+   },
+   {
+    "qty": 4,
+    "name": "Veemon",
+    "id": "BT3-021"
+   },
+   {
+    "qty": 4,
+    "name": "Gabumon",
+    "id": "BT1-029"
+   },
+   {
+    "qty": 4,
+    "name": "Tenkomon",
+    "id": "BD2-003"
+   },
+   {
+    "qty": 4,
+    "name": "Angemon",
+    "id": "BT3-023"
+   },
+   {
+    "qty": 2,
+    "name": "Ikkakumon",
+    "id": "BT2-025"
+   },
+   {
+    "qty": 4,
+    "name": "Sekkamon",
+    "id": "BD2-004"
+   },
+   {
+    "qty": 2,
+    "name": "MagnaAngemon",
+    "id": "BT3-026"
+   },
+   {
+    "qty": 2,
+    "name": "Zudomon",
+    "id": "BT1-041"
+   },
+   {
+    "qty": 4,
+    "name": "Yukinamon",
+    "id": "BD2-005"
+   },
+   {
+    "qty": 2,
+    "name": "Yukinamon",
+    "id": "ED01-02"
+   },
+   {
+    "qty": 4,
+    "name": "Valner Dragnogh",
+    "id": "BD2-008"
+   },
+   {
+    "qty": 2,
+    "name": "Matt Ishida",
+    "id": "BT1-086"
+   },
+   {
+    "qty": 2,
+    "name": "Joe Kido",
+    "id": "BT2-085"
+   },
+   {
+    "qty": 4,
+    "name": "Bond of Snowflakes",
+    "id": "ED01-10"
+   },
+   {
+    "qty": 2,
+    "name": "Death Parade Blaster",
+    "id": "BT3-100"
+   },
+   {
+    "qty": 4,
+    "name": "Viximon",
+    "id": "BD2-001"
+   },
+   {
+    "qty": 1,
+    "name": "Upamon",
+    "id": "BT1-003"
+   }
+  ],
+  "total": 55
+ },
+ {
   "id": "sb-blue-ulforceveedramon-deck-guide-master-rank-multi-attack-strategy",
   "source": "simbozz.gg",
   "url": "https://simbozz.gg/digimon-alysion/decks/blue-ulforceveedramon-deck-guide-master-rank-multi-attack-strategy",
@@ -6276,6 +6382,117 @@
   "total": 55
  },
  {
+  "id": "sb-yellow-purple-mastemon-dna-digivolution-deck-guide-digimon-alysion",
+  "source": "simbozz.gg",
+  "url": "https://simbozz.gg/digimon-alysion/decks/yellow-purple-mastemon-dna-digivolution-deck-guide-digimon-alysion",
+  "name": "Yellow/Purple Mastemon DNA Digivolution",
+  "author": "Simbozz",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "This Yellow/Purple Mastemon deck is built around DNA Digivolution, Security recovery, and bringing Digimon back into play. Here's how I'd build and play it in Digimon Alysion."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Salamon",
+    "id": "ST10-02"
+   },
+   {
+    "qty": 4,
+    "name": "Ghostmon",
+    "id": "ST10-07"
+   },
+   {
+    "qty": 4,
+    "name": "Tsukaimon",
+    "id": "ST10-08"
+   },
+   {
+    "qty": 2,
+    "name": "Salamon",
+    "id": "BT2-034"
+   },
+   {
+    "qty": 4,
+    "name": "Gatomon",
+    "id": "ST10-04"
+   },
+   {
+    "qty": 3,
+    "name": "Wizardmon",
+    "id": "ST10-10"
+   },
+   {
+    "qty": 3,
+    "name": "Gatomon",
+    "id": "BT2-036"
+   },
+   {
+    "qty": 4,
+    "name": "Angewomon",
+    "id": "ST10-05"
+   },
+   {
+    "qty": 4,
+    "name": "LadyDevimon",
+    "id": "ST10-12"
+   },
+   {
+    "qty": 2,
+    "name": "LadyDevimon",
+    "id": "BT3-088"
+   },
+   {
+    "qty": 4,
+    "name": "Mastemon",
+    "id": "ST10-06"
+   },
+   {
+    "qty": 2,
+    "name": "Mastemon",
+    "id": "BT3-090"
+   },
+   {
+    "qty": 3,
+    "name": "Chaos Degradation",
+    "id": "ST10-14"
+   },
+   {
+    "qty": 2,
+    "name": "Darkness Wave",
+    "id": "ST10-15"
+   },
+   {
+    "qty": 2,
+    "name": "Night Raid",
+    "id": "BT2-108"
+   },
+   {
+    "qty": 2,
+    "name": "Matt Ishida",
+    "id": "BT2-090"
+   },
+   {
+    "qty": 1,
+    "name": "Kari Kamiya",
+    "id": "BT2-087"
+   },
+   {
+    "qty": 4,
+    "name": "Nyaromon",
+    "id": "ST10-01"
+   },
+   {
+    "qty": 1,
+    "name": "DemiMeramon",
+    "id": "BT3-006"
+   }
+  ],
+  "total": 55
+ },
+ {
   "id": "sb-yellow-red-security-control-deck-guide-recovery-removal-and-memory-control",
   "source": "simbozz.gg",
   "url": "https://simbozz.gg/digimon-alysion/decks/yellow-red-security-control-deck-guide-recovery-removal-and-memory-control",
@@ -6587,5 +6804,3345 @@
    }
   ],
   "total": 55
+ },
+ {
+  "id": "g8-652994",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/652994",
+  "name": "Shoutmon Blitz",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "101992495",
+  "notes": [
+   "The Shoutmon Blitz Deck in Digimon Alysion offers strong offense with its Digimon with the Blitz ability. Read on to learn the Shoutmon Blitz Deck card list, deck strategy, and how to build this deck."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Agumon",
+    "id": "ST1-03"
+   },
+   {
+    "qty": 4,
+    "name": "Agumon",
+    "id": "BT5-007"
+   },
+   {
+    "qty": 4,
+    "name": "Shoutmon",
+    "id": "BT5-009"
+   },
+   {
+    "qty": 2,
+    "name": "Dracomon",
+    "id": "ST1-04"
+   },
+   {
+    "qty": 2,
+    "name": "Greymon",
+    "id": "BT1-015"
+   },
+   {
+    "qty": 2,
+    "name": "Greymon",
+    "id": "BT5-010"
+   },
+   {
+    "qty": 4,
+    "name": "Monochromon",
+    "id": "BT5-012"
+   },
+   {
+    "qty": 4,
+    "name": "Shoutmon (King Version)",
+    "id": "BD5-002"
+   },
+   {
+    "qty": 4,
+    "name": "Groundramon",
+    "id": "BT1-020"
+   },
+   {
+    "qty": 4,
+    "name": "OmniShoutmon",
+    "id": "BT5-014"
+   },
+   {
+    "qty": 2,
+    "name": "MetalGreymon: Alterous Mode",
+    "id": "BT5-015"
+   },
+   {
+    "qty": 4,
+    "name": "ZeigGreymon",
+    "id": "BT5-017"
+   },
+   {
+    "qty": 4,
+    "name": "Shoutmon DX",
+    "id": "BT5-019"
+   },
+   {
+    "qty": 4,
+    "name": "Omnimon",
+    "id": "BT5-086"
+   },
+   {
+    "qty": 2,
+    "name": "Tai Kamiya",
+    "id": "BT1-085"
+   },
+   {
+    "qty": 4,
+    "name": "Koromon",
+    "id": "ST1-01"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-636855",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/636855",
+  "name": "Yellow WarGreymon Aggro",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100174038",
+  "notes": [
+   "The Yellow WarGreymon Aggro Deck in Digimon Alysion uses repeated attacks and BushiAgumon's Rush to pressure Security. Read on for this deck's card list, alternate cards, main strategy, and how to counter decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 3,
+    "name": "Salamon",
+    "id": "BT2-034"
+   },
+   {
+    "qty": 4,
+    "name": "Lopmon",
+    "id": "BT3-034"
+   },
+   {
+    "qty": 4,
+    "name": "BushiAgumon",
+    "id": "BT4-038"
+   },
+   {
+    "qty": 4,
+    "name": "Patamon",
+    "id": "ST3-04"
+   },
+   {
+    "qty": 4,
+    "name": "Turuiemon",
+    "id": "BT3-037"
+   },
+   {
+    "qty": 4,
+    "name": "Growlmon",
+    "id": "BT4-039"
+   },
+   {
+    "qty": 4,
+    "name": "Piddomon",
+    "id": "BT4-042"
+   },
+   {
+    "qty": 1,
+    "name": "Antylamon",
+    "id": "BT3-038"
+   },
+   {
+    "qty": 4,
+    "name": "Angewomon",
+    "id": "BT3-039"
+   },
+   {
+    "qty": 3,
+    "name": "WarGrowlmon",
+    "id": "BT4-046"
+   },
+   {
+    "qty": 1,
+    "name": "SlashAngemon",
+    "id": "BT1-062"
+   },
+   {
+    "qty": 4,
+    "name": "WarGreymon",
+    "id": "BT4-048"
+   },
+   {
+    "qty": 3,
+    "name": "Kari Kamiya",
+    "id": "BT2-087"
+   },
+   {
+    "qty": 3,
+    "name": "T.K. Takaishi",
+    "id": "BT1-087"
+   },
+   {
+    "qty": 1,
+    "name": "Blinding Ray",
+    "id": "BT4-104"
+   },
+   {
+    "qty": 2,
+    "name": "Heaven's Gate",
+    "id": "ST3-13"
+   },
+   {
+    "qty": 1,
+    "name": "Purge Shine",
+    "id": "BT4-106"
+   },
+   {
+    "qty": 4,
+    "name": "Upamon",
+    "id": "BT3-003"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-640507",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/640507",
+  "name": "Rubeusdramon Security Aggro",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100178135",
+  "notes": [
+   "Rubeusdramon Security Aggro Deck in Digimon Alysion can clear a Blocker and check two Security cards in one attack. See the Rubeusdramon Piercing Deck's card list, deck strategy, and how to beat decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 3,
+    "name": "Monodramon",
+    "id": "BT1-009"
+   },
+   {
+    "qty": 4,
+    "name": "Gemmon",
+    "id": "SD01-02"
+   },
+   {
+    "qty": 4,
+    "name": "Gemmon",
+    "id": "BD1-002"
+   },
+   {
+    "qty": 2,
+    "name": "Agumon",
+    "id": "ST1-03"
+   },
+   {
+    "qty": 2,
+    "name": "Coredramon",
+    "id": "ST1-06"
+   },
+   {
+    "qty": 2,
+    "name": "Liskmon",
+    "id": "SD01-03"
+   },
+   {
+    "qty": 2,
+    "name": "Liskmon",
+    "id": "BD1-003"
+   },
+   {
+    "qty": 2,
+    "name": "Agunimon",
+    "id": "BT4-011"
+   },
+   {
+    "qty": 2,
+    "name": "DarkTyrannomon",
+    "id": "BT1-019"
+   },
+   {
+    "qty": 2,
+    "name": "Greymon",
+    "id": "BT1-015"
+   },
+   {
+    "qty": 2,
+    "name": "RizeGreymon",
+    "id": "BT4-017"
+   },
+   {
+    "qty": 4,
+    "name": "Reptilimon",
+    "id": "BD1-005"
+   },
+   {
+    "qty": 3,
+    "name": "Reptilimon",
+    "id": "SD01-04"
+   },
+   {
+    "qty": 2,
+    "name": "BlitzGreymon",
+    "id": "BT3-018"
+   },
+   {
+    "qty": 4,
+    "name": "Rubeusdramon",
+    "id": "BD1-006"
+   },
+   {
+    "qty": 2,
+    "name": "Rubeusdramon",
+    "id": "SD01-05"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 2,
+    "name": "Kanata Hondo",
+    "id": "BD1-010"
+   },
+   {
+    "qty": 2,
+    "name": "Kanata Hondo",
+    "id": "SD01-06"
+   },
+   {
+    "qty": 2,
+    "name": "Crimson Impale",
+    "id": "SD01-07"
+   },
+   {
+    "qty": 4,
+    "name": "Tokomon",
+    "id": "SD01-01"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-638367",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/638367",
+  "name": "BanchoLeomon Midrange",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "The BanchoLeomon Midrange Deck in Digimon Alysion offers a strong memory generator in Shishiko Sakigake and a strong finisher with Chaosmon. Read on to learn the BanchoLeomon Midrange Deck card list, deck strategy, and how to counter decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 3,
+    "name": "Goblimon",
+    "id": "BT1-064"
+   },
+   {
+    "qty": 2,
+    "name": "Terriermon",
+    "id": "BT3-046"
+   },
+   {
+    "qty": 4,
+    "name": "Palmon",
+    "id": "ST4-04"
+   },
+   {
+    "qty": 3,
+    "name": "Liollmon",
+    "id": "BD4-003"
+   },
+   {
+    "qty": 2,
+    "name": "Leomon",
+    "id": "BT4-055"
+   },
+   {
+    "qty": 3,
+    "name": "Kabuterimon",
+    "id": "ST4-08"
+   },
+   {
+    "qty": 4,
+    "name": "Leomon",
+    "id": "BD4-004"
+   },
+   {
+    "qty": 2,
+    "name": "Blossomon",
+    "id": "BT3-054"
+   },
+   {
+    "qty": 2,
+    "name": "GrapLeomon",
+    "id": "BT4-057"
+   },
+   {
+    "qty": 4,
+    "name": "GrapLeomon",
+    "id": "BD4-005"
+   },
+   {
+    "qty": 2,
+    "name": "BanchoStingmon",
+    "id": "BT3-058"
+   },
+   {
+    "qty": 2,
+    "name": "BanchoLillymon",
+    "id": "BT5-055"
+   },
+   {
+    "qty": 2,
+    "name": "BanchoLeomon",
+    "id": "BD4-006"
+   },
+   {
+    "qty": 3,
+    "name": "Chaosmon",
+    "id": "BT4-090"
+   },
+   {
+    "qty": 2,
+    "name": "Izzy Izumi & Mimi Tachikawa",
+    "id": "BT5-089"
+   },
+   {
+    "qty": 4,
+    "name": "Shishiko Sakigake",
+    "id": "BD4-008"
+   },
+   {
+    "qty": 3,
+    "name": "Bancho's Pride",
+    "id": "BD4-009"
+   },
+   {
+    "qty": 1,
+    "name": "Hidden Potential Discovered!",
+    "id": "BT3-103"
+   },
+   {
+    "qty": 2,
+    "name": "Needle Spray",
+    "id": "ST4-15"
+   },
+   {
+    "qty": 4,
+    "name": "Frimon",
+    "id": "BD4-001"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-638297",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/638297",
+  "name": "Omnimon Alysion",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100749418",
+  "notes": [
+   "The Omnimon Alysion Deck in Digimon Alysion offers strong removal with its Alysion synergies and a finisher with Omnimon. Read on to learn the Omnimon Alysion Deck card list, deck strategy, and how to counter decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Agumon",
+    "id": "BT1-010"
+   },
+   {
+    "qty": 4,
+    "name": "Agumon",
+    "id": "BT3-007"
+   },
+   {
+    "qty": 4,
+    "name": "Gemmon",
+    "id": "BD1-002"
+   },
+   {
+    "qty": 4,
+    "name": "Gemmon",
+    "id": "SD01-02"
+   },
+   {
+    "qty": 4,
+    "name": "Liskmon",
+    "id": "BD1-003"
+   },
+   {
+    "qty": 4,
+    "name": "Liskmon",
+    "id": "SD01-03"
+   },
+   {
+    "qty": 4,
+    "name": "Reptilimon",
+    "id": "BD1-005"
+   },
+   {
+    "qty": 4,
+    "name": "Reptilimon",
+    "id": "SD01-04"
+   },
+   {
+    "qty": 2,
+    "name": "Rubeusdramon",
+    "id": "BD1-006"
+   },
+   {
+    "qty": 2,
+    "name": "Rubeusdramon",
+    "id": "SD01-05"
+   },
+   {
+    "qty": 3,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 4,
+    "name": "Kanata Hondo",
+    "id": "BD1-010"
+   },
+   {
+    "qty": 3,
+    "name": "Kanata Hondo",
+    "id": "SD01-06"
+   },
+   {
+    "qty": 3,
+    "name": "Crimson Impale",
+    "id": "SD01-07"
+   },
+   {
+    "qty": 1,
+    "name": "Gravity Crush",
+    "id": "BT1-090"
+   },
+   {
+    "qty": 4,
+    "name": "Tokomon",
+    "id": "BD1-001"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-651772",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/651772",
+  "name": "Jokermon Reanimation",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "The Jokermon Reanimation Deck in Digimon Alysion offers the ability to revive trashed Digimon to get more use out of them. Read on to learn the Jokermon Reanimation Deck card list, deck strategy, and how to build this deck."
+  ],
+  "cards": [
+   {
+    "qty": 2,
+    "name": "Tapirmon",
+    "id": "BT2-070"
+   },
+   {
+    "qty": 4,
+    "name": "Gabumon",
+    "id": "BT4-076"
+   },
+   {
+    "qty": 4,
+    "name": "Guilmon",
+    "id": "BT5-071"
+   },
+   {
+    "qty": 2,
+    "name": "Elecmon",
+    "id": "ST6-05"
+   },
+   {
+    "qty": 2,
+    "name": "Dobermon",
+    "id": "BT4-082"
+   },
+   {
+    "qty": 4,
+    "name": "Musyamon",
+    "id": "BT5-075"
+   },
+   {
+    "qty": 4,
+    "name": "Devimon",
+    "id": "ST6-08"
+   },
+   {
+    "qty": 4,
+    "name": "Jokermon",
+    "id": "BT5-078"
+   },
+   {
+    "qty": 4,
+    "name": "BlackWarGrowlmon",
+    "id": "BT5-079"
+   },
+   {
+    "qty": 2,
+    "name": "Mastemon",
+    "id": "BT3-090"
+   },
+   {
+    "qty": 4,
+    "name": "Tactimon",
+    "id": "BD5-008"
+   },
+   {
+    "qty": 3,
+    "name": "Millenniummon",
+    "id": "BT2-083"
+   },
+   {
+    "qty": 3,
+    "name": "Matt Ishida",
+    "id": "ST6-14"
+   },
+   {
+    "qty": 2,
+    "name": "Mimi Tachikawa",
+    "id": "BT3-096"
+   },
+   {
+    "qty": 3,
+    "name": "Necrophobia",
+    "id": "BT3-110"
+   },
+   {
+    "qty": 3,
+    "name": "Revive From the Darkness!",
+    "id": "BT5-107"
+   },
+   {
+    "qty": 4,
+    "name": "Yaamon",
+    "id": "BT2-008"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-631752",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/631752",
+  "name": "Ceresmon Midrange Digisorption",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100176475",
+  "notes": [
+   "The Ceresmon Digisorption Deck in Digimon Alysion offers fast and cost-efficient digivolutions via Digisorption. Read on to learn Ceresmon Digisorption Deck's card list, deck strategy, and how to counter decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 2,
+    "name": "Kokuwamon",
+    "id": "BT1-068"
+   },
+   {
+    "qty": 4,
+    "name": "Argomon",
+    "id": "BT2-042"
+   },
+   {
+    "qty": 4,
+    "name": "Agumon",
+    "id": "BT2-043"
+   },
+   {
+    "qty": 2,
+    "name": "Terriermon",
+    "id": "BT3-046"
+   },
+   {
+    "qty": 3,
+    "name": "Kabuterimon",
+    "id": "BT1-073"
+   },
+   {
+    "qty": 3,
+    "name": "Argomon",
+    "id": "BT2-045"
+   },
+   {
+    "qty": 3,
+    "name": "Gargomon",
+    "id": "BT3-048"
+   },
+   {
+    "qty": 4,
+    "name": "MetalTyrannomon",
+    "id": "BT2-046"
+   },
+   {
+    "qty": 1,
+    "name": "Argomon",
+    "id": "BT2-047"
+   },
+   {
+    "qty": 3,
+    "name": "Rapidmon",
+    "id": "BT3-052"
+   },
+   {
+    "qty": 1,
+    "name": "Blossomon",
+    "id": "BT3-054"
+   },
+   {
+    "qty": 4,
+    "name": "Ceresmon",
+    "id": "BT3-056"
+   },
+   {
+    "qty": 2,
+    "name": "MegaGargomon",
+    "id": "BT3-057"
+   },
+   {
+    "qty": 2,
+    "name": "BanchoStingmon",
+    "id": "BT3-058"
+   },
+   {
+    "qty": 3,
+    "name": "Mimi Tachikawa",
+    "id": "BT1-089"
+   },
+   {
+    "qty": 4,
+    "name": "Flower Cannon",
+    "id": "BT1-110"
+   },
+   {
+    "qty": 1,
+    "name": "Hidden Potential Discovered!",
+    "id": "BT3-103"
+   },
+   {
+    "qty": 2,
+    "name": "Horn Buster",
+    "id": "BT1-108"
+   },
+   {
+    "qty": 2,
+    "name": "Smashed Potatoes",
+    "id": "BT1-109"
+   },
+   {
+    "qty": 4,
+    "name": "Argomon",
+    "id": "BT2-004"
+   },
+   {
+    "qty": 1,
+    "name": "Minomon",
+    "id": "BT3-004"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "g8-629178",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/629178",
+  "name": "Beowolfmon Jamming",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100174618",
+  "notes": [
+   "The Beowolfmon Jamming Deck in Digimon Alysion offers surprise attacks via Digivolving tamers and anti-deletion protection via the Jamming keyword. Read on to learn the Beowolfmon Jamming Deck card list, deck strategy, and how to build this deck."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Gomamon",
+    "id": "BT1-030"
+   },
+   {
+    "qty": 4,
+    "name": "Veemon",
+    "id": "BT2-021"
+   },
+   {
+    "qty": 4,
+    "name": "Patamon",
+    "id": "BT3-020"
+   },
+   {
+    "qty": 4,
+    "name": "Veedramon",
+    "id": "BT2-026"
+   },
+   {
+    "qty": 4,
+    "name": "Lobomon",
+    "id": "BT4-025"
+   },
+   {
+    "qty": 4,
+    "name": "KendoGarurumon",
+    "id": "BT4-027"
+   },
+   {
+    "qty": 4,
+    "name": "AeroVeedramon",
+    "id": "BT2-028"
+   },
+   {
+    "qty": 4,
+    "name": "Beowolfmon",
+    "id": "BT4-030"
+   },
+   {
+    "qty": 4,
+    "name": "UlforceVeedramon",
+    "id": "BT2-032"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 4,
+    "name": "Matt Ishida",
+    "id": "ST2-12"
+   },
+   {
+    "qty": 4,
+    "name": "Rina Shinomiya",
+    "id": "BT2-086"
+   },
+   {
+    "qty": 4,
+    "name": "Aqua Viper",
+    "id": "BT4-102"
+   },
+   {
+    "qty": 4,
+    "name": "DemiVeemon",
+    "id": "BT2-002"
+   },
+   {
+    "qty": 1,
+    "name": "DemiVeemon",
+    "id": "BT3-002"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "g8-631236",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/631236",
+  "name": "Greymon Midrange",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100175545",
+  "notes": [
+   "The Greymon Midrange Deck in Digimon Alysion offers the use of red attackers and Tamers to delete enemy Digimon and reduce their Security before finishing with Omnimon. Read on to learn the Greymon Midrange Deck's card list, deck strategy, and how to beat decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Hawkmon",
+    "id": "BT3-009"
+   },
+   {
+    "qty": 4,
+    "name": "Agumon",
+    "id": "BT4-008"
+   },
+   {
+    "qty": 4,
+    "name": "Flamemon",
+    "id": "BT4-009"
+   },
+   {
+    "qty": 3,
+    "name": "Greymon",
+    "id": "BT1-015"
+   },
+   {
+    "qty": 4,
+    "name": "GeoGreymon",
+    "id": "BT4-012"
+   },
+   {
+    "qty": 3,
+    "name": "BurningGreymon",
+    "id": "BT4-013"
+   },
+   {
+    "qty": 2,
+    "name": "WarGrowlmon",
+    "id": "BT2-017"
+   },
+   {
+    "qty": 4,
+    "name": "Aldamon",
+    "id": "BT4-016"
+   },
+   {
+    "qty": 3,
+    "name": "Gallantmon",
+    "id": "BT2-020"
+   },
+   {
+    "qty": 3,
+    "name": "VictoryGreymon",
+    "id": "BT4-019"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon Alter-S",
+    "id": "BT3-112"
+   },
+   {
+    "qty": 4,
+    "name": "Marcus Damon",
+    "id": "BT4-092"
+   },
+   {
+    "qty": 2,
+    "name": "Sora Takenouchi",
+    "id": "BT2-084"
+   },
+   {
+    "qty": 1,
+    "name": "Gravity Crush",
+    "id": "BT1-090"
+   },
+   {
+    "qty": 3,
+    "name": "Plasma Stake",
+    "id": "BT3-098"
+   },
+   {
+    "qty": 2,
+    "name": "Volcanic Flare",
+    "id": "BT2-091"
+   },
+   {
+    "qty": 1,
+    "name": "Sakuttomon",
+    "id": "BT4-001"
+   },
+   {
+    "qty": 4,
+    "name": "Yokomon",
+    "id": "BT1-001"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "g8-631531",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/631531",
+  "name": "Volcanicdramon Midrange",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100179761",
+  "notes": [
+   "The Volcanicdramon Midrange Deck in Digimon Alysion offers the chance to knock out your opponent in one turn with multiple security checks. Read on to learn the Volcanicdramon Midrange Deck's card list, deck strategy, and how to counter decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Agumon",
+    "id": "BT1-010"
+   },
+   {
+    "qty": 4,
+    "name": "Biyomon",
+    "id": "BT2-010"
+   },
+   {
+    "qty": 4,
+    "name": "Zubamon",
+    "id": "BT3-008"
+   },
+   {
+    "qty": 2,
+    "name": "Birdramon",
+    "id": "BT1-017"
+   },
+   {
+    "qty": 2,
+    "name": "Flarerizamon",
+    "id": "BT1-018"
+   },
+   {
+    "qty": 4,
+    "name": "ZubaEagermon",
+    "id": "BT3-010"
+   },
+   {
+    "qty": 4,
+    "name": "Duramon",
+    "id": "BT3-013"
+   },
+   {
+    "qty": 4,
+    "name": "Volcdramon",
+    "id": "BT4-015"
+   },
+   {
+    "qty": 4,
+    "name": "Volcanicdramon",
+    "id": "BT2-018"
+   },
+   {
+    "qty": 2,
+    "name": "BlitzGreymon",
+    "id": "BT3-018"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon Alter-S",
+    "id": "BT3-112"
+   },
+   {
+    "qty": 3,
+    "name": "Marcus Damon",
+    "id": "BT4-092"
+   },
+   {
+    "qty": 3,
+    "name": "Tai Kamiya",
+    "id": "BT1-085"
+   },
+   {
+    "qty": 3,
+    "name": "Plasma Stake",
+    "id": "BT3-098"
+   },
+   {
+    "qty": 3,
+    "name": "Radiation Blade",
+    "id": "BT2-092"
+   },
+   {
+    "qty": 4,
+    "name": "Gigimon",
+    "id": "BT2-001"
+   },
+   {
+    "qty": 1,
+    "name": "Yokomon",
+    "id": "BT1-001"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "g8-637436",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/637436",
+  "name": "Blastmon Siege",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100182273",
+  "notes": [
+   "The Blastmon Siege Deck in Digimon Alysion uses black, yellow, and purple cards to prepare Blastmon for multiple Security checks and follow-up attacks. Read on to learn the Blastmon Siege Deck's card list, deck strategy, and how to counter decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Hagurumon",
+    "id": "BT2-052"
+   },
+   {
+    "qty": 4,
+    "name": "ToyAgumon",
+    "id": "BT2-055"
+   },
+   {
+    "qty": 2,
+    "name": "Tapirmon",
+    "id": "BT2-070"
+   },
+   {
+    "qty": 2,
+    "name": "Lopmon",
+    "id": "BT3-034"
+   },
+   {
+    "qty": 3,
+    "name": "Chuumon",
+    "id": "BT3-061"
+   },
+   {
+    "qty": 1,
+    "name": "BushiAgumon",
+    "id": "BT4-038"
+   },
+   {
+    "qty": 4,
+    "name": "Greymon",
+    "id": "BT2-057"
+   },
+   {
+    "qty": 1,
+    "name": "Guardromon",
+    "id": "BT2-058"
+   },
+   {
+    "qty": 4,
+    "name": "Tankmon",
+    "id": "BT3-067"
+   },
+   {
+    "qty": 4,
+    "name": "MetalGreymon",
+    "id": "BT2-063"
+   },
+   {
+    "qty": 2,
+    "name": "Gogmamon",
+    "id": "BT4-072"
+   },
+   {
+    "qty": 1,
+    "name": "WarGreymon",
+    "id": "BT2-065"
+   },
+   {
+    "qty": 4,
+    "name": "Blastmon",
+    "id": "BT4-075"
+   },
+   {
+    "qty": 3,
+    "name": "Izzy Izumi",
+    "id": "BT4-096"
+   },
+   {
+    "qty": 2,
+    "name": "Mimi Tachikawa",
+    "id": "BT3-096"
+   },
+   {
+    "qty": 1,
+    "name": "T.K. Takaishi",
+    "id": "BT1-087"
+   },
+   {
+    "qty": 1,
+    "name": "Atomic Ray",
+    "id": "BT2-104"
+   },
+   {
+    "qty": 1,
+    "name": "Blinding Ray",
+    "id": "BT4-104"
+   },
+   {
+    "qty": 1,
+    "name": "Breath of the Gods",
+    "id": "BT3-105"
+   },
+   {
+    "qty": 2,
+    "name": "Final Zubagon Punch",
+    "id": "BT4-109"
+   },
+   {
+    "qty": 1,
+    "name": "Heat Viper",
+    "id": "BT2-109"
+   },
+   {
+    "qty": 1,
+    "name": "Heaven's Gate",
+    "id": "ST3-13"
+   },
+   {
+    "qty": 1,
+    "name": "Trump Sword",
+    "id": "BT2-110"
+   },
+   {
+    "qty": 4,
+    "name": "Kapurimon",
+    "id": "BT2-005"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-638385",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/638385",
+  "name": "Gaomon Digiburst Trashing",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100745752",
+  "notes": [
+   "The Gaomon Digiburst Trashing Deck in Digimon Alysion lets players trash Digivolution cards and return Digimon to the opponent's hand. Read on to learn the Gaomon Digiburst Trashing Deck card list, deck strategy, and how to counter decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Patamon",
+    "id": "BT3-020"
+   },
+   {
+    "qty": 4,
+    "name": "Gaomon",
+    "id": "BT4-021"
+   },
+   {
+    "qty": 4,
+    "name": "Sangomon",
+    "id": "BT4-022"
+   },
+   {
+    "qty": 4,
+    "name": "Gaogamon",
+    "id": "BT4-026"
+   },
+   {
+    "qty": 4,
+    "name": "KendoGarurumon",
+    "id": "BT4-027"
+   },
+   {
+    "qty": 3,
+    "name": "MarineChimairamon",
+    "id": "BT4-031"
+   },
+   {
+    "qty": 4,
+    "name": "MachGaogamon",
+    "id": "BT4-032"
+   },
+   {
+    "qty": 4,
+    "name": "ZeedGarurumon",
+    "id": "BT4-033"
+   },
+   {
+    "qty": 3,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 4,
+    "name": "Joe Kido",
+    "id": "BT2-085"
+   },
+   {
+    "qty": 4,
+    "name": "Thomas H. Norstein",
+    "id": "BT4-093"
+   },
+   {
+    "qty": 4,
+    "name": "Hammer Spark",
+    "id": "ST2-13"
+   },
+   {
+    "qty": 4,
+    "name": "Pale Death",
+    "id": "SD02-07"
+   },
+   {
+    "qty": 4,
+    "name": "Bukamon",
+    "id": "BT4-002"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-643106",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/643106",
+  "name": "Nidhoggmon Piercing Midrange",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "The Nidhoggmon Piercing Midrange Deck in Digimon Alysion can remove suspended Digimon at once or check up to 3 Security cards with a single Piercing attack. See the full deck list, how to build it, and when to choose Nidhoggmon over BanchoStingmon."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Goblimon",
+    "id": "BT1-064"
+   },
+   {
+    "qty": 2,
+    "name": "Terriermon",
+    "id": "BT3-046"
+   },
+   {
+    "qty": 4,
+    "name": "Lalamon",
+    "id": "BT4-052"
+   },
+   {
+    "qty": 3,
+    "name": "Tentomon",
+    "id": "ST4-03"
+   },
+   {
+    "qty": 2,
+    "name": "Woodmon",
+    "id": "BT1-072"
+   },
+   {
+    "qty": 4,
+    "name": "Stingmon",
+    "id": "BT3-050"
+   },
+   {
+    "qty": 4,
+    "name": "Weedmon",
+    "id": "BT5-050"
+   },
+   {
+    "qty": 2,
+    "name": "Kabuterimon",
+    "id": "ST4-08"
+   },
+   {
+    "qty": 4,
+    "name": "Blossomon",
+    "id": "BT3-054"
+   },
+   {
+    "qty": 2,
+    "name": "Lilamon",
+    "id": "BT4-059"
+   },
+   {
+    "qty": 3,
+    "name": "MegaKabuterimon",
+    "id": "ST4-11"
+   },
+   {
+    "qty": 4,
+    "name": "BanchoStingmon",
+    "id": "BT3-058"
+   },
+   {
+    "qty": 4,
+    "name": "Nidhoggmon",
+    "id": "BT4-062"
+   },
+   {
+    "qty": 3,
+    "name": "Mimi Tachikawa",
+    "id": "BT1-089"
+   },
+   {
+    "qty": 2,
+    "name": "Flower Cannon",
+    "id": "BT1-110"
+   },
+   {
+    "qty": 1,
+    "name": "Hidden Potential Discovered!",
+    "id": "BT3-103"
+   },
+   {
+    "qty": 2,
+    "name": "Needle Spray",
+    "id": "ST4-15"
+   },
+   {
+    "qty": 4,
+    "name": "Minomon",
+    "id": "BT3-004"
+   },
+   {
+    "qty": 1,
+    "name": "Motimon",
+    "id": "ST4-01"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "g8-630337",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/630337",
+  "name": "Chaosmon Suspension",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100179053",
+  "notes": [
+   "The Chaosmon Suspension Deck in Digimon Alysion offers suspension control to establish board presence. Read on to learn the Chaosmon Suspension Deck's card list, deck strategy, and how to counter decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 3,
+    "name": "Tentomon",
+    "id": "BT1-066"
+   },
+   {
+    "qty": 3,
+    "name": "Kunemon",
+    "id": "BT3-045"
+   },
+   {
+    "qty": 4,
+    "name": "Terriermon",
+    "id": "BT3-046"
+   },
+   {
+    "qty": 4,
+    "name": "Gargomon",
+    "id": "BT3-048"
+   },
+   {
+    "qty": 4,
+    "name": "Leomon",
+    "id": "BT4-055"
+   },
+   {
+    "qty": 1,
+    "name": "Digitamamon",
+    "id": "BT1-075"
+   },
+   {
+    "qty": 2,
+    "name": "Lillymon",
+    "id": "BT1-079"
+   },
+   {
+    "qty": 4,
+    "name": "Rapidmon",
+    "id": "BT3-052"
+   },
+   {
+    "qty": 3,
+    "name": "Puppetmon",
+    "id": "BT2-049"
+   },
+   {
+    "qty": 4,
+    "name": "MegaGargomon",
+    "id": "BT3-057"
+   },
+   {
+    "qty": 2,
+    "name": "Chaosmon",
+    "id": "BT4-090"
+   },
+   {
+    "qty": 2,
+    "name": "Chaosmon: Valdur Arm",
+    "id": "BT4-091"
+   },
+   {
+    "qty": 4,
+    "name": "Ken Ichijoji",
+    "id": "BT3-094"
+   },
+   {
+    "qty": 2,
+    "name": "Cherry Blast",
+    "id": "BT2-101"
+   },
+   {
+    "qty": 4,
+    "name": "Flower Cannon",
+    "id": "BT1-110"
+   },
+   {
+    "qty": 4,
+    "name": "Puppet Pummel",
+    "id": "BT2-100"
+   },
+   {
+    "qty": 4,
+    "name": "Minomon",
+    "id": "BT3-004"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-631354",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/631354",
+  "name": "Mastemon Recovery",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100179603",
+  "notes": [
+   "The Mastemon Recovery Deck in Digimon Alysion offers yellow and purple cards for revival strategies. Read on to learn the Mastemon Recovery Deck's card list, deck strategy, and how to counter decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 2,
+    "name": "Tinkermon",
+    "id": "BT1-047"
+   },
+   {
+    "qty": 4,
+    "name": "Lucemon",
+    "id": "BT4-115"
+   },
+   {
+    "qty": 4,
+    "name": "Impmon",
+    "id": "BT2-068"
+   },
+   {
+    "qty": 1,
+    "name": "Gabumon",
+    "id": "BT2-069"
+   },
+   {
+    "qty": 2,
+    "name": "Tapirmon",
+    "id": "BT2-070"
+   },
+   {
+    "qty": 2,
+    "name": "Petermon",
+    "id": "BT1-056"
+   },
+   {
+    "qty": 1,
+    "name": "Raremon",
+    "id": "BT3-084"
+   },
+   {
+    "qty": 3,
+    "name": "Saberdramon",
+    "id": "BT3-080"
+   },
+   {
+    "qty": 2,
+    "name": "Devimon",
+    "id": "BT2-074"
+   },
+   {
+    "qty": 3,
+    "name": "Wizardmon",
+    "id": "BT2-071"
+   },
+   {
+    "qty": 2,
+    "name": "Pumpkinmon",
+    "id": "BT2-076"
+   },
+   {
+    "qty": 2,
+    "name": "Kimeramon",
+    "id": "BT2-077"
+   },
+   {
+    "qty": 3,
+    "name": "LadyDevimon",
+    "id": "BT3-088"
+   },
+   {
+    "qty": 3,
+    "name": "Mastemon",
+    "id": "BT3-090"
+   },
+   {
+    "qty": 2,
+    "name": "Anubismon",
+    "id": "BT4-087"
+   },
+   {
+    "qty": 2,
+    "name": "Magnadramon",
+    "id": "BT2-039"
+   },
+   {
+    "qty": 2,
+    "name": "Millenniummon",
+    "id": "BT2-083"
+   },
+   {
+    "qty": 3,
+    "name": "Mimi Tachikawa",
+    "id": "BT3-096"
+   },
+   {
+    "qty": 2,
+    "name": "Dark Despair",
+    "id": "BT3-108"
+   },
+   {
+    "qty": 3,
+    "name": "Hell's Gate",
+    "id": "BT4-112"
+   },
+   {
+    "qty": 2,
+    "name": "Night Raid",
+    "id": "BT2-108"
+   },
+   {
+    "qty": 2,
+    "name": "Pagumon",
+    "id": "BT2-007"
+   },
+   {
+    "qty": 3,
+    "name": "Xiaomon",
+    "id": "BT4-006"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "g8-631510",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/631510",
+  "name": "ShineGreymon Tamer Control",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100176303",
+  "notes": [
+   "The ShineGreymon Tamer Control Deck in Digimon Alysion offers the use of yellow Tamers to lower enemy DP and clear Digimon before attacking Security. Read on for the ShineGreymon Tamer Control Deck's card list, deck strategy, and how to beat decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Patamon",
+    "id": "BT1-048"
+   },
+   {
+    "qty": 3,
+    "name": "Agumon",
+    "id": "BT2-033"
+   },
+   {
+    "qty": 1,
+    "name": "Salamon",
+    "id": "BT2-034"
+   },
+   {
+    "qty": 2,
+    "name": "Lopmon",
+    "id": "BT3-034"
+   },
+   {
+    "qty": 2,
+    "name": "BushiAgumon",
+    "id": "BT4-038"
+   },
+   {
+    "qty": 2,
+    "name": "Reppamon",
+    "id": "BT1-051"
+   },
+   {
+    "qty": 4,
+    "name": "Turuiemon",
+    "id": "BT3-037"
+   },
+   {
+    "qty": 4,
+    "name": "Piddomon",
+    "id": "BT4-042"
+   },
+   {
+    "qty": 1,
+    "name": "Antylamon",
+    "id": "BT3-038"
+   },
+   {
+    "qty": 3,
+    "name": "Angewomon",
+    "id": "BT3-039"
+   },
+   {
+    "qty": 4,
+    "name": "WarGrowlmon",
+    "id": "BT4-046"
+   },
+   {
+    "qty": 4,
+    "name": "ShineGreymon",
+    "id": "BT2-041"
+   },
+   {
+    "qty": 2,
+    "name": "WarGreymon",
+    "id": "BT4-048"
+   },
+   {
+    "qty": 4,
+    "name": "Kari Kamiya",
+    "id": "BT2-087"
+   },
+   {
+    "qty": 4,
+    "name": "T.K. Takaishi",
+    "id": "BT1-087"
+   },
+   {
+    "qty": 2,
+    "name": "Tai Kamiya",
+    "id": "BT4-094"
+   },
+   {
+    "qty": 1,
+    "name": "Blinding Ray",
+    "id": "BT4-104"
+   },
+   {
+    "qty": 2,
+    "name": "Eden's Javelin",
+    "id": "BT2-098"
+   },
+   {
+    "qty": 1,
+    "name": "Purge Shine",
+    "id": "BT4-106"
+   },
+   {
+    "qty": 4,
+    "name": "Upamon",
+    "id": "BT3-003"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-632150",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/632150",
+  "name": "MegaGargomon Suspension",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100176625",
+  "notes": [
+   "The MegaGargomon Suspension Deck in Digimon Alysion offers fast Security Check clears and suspension options. Read on to learn the MegaGargomon Suspension Deck's card list, deck strategy, and how to counter decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 3,
+    "name": "Goblimon",
+    "id": "BT1-064"
+   },
+   {
+    "qty": 3,
+    "name": "Argomon",
+    "id": "BT2-042"
+   },
+   {
+    "qty": 4,
+    "name": "Agumon",
+    "id": "BT2-043"
+   },
+   {
+    "qty": 3,
+    "name": "Tentomon",
+    "id": "ST4-03"
+   },
+   {
+    "qty": 2,
+    "name": "Palmon",
+    "id": "ST4-04"
+   },
+   {
+    "qty": 2,
+    "name": "Vegiemon",
+    "id": "BT1-071"
+   },
+   {
+    "qty": 3,
+    "name": "Woodmon",
+    "id": "BT1-072"
+   },
+   {
+    "qty": 2,
+    "name": "Kabuterimon",
+    "id": "BT1-073"
+   },
+   {
+    "qty": 2,
+    "name": "Gargomon",
+    "id": "BT3-048"
+   },
+   {
+    "qty": 4,
+    "name": "Kabuterimon",
+    "id": "ST4-08"
+   },
+   {
+    "qty": 3,
+    "name": "Lillymon",
+    "id": "BT1-079"
+   },
+   {
+    "qty": 1,
+    "name": "Argomon",
+    "id": "BT2-047"
+   },
+   {
+    "qty": 1,
+    "name": "Blossomon",
+    "id": "BT3-054"
+   },
+   {
+    "qty": 3,
+    "name": "MegaKabuterimon",
+    "id": "ST4-11"
+   },
+   {
+    "qty": 3,
+    "name": "MegaGargomon",
+    "id": "BT3-057"
+   },
+   {
+    "qty": 4,
+    "name": "HerculesKabuterimon",
+    "id": "ST4-13"
+   },
+   {
+    "qty": 3,
+    "name": "Mimi Tachikawa",
+    "id": "BT1-089"
+   },
+   {
+    "qty": 1,
+    "name": "Hidden Potential Discovered!",
+    "id": "BT3-103"
+   },
+   {
+    "qty": 3,
+    "name": "Smashed Potatoes",
+    "id": "BT1-109"
+   },
+   {
+    "qty": 4,
+    "name": "Argomon",
+    "id": "BT2-004"
+   },
+   {
+    "qty": 1,
+    "name": "Tanemon",
+    "id": "BT1-007"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "g8-638474",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/638474",
+  "name": "Purge Shine Control",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100749203",
+  "notes": [
+   "The Purge Shine Control Deck in Digimon Alysion offers strong board clears and finishers through Purge Shine and Chaosmon: Valdur Arm. Read on to learn the Purge Shine Control Deck card list, deck strategy, and how to counter decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Armadillomon",
+    "id": "BT3-032"
+   },
+   {
+    "qty": 2,
+    "name": "Lopmon",
+    "id": "BT3-034"
+   },
+   {
+    "qty": 4,
+    "name": "Kudamon",
+    "id": "BT4-037"
+   },
+   {
+    "qty": 4,
+    "name": "Meicoomon",
+    "id": "BT4-041"
+   },
+   {
+    "qty": 4,
+    "name": "Piddomon",
+    "id": "BT4-042"
+   },
+   {
+    "qty": 4,
+    "name": "Angewomon",
+    "id": "BT3-039"
+   },
+   {
+    "qty": 4,
+    "name": "Rasielmon",
+    "id": "BT4-047"
+   },
+   {
+    "qty": 4,
+    "name": "WarGreymon",
+    "id": "BT4-048"
+   },
+   {
+    "qty": 4,
+    "name": "Chaosmon: Valdur Arm",
+    "id": "BT4-091"
+   },
+   {
+    "qty": 4,
+    "name": "Tai Kamiya",
+    "id": "BT4-094"
+   },
+   {
+    "qty": 4,
+    "name": "Blinding Ray",
+    "id": "BT4-104"
+   },
+   {
+    "qty": 4,
+    "name": "Purge Shine",
+    "id": "BT4-106"
+   },
+   {
+    "qty": 4,
+    "name": "Tactical Retreat!",
+    "id": "BT4-105"
+   },
+   {
+    "qty": 4,
+    "name": "Koromon",
+    "id": "BT4-003"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-633174",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/633174",
+  "name": "Plutomon Hellhound Control",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100177166",
+  "notes": [
+   "The Plutomon Hellhound Control Deck in Digimon Alysion offers the use of purple Option cards and revived Digimon to control the field. Read on for the Plutomon Hellhound Control Deck's card list, deck strategy, and how to beat decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 1,
+    "name": "Gabumon",
+    "id": "BT2-069"
+   },
+   {
+    "qty": 4,
+    "name": "Tapirmon",
+    "id": "BT2-070"
+   },
+   {
+    "qty": 3,
+    "name": "Gazimon",
+    "id": "BT3-077"
+   },
+   {
+    "qty": 4,
+    "name": "Labramon",
+    "id": "BT4-079"
+   },
+   {
+    "qty": 2,
+    "name": "Vilemon",
+    "id": "BT2-072"
+   },
+   {
+    "qty": 2,
+    "name": "Garurumon",
+    "id": "BT2-073"
+   },
+   {
+    "qty": 4,
+    "name": "Meramon",
+    "id": "BT3-083"
+   },
+   {
+    "qty": 1,
+    "name": "Kimeramon",
+    "id": "BT2-077"
+   },
+   {
+    "qty": 2,
+    "name": "LadyDevimon",
+    "id": "BT3-088"
+   },
+   {
+    "qty": 4,
+    "name": "Cerberusmon",
+    "id": "BT4-083"
+   },
+   {
+    "qty": 3,
+    "name": "Cerberusmon: Werewolf Mode",
+    "id": "BT4-086"
+   },
+   {
+    "qty": 2,
+    "name": "Lilithmon",
+    "id": "BT3-091"
+   },
+   {
+    "qty": 3,
+    "name": "Plutomon",
+    "id": "BT4-089"
+   },
+   {
+    "qty": 3,
+    "name": "Izzy Izumi",
+    "id": "BT4-096"
+   },
+   {
+    "qty": 2,
+    "name": "Mimi Tachikawa",
+    "id": "BT3-096"
+   },
+   {
+    "qty": 1,
+    "name": "Back for Revenge!",
+    "id": "BT3-109"
+   },
+   {
+    "qty": 1,
+    "name": "Darkness Claw",
+    "id": "BT2-107"
+   },
+   {
+    "qty": 1,
+    "name": "Heat Viper",
+    "id": "BT2-109"
+   },
+   {
+    "qty": 2,
+    "name": "Hell's Gate",
+    "id": "BT4-112"
+   },
+   {
+    "qty": 1,
+    "name": "Jack Raid",
+    "id": "BT4-111"
+   },
+   {
+    "qty": 3,
+    "name": "Necrophobia",
+    "id": "BT3-110"
+   },
+   {
+    "qty": 1,
+    "name": "Trump Sword",
+    "id": "BT2-110"
+   },
+   {
+    "qty": 4,
+    "name": "DemiMeramon",
+    "id": "BT3-006"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-625200",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/625200",
+  "name": "RustTyrannomon OTK",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100178738",
+  "notes": [
+   "The RustTyrannomon OTK Deck in Digimon Alysion offers a multi-attack synergy that plays with suspending and unsuspending cards. Read on to learn the RustTyrannomon Green OTK Deck card list, deck strategy, and how to counter decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 3,
+    "name": "Goblimon",
+    "id": "BT1-064"
+   },
+   {
+    "qty": 4,
+    "name": "Palmon",
+    "id": "BT1-067"
+   },
+   {
+    "qty": 4,
+    "name": "Agumon",
+    "id": "BT2-043"
+   },
+   {
+    "qty": 3,
+    "name": "Terriermon",
+    "id": "BT3-046"
+   },
+   {
+    "qty": 3,
+    "name": "Kabuterimon",
+    "id": "BT1-073"
+   },
+   {
+    "qty": 2,
+    "name": "Togemon",
+    "id": "BT1-074"
+   },
+   {
+    "qty": 4,
+    "name": "Tyrannomon",
+    "id": "BT2-044"
+   },
+   {
+    "qty": 2,
+    "name": "Stingmon",
+    "id": "BT3-050"
+   },
+   {
+    "qty": 2,
+    "name": "Okuwamon",
+    "id": "BT1-077"
+   },
+   {
+    "qty": 4,
+    "name": "MetalTyrannomon",
+    "id": "BT2-046"
+   },
+   {
+    "qty": 1,
+    "name": "Argomon",
+    "id": "BT2-047"
+   },
+   {
+    "qty": 1,
+    "name": "Blossomon",
+    "id": "BT3-054"
+   },
+   {
+    "qty": 2,
+    "name": "GranKuwagamon",
+    "id": "BT1-083"
+   },
+   {
+    "qty": 4,
+    "name": "RustTyrannomon",
+    "id": "BT2-051"
+   },
+   {
+    "qty": 2,
+    "name": "Mimi Tachikawa",
+    "id": "BT1-089"
+   },
+   {
+    "qty": 4,
+    "name": "Taiga",
+    "id": "BT2-088"
+   },
+   {
+    "qty": 3,
+    "name": "Dimension Scissor",
+    "id": "BT1-112"
+   },
+   {
+    "qty": 1,
+    "name": "Flower Cannon",
+    "id": "BT1-110"
+   },
+   {
+    "qty": 1,
+    "name": "Hidden Potential Discovered!",
+    "id": "BT3-103"
+   },
+   {
+    "qty": 4,
+    "name": "Minomon",
+    "id": "BT3-004"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-629201",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/629201",
+  "name": "Beelzemon Option Combo",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100174949",
+  "notes": [
+   "The Beelzemon Option Combo Deck in Digimon Alysion lets Impmon digivolve directly into Beelzemon for 4 memory once you have 10 cards in your trash. See the deck list and deck code, how to play its combos, and which card packs to open."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Impmon",
+    "id": "BT2-068"
+   },
+   {
+    "qty": 4,
+    "name": "Tapirmon",
+    "id": "BT2-070"
+   },
+   {
+    "qty": 2,
+    "name": "Gazimon",
+    "id": "BT3-077"
+   },
+   {
+    "qty": 2,
+    "name": "Tsukaimon",
+    "id": "BT3-079"
+   },
+   {
+    "qty": 2,
+    "name": "Vilemon",
+    "id": "BT2-072"
+   },
+   {
+    "qty": 4,
+    "name": "Devimon",
+    "id": "BT2-074"
+   },
+   {
+    "qty": 4,
+    "name": "Cerberusmon",
+    "id": "BT4-083"
+   },
+   {
+    "qty": 4,
+    "name": "Cerberusmon: Werewolf Mode",
+    "id": "BT4-086"
+   },
+   {
+    "qty": 4,
+    "name": "Beelzemon",
+    "id": "BT2-111"
+   },
+   {
+    "qty": 4,
+    "name": "Lilithmon",
+    "id": "BT3-091"
+   },
+   {
+    "qty": 1,
+    "name": "Millenniummon",
+    "id": "BT2-083"
+   },
+   {
+    "qty": 2,
+    "name": "Matt Ishida",
+    "id": "BT2-090"
+   },
+   {
+    "qty": 2,
+    "name": "Mimi Tachikawa",
+    "id": "BT3-096"
+   },
+   {
+    "qty": 1,
+    "name": "Back for Revenge!",
+    "id": "BT3-109"
+   },
+   {
+    "qty": 2,
+    "name": "Hell's Gate",
+    "id": "BT4-112"
+   },
+   {
+    "qty": 1,
+    "name": "Jack Raid",
+    "id": "BT4-111"
+   },
+   {
+    "qty": 3,
+    "name": "Necrophobia",
+    "id": "BT3-110"
+   },
+   {
+    "qty": 4,
+    "name": "Night Raid",
+    "id": "BT2-108"
+   },
+   {
+    "qty": 4,
+    "name": "DemiMeramon",
+    "id": "BT3-006"
+   },
+   {
+    "qty": 1,
+    "name": "Yaamon",
+    "id": "BT2-008"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "g8-637380",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/637380",
+  "name": "Cerberusmon Unsuspension",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100181346",
+  "notes": [
+   "The Cerberusmon Unsuspension Deck in Digimon Alysion offers strong early-game pressure through repeated attacks before transitioning into memory generation. Read on to learn the Cerberusmon Unsuspension Deck card list, deck strategy, and how to counter decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Gabumon",
+    "id": "BT1-029"
+   },
+   {
+    "qty": 2,
+    "name": "Tentomon",
+    "id": "BT1-066"
+   },
+   {
+    "qty": 2,
+    "name": "Kokuwamon",
+    "id": "BT1-068"
+   },
+   {
+    "qty": 2,
+    "name": "Veemon",
+    "id": "BT2-021"
+   },
+   {
+    "qty": 2,
+    "name": "Agumon",
+    "id": "BT2-043"
+   },
+   {
+    "qty": 3,
+    "name": "Garurumon",
+    "id": "BT1-036"
+   },
+   {
+    "qty": 3,
+    "name": "Ogremon",
+    "id": "BT1-069"
+   },
+   {
+    "qty": 2,
+    "name": "Woodmon",
+    "id": "BT1-072"
+   },
+   {
+    "qty": 2,
+    "name": "Airdramon",
+    "id": "BT3-024"
+   },
+   {
+    "qty": 4,
+    "name": "Cerberusmon",
+    "id": "BT1-039"
+   },
+   {
+    "qty": 2,
+    "name": "Lillymon",
+    "id": "BT1-079"
+   },
+   {
+    "qty": 2,
+    "name": "MetalTyrannomon",
+    "id": "BT2-046"
+   },
+   {
+    "qty": 3,
+    "name": "BanchoStingmon",
+    "id": "BT3-058"
+   },
+   {
+    "qty": 3,
+    "name": "MirageGaogamon",
+    "id": "BT4-035"
+   },
+   {
+    "qty": 3,
+    "name": "Ken Ichijoji",
+    "id": "BT3-094"
+   },
+   {
+    "qty": 3,
+    "name": "Matt Ishida",
+    "id": "BT1-086"
+   },
+   {
+    "qty": 2,
+    "name": "Grace Cross Freezer",
+    "id": "BT1-100"
+   },
+   {
+    "qty": 2,
+    "name": "Howling Crusher",
+    "id": "BT1-101"
+   },
+   {
+    "qty": 2,
+    "name": "I'll Drag You Into the Depths!",
+    "id": "BT4-101"
+   },
+   {
+    "qty": 2,
+    "name": "Positron Laser",
+    "id": "BT3-104"
+   },
+   {
+    "qty": 2,
+    "name": "Tanemon",
+    "id": "BT1-007"
+   },
+   {
+    "qty": 3,
+    "name": "Wanyamon",
+    "id": "BT1-004"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "g8-629183",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/629183",
+  "name": "Zephagamon Blocker",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100175209",
+  "notes": [
+   "The Zephagamon Blocker Deck in Digimon Alysion offers the player options to block enemy attacks, protect their Digimon from deletion, and counterattack afterward. Read on for the Zephagamon Blocker Deck's card list, deck strategy, and how to counter decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Gotsumon",
+    "id": "BT2-054"
+   },
+   {
+    "qty": 4,
+    "name": "ToyAgumon",
+    "id": "BT2-055"
+   },
+   {
+    "qty": 4,
+    "name": "Pteromon",
+    "id": "BD3-003"
+   },
+   {
+    "qty": 4,
+    "name": "Guardromon",
+    "id": "BT2-058"
+   },
+   {
+    "qty": 4,
+    "name": "Galemon",
+    "id": "BD3-004"
+   },
+   {
+    "qty": 4,
+    "name": "DarkTyrannomon",
+    "id": "ST5-08"
+   },
+   {
+    "qty": 4,
+    "name": "Kurisarimon",
+    "id": "P-014"
+   },
+   {
+    "qty": 3,
+    "name": "Andromon",
+    "id": "BD2-006"
+   },
+   {
+    "qty": 2,
+    "name": "WereGarurumon: Sagittarius Mode",
+    "id": "BD3-006"
+   },
+   {
+    "qty": 3,
+    "name": "GrandGalemon",
+    "id": "BD3-005"
+   },
+   {
+    "qty": 2,
+    "name": "Machinedramon",
+    "id": "BT2-066"
+   },
+   {
+    "qty": 2,
+    "name": "Craniamon",
+    "id": "BT3-075"
+   },
+   {
+    "qty": 4,
+    "name": "Zephagamon",
+    "id": "BD3-007"
+   },
+   {
+    "qty": 1,
+    "name": "Millenniummon",
+    "id": "BT2-083"
+   },
+   {
+    "qty": 1,
+    "name": "Omnimon Alter-S",
+    "id": "BT3-112"
+   },
+   {
+    "qty": 3,
+    "name": "Shoto Kazama (Black)",
+    "id": "BD3-008"
+   },
+   {
+    "qty": 1,
+    "name": "Beast Cyclone",
+    "id": "BT3-106"
+   },
+   {
+    "qty": 4,
+    "name": "Fluffymon",
+    "id": "BD3-001"
+   },
+   {
+    "qty": 1,
+    "name": "Kapurimon",
+    "id": "ST5-01"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "g8-640569",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/640569",
+  "name": "Yukinamon Battle Control",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100181188",
+  "notes": [
+   "Yukinamon Battle Control Deck in Digimon Alysion can beat a higher-DP Digimon by counting digivolution cards instead of DP. See the full card list, when to attack or block, and how to counter the deck."
+  ],
+  "cards": [
+   {
+    "qty": 1,
+    "name": "Gomamon",
+    "id": "ST2-02"
+   },
+   {
+    "qty": 4,
+    "name": "Renamon",
+    "id": "BD2-002"
+   },
+   {
+    "qty": 4,
+    "name": "Renamon",
+    "id": "SD02-02"
+   },
+   {
+    "qty": 4,
+    "name": "Gomamon",
+    "id": "P-004"
+   },
+   {
+    "qty": 2,
+    "name": "Gorillamon",
+    "id": "BT1-037"
+   },
+   {
+    "qty": 2,
+    "name": "Lobomon",
+    "id": "BT4-025"
+   },
+   {
+    "qty": 2,
+    "name": "Grizzlymon",
+    "id": "ST2-07"
+   },
+   {
+    "qty": 2,
+    "name": "Tenkomon",
+    "id": "BD2-003"
+   },
+   {
+    "qty": 3,
+    "name": "Tenkomon",
+    "id": "SD02-03"
+   },
+   {
+    "qty": 2,
+    "name": "MachGaogamon",
+    "id": "BT4-032"
+   },
+   {
+    "qty": 4,
+    "name": "Sekkamon",
+    "id": "BD2-004"
+   },
+   {
+    "qty": 3,
+    "name": "Sekkamon",
+    "id": "SD02-04"
+   },
+   {
+    "qty": 3,
+    "name": "Yukinamon",
+    "id": "BD2-005"
+   },
+   {
+    "qty": 4,
+    "name": "Yukinamon",
+    "id": "SD02-05"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon",
+    "id": "BT1-084"
+   },
+   {
+    "qty": 2,
+    "name": "Valner Dragnogh",
+    "id": "BD2-008"
+   },
+   {
+    "qty": 2,
+    "name": "Valner Dragnogh",
+    "id": "SD02-06"
+   },
+   {
+    "qty": 2,
+    "name": "Cocytus Breath",
+    "id": "ST2-16"
+   },
+   {
+    "qty": 2,
+    "name": "Hammer Spark",
+    "id": "ST2-13"
+   },
+   {
+    "qty": 4,
+    "name": "Viximon",
+    "id": "BD2-001"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-651095",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/651095",
+  "name": "Magnadramon Security Control",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "The Magnadramon Security Control Deck in Digimon Alysion offers Security recovery and extra attacks with BushiAgumon. Read on to learn the Magnadramon Security Control Deck card list, deck strategy, and how to build this deck."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Salamon",
+    "id": "BT2-034"
+   },
+   {
+    "qty": 4,
+    "name": "BushiAgumon",
+    "id": "BT4-038"
+   },
+   {
+    "qty": 1,
+    "name": "Lucemon",
+    "id": "BT4-115"
+   },
+   {
+    "qty": 2,
+    "name": "Piddomon",
+    "id": "BT4-042"
+   },
+   {
+    "qty": 4,
+    "name": "MagnaAngemon",
+    "id": "BT1-060"
+   },
+   {
+    "qty": 2,
+    "name": "Mistymon",
+    "id": "BT1-061"
+   },
+   {
+    "qty": 2,
+    "name": "Angewomon",
+    "id": "BT3-039"
+   },
+   {
+    "qty": 4,
+    "name": "Magnadramon",
+    "id": "BT2-039"
+   },
+   {
+    "qty": 3,
+    "name": "Mastemon",
+    "id": "BT3-090"
+   },
+   {
+    "qty": 4,
+    "name": "Kari Kamiya",
+    "id": "BT4-097"
+   },
+   {
+    "qty": 2,
+    "name": "Mimi Tachikawa",
+    "id": "BT3-096"
+   },
+   {
+    "qty": 3,
+    "name": "T.K. Takaishi",
+    "id": "BT1-087"
+   },
+   {
+    "qty": 2,
+    "name": "Blinding Ray",
+    "id": "BT4-104"
+   },
+   {
+    "qty": 4,
+    "name": "Eden's Javelin",
+    "id": "BT2-098"
+   },
+   {
+    "qty": 2,
+    "name": "Hell's Gate",
+    "id": "BT4-112"
+   },
+   {
+    "qty": 3,
+    "name": "Holy Wave",
+    "id": "BT1-107"
+   },
+   {
+    "qty": 2,
+    "name": "Purge Shine",
+    "id": "BT4-106"
+   },
+   {
+    "qty": 2,
+    "name": "Trump Sword",
+    "id": "BT2-110"
+   },
+   {
+    "qty": 1,
+    "name": "Cupimon",
+    "id": "BT1-006"
+   },
+   {
+    "qty": 4,
+    "name": "Upamon",
+    "id": "BT3-003"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "g8-625548",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/625548",
+  "name": "LordKnightmon DP Control",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "The LordKnightmon DP Control Deck in Digimon Alysion offers DP reduction and free Digimon plays whenever LordKnightmon attacks. Read on to learn the LordKnightmon DP Control Deck card list, deck strategy, and how to build this deck."
+  ],
+  "cards": [
+   {
+    "qty": 2,
+    "name": "Lopmon",
+    "id": "BT3-034"
+   },
+   {
+    "qty": 2,
+    "name": "BushiAgumon",
+    "id": "BT4-038"
+   },
+   {
+    "qty": 2,
+    "name": "Lucemon",
+    "id": "BT4-115"
+   },
+   {
+    "qty": 4,
+    "name": "Kotemon",
+    "id": "BT5-034"
+   },
+   {
+    "qty": 4,
+    "name": "Starmons",
+    "id": "BT5-035"
+   },
+   {
+    "qty": 3,
+    "name": "Turuiemon",
+    "id": "BT3-037"
+   },
+   {
+    "qty": 4,
+    "name": "Piddomon",
+    "id": "BT4-042"
+   },
+   {
+    "qty": 3,
+    "name": "Gladimon",
+    "id": "BT5-037"
+   },
+   {
+    "qty": 2,
+    "name": "Angewomon",
+    "id": "BT3-039"
+   },
+   {
+    "qty": 3,
+    "name": "WarGrowlmon",
+    "id": "BT4-046"
+   },
+   {
+    "qty": 4,
+    "name": "Knightmon",
+    "id": "BT5-042"
+   },
+   {
+    "qty": 2,
+    "name": "WarGreymon",
+    "id": "BT4-048"
+   },
+   {
+    "qty": 4,
+    "name": "LordKnightmon",
+    "id": "BT5-045"
+   },
+   {
+    "qty": 2,
+    "name": "Chaosmon: Valdur Arm",
+    "id": "BT4-091"
+   },
+   {
+    "qty": 3,
+    "name": "T.K. Takaishi",
+    "id": "BT1-087"
+   },
+   {
+    "qty": 1,
+    "name": "Tai Kamiya",
+    "id": "BT4-094"
+   },
+   {
+    "qty": 1,
+    "name": "Blinding Ray",
+    "id": "BT4-104"
+   },
+   {
+    "qty": 4,
+    "name": "Spiral Masquerade",
+    "id": "BT5-099"
+   },
+   {
+    "qty": 4,
+    "name": "Upamon",
+    "id": "BT3-003"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-651567",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/651567",
+  "name": "Omnimon Zwart Defeat Control",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": null,
+  "notes": [
+   "The Omnimon Zwart Defeat Control Deck in Digimon Alysion offers opportunities to remove anything the opponent plays, including tamers. Read on to learn the Omnimon Zwart Defeat Control Deck card list, deck strategy, and how to build this deck."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "ToyAgumon",
+    "id": "BT2-055"
+   },
+   {
+    "qty": 4,
+    "name": "Pteromon",
+    "id": "BD3-003"
+   },
+   {
+    "qty": 4,
+    "name": "Keramon",
+    "id": "P-013"
+   },
+   {
+    "qty": 4,
+    "name": "Clockmon",
+    "id": "BT3-066"
+   },
+   {
+    "qty": 4,
+    "name": "Sealsdramon",
+    "id": "BT4-067"
+   },
+   {
+    "qty": 2,
+    "name": "Mekanorimon",
+    "id": "BT5-062"
+   },
+   {
+    "qty": 2,
+    "name": "RaijiLudomon",
+    "id": "BT3-069"
+   },
+   {
+    "qty": 2,
+    "name": "MetalMamemon",
+    "id": "BT3-071"
+   },
+   {
+    "qty": 3,
+    "name": "Andromon",
+    "id": "BD2-006"
+   },
+   {
+    "qty": 2,
+    "name": "Machinedramon",
+    "id": "BT2-066"
+   },
+   {
+    "qty": 4,
+    "name": "Craniamon",
+    "id": "BT3-075"
+   },
+   {
+    "qty": 1,
+    "name": "Millenniummon",
+    "id": "BT2-083"
+   },
+   {
+    "qty": 1,
+    "name": "Chaosmon",
+    "id": "BT4-090"
+   },
+   {
+    "qty": 2,
+    "name": "Omnimon Zwart",
+    "id": "BT5-087"
+   },
+   {
+    "qty": 1,
+    "name": "Omnimon Zwart Defeat",
+    "id": "BT5-112"
+   },
+   {
+    "qty": 2,
+    "name": "Tai Kamiya",
+    "id": "BT2-089"
+   },
+   {
+    "qty": 2,
+    "name": "Tai Kamiya & Matt Ishida",
+    "id": "BT5-093"
+   },
+   {
+    "qty": 1,
+    "name": "All Delete",
+    "id": "BT5-110"
+   },
+   {
+    "qty": 3,
+    "name": "Atomic Ray",
+    "id": "BT2-104"
+   },
+   {
+    "qty": 2,
+    "name": "Final Zubagon Punch",
+    "id": "BT4-109"
+   },
+   {
+    "qty": 4,
+    "name": "Kapurimon",
+    "id": "ST5-01"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-637069",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/637069",
+  "name": "Lucemon Sacrifice Rush",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100180920",
+  "notes": [
+   "The Lucemon Sacrifice Rush Deck in Digimon Alysion uses Anubismon to revive Lucemon, recover Security, and prepare Rush attacks. Read on for this deck's card list, alternate cards, main strategy, and how to counter it."
+  ],
+  "cards": [
+   {
+    "qty": 1,
+    "name": "Gabumon",
+    "id": "BT2-069"
+   },
+   {
+    "qty": 4,
+    "name": "Tapirmon",
+    "id": "BT2-070"
+   },
+   {
+    "qty": 2,
+    "name": "Gazimon",
+    "id": "BT3-077"
+   },
+   {
+    "qty": 4,
+    "name": "Labramon",
+    "id": "BT4-079"
+   },
+   {
+    "qty": 4,
+    "name": "Lucemon",
+    "id": "BT4-115"
+   },
+   {
+    "qty": 4,
+    "name": "Garurumon",
+    "id": "BT2-073"
+   },
+   {
+    "qty": 2,
+    "name": "Devimon",
+    "id": "BT2-074"
+   },
+   {
+    "qty": 4,
+    "name": "Meramon",
+    "id": "BT3-083"
+   },
+   {
+    "qty": 1,
+    "name": "Kimeramon",
+    "id": "BT2-077"
+   },
+   {
+    "qty": 3,
+    "name": "SkullMeramon",
+    "id": "BT3-085"
+   },
+   {
+    "qty": 4,
+    "name": "LadyDevimon",
+    "id": "BT3-088"
+   },
+   {
+    "qty": 2,
+    "name": "Lilithmon",
+    "id": "BT3-091"
+   },
+   {
+    "qty": 4,
+    "name": "Anubismon",
+    "id": "BT4-087"
+   },
+   {
+    "qty": 2,
+    "name": "Mimi Tachikawa",
+    "id": "BT3-096"
+   },
+   {
+    "qty": 3,
+    "name": "T.K. Takaishi",
+    "id": "BT1-087"
+   },
+   {
+    "qty": 2,
+    "name": "Back for Revenge!",
+    "id": "BT3-109"
+   },
+   {
+    "qty": 2,
+    "name": "Death Claw",
+    "id": "ST6-15"
+   },
+   {
+    "qty": 1,
+    "name": "Heaven's Gate",
+    "id": "ST3-13"
+   },
+   {
+    "qty": 1,
+    "name": "Night Raid",
+    "id": "BT2-108"
+   },
+   {
+    "qty": 4,
+    "name": "DemiMeramon",
+    "id": "BT3-006"
+   }
+  ],
+  "total": 54
+ },
+ {
+  "id": "g8-644418",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/644418",
+  "name": "RagnaLoardmon Hybrid OTK",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "101588601",
+  "notes": [
+   "The RagnaLoardmon Hybrid OTK Deck in Digimon Alysion can check all five Security cards in one attack. Read on to learn the RagnaLoardmon Hybrid OTK Deck card list, deck strategy, and how to buid this deck."
+  ],
+  "cards": [
+   {
+    "qty": 3,
+    "name": "Agumon",
+    "id": "ST1-03"
+   },
+   {
+    "qty": 4,
+    "name": "Zubamon",
+    "id": "BT3-008"
+   },
+   {
+    "qty": 3,
+    "name": "Ludomon",
+    "id": "BT3-062"
+   },
+   {
+    "qty": 3,
+    "name": "Flamemon",
+    "id": "BT4-009"
+   },
+   {
+    "qty": 2,
+    "name": "DarkTyrannomon",
+    "id": "BT1-019"
+   },
+   {
+    "qty": 4,
+    "name": "ZubaEagermon",
+    "id": "BT3-010"
+   },
+   {
+    "qty": 3,
+    "name": "Agunimon",
+    "id": "BT4-011"
+   },
+   {
+    "qty": 2,
+    "name": "Greymon",
+    "id": "ST1-07"
+   },
+   {
+    "qty": 2,
+    "name": "Groundramon",
+    "id": "BT1-020"
+   },
+   {
+    "qty": 4,
+    "name": "Duramon",
+    "id": "BT3-013"
+   },
+   {
+    "qty": 2,
+    "name": "RizeGreymon",
+    "id": "BT4-017"
+   },
+   {
+    "qty": 4,
+    "name": "Durandamon",
+    "id": "BT3-016"
+   },
+   {
+    "qty": 3,
+    "name": "BryweLudramon",
+    "id": "BT3-072"
+   },
+   {
+    "qty": 4,
+    "name": "RagnaLoardmon",
+    "id": "BT3-019"
+   },
+   {
+    "qty": 4,
+    "name": "Tai Kamiya",
+    "id": "BT1-085"
+   },
+   {
+    "qty": 2,
+    "name": "A Delicate Plan",
+    "id": "BT3-097"
+   },
+   {
+    "qty": 1,
+    "name": "Gaia Force",
+    "id": "ST1-16"
+   },
+   {
+    "qty": 1,
+    "name": "Bebydomon",
+    "id": "BT1-002"
+   },
+   {
+    "qty": 4,
+    "name": "Sakuttomon",
+    "id": "BT4-001"
+   }
+  ],
+  "total": 55
+ },
+ {
+  "id": "g8-630077",
+  "source": "Game8",
+  "url": "https://game8.co/games/Digimon-Alysion/archives/630077",
+  "name": "BushiAgumon Rookie Rush",
+  "author": "Game8",
+  "official": false,
+  "archetype": null,
+  "deckCode": "66928513",
+  "notes": [
+   "The BushiAgumon Rookie Rush Deck in Digimon Alysion offers the ability to pressure the enemy's security stack with low-cost Digimon before finishing them off with Rush attacks. Read on to see the BushiAgumon Rookie Rush Deck's card list, deck strategy, and how to counter decks like this."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "Tsukaimon",
+    "id": "BT1-045"
+   },
+   {
+    "qty": 3,
+    "name": "Kudamon",
+    "id": "BT1-046"
+   },
+   {
+    "qty": 3,
+    "name": "Salamon",
+    "id": "BT2-034"
+   },
+   {
+    "qty": 3,
+    "name": "Armadillomon",
+    "id": "BT3-032"
+   },
+   {
+    "qty": 2,
+    "name": "Salamon",
+    "id": "BT3-033"
+   },
+   {
+    "qty": 4,
+    "name": "Lopmon",
+    "id": "BT3-034"
+   },
+   {
+    "qty": 4,
+    "name": "Aruraumon",
+    "id": "BT3-044"
+   },
+   {
+    "qty": 4,
+    "name": "Terriermon",
+    "id": "BT3-046"
+   },
+   {
+    "qty": 4,
+    "name": "Falcomon",
+    "id": "BT4-036"
+   },
+   {
+    "qty": 2,
+    "name": "Kudamon",
+    "id": "BT4-037"
+   },
+   {
+    "qty": 4,
+    "name": "BushiAgumon",
+    "id": "BT4-038"
+   },
+   {
+    "qty": 4,
+    "name": "Liollmon",
+    "id": "BT4-050"
+   },
+   {
+    "qty": 4,
+    "name": "Turuiemon",
+    "id": "BT3-037"
+   },
+   {
+    "qty": 1,
+    "name": "Blinding Ray",
+    "id": "BT4-104"
+   },
+   {
+    "qty": 4,
+    "name": "Needle Spray",
+    "id": "ST4-15"
+   },
+   {
+    "qty": 4,
+    "name": "Upamon",
+    "id": "BT3-003"
+   }
+  ],
+  "total": 54
  }
 ]

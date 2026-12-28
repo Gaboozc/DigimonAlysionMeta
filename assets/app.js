@@ -129,7 +129,9 @@
 
   // ---------- dónde conseguir una carta ----------
   const packByCode = new Map(DB.packs.map((p) => [p.code, p]));
-  const KIND_ES = { booster: "Sobre", starter: "Mazo de inicio", entry: "Mazo de entrada" };
+  const KIND_ES = { booster: "Sobre", starter: "Mazo de inicio", entry: "Mazo de entrada", story: "Mazo del Modo Historia" };
+  // Cartas de mazos especiales que el juego aún no vende: solo aparecen en listas del meta.
+  const SPECIAL_SETS = { ST10: "Carta del mazo especial ST-10 (Mastemon)", ED01: "Carta del mazo especial ED-01 de ALYSION (Rubeusdramon y Yukinamon)" };
   const ALYSION_STARTERS = { SD01: "Mazo de inicio de ALYSION SD-01 (Gemmon)", SD02: "Mazo de inicio de ALYSION SD-02 (Yukinamon)" };
   // Portada del sobre: arte real para BD-01..04; para mazos ST/EN, su carta de portada (el Digimon de más nivel).
   const PACK_ART = { "BD-01": "assets/packs/BD-01.webp", "BD-02": "assets/packs/BD-02.webp", "BD-03": "assets/packs/BD-03.webp", "BD-04": "assets/packs/BD-04.webp", "BD-05": "https://assets.simbozz.gg/Digimon_Alysion/BT5-086.webp" };
@@ -157,8 +159,11 @@
       const art = h("a", { href: `#/sobres/${encodeURIComponent(code)}`, onclick: () => modal.close(), tabindex: "-1", "aria-hidden": "true" }, packArt(p, "thumb"));
       const link = h("a", { href: `#/sobres/${encodeURIComponent(code)}`, onclick: () => modal.close() }, `${KIND_ES[p.kind] || "Sobre"} ${code} · ${p.name}`);
       const inList = p.list ? p.list.find((l) => l.id === c.id) : null;
-      if (p.kind !== "booster") return h("li", { class: "packli" }, art, h("div", null, shopTag(), link, inList ? h("span", { class: "small muted" }, ` · ×${inList.qty} en el mazo`) : null,
-        h("div", { class: "small muted" }, `Se compra en la Tienda: llave del mazo por ${SHOP.deckPrice || "250 DigiGems"}; recibes el mazo al completar su misión.${p.kind === "starter" ? " No sale en los sobres." : ""}`)));
+      const qty = inList ? h("span", { class: "small muted" }, ` · ×${inList.qty} en el mazo`) : null;
+      if (p.kind === "story") return h("li", { class: "packli" }, art, h("div", null, link, qty,
+        h("div", { class: "small muted" }, "Se consigue gratis en el Modo Historia.")));
+      if (p.kind !== "booster") return h("li", { class: "packli" }, art, h("div", null, shopTag(), link, qty,
+        h("div", { class: "small muted" }, `Se compra en la Tienda: llave del mazo por ${SHOP.deckPrice || "250 DigiGems"}; recibes el mazo al completar su misión.${p.kind === "starter" && /^ST\d/.test(c.id) ? " No sale en los sobres." : ""}`)));
       const rate = p.rates.find((r) => r.rarity === c.rarity);
       const pct = rate ? parseFloat(rate.perCardPack) : NaN;
       return h("li", { class: "packli" }, art, h("div", null, link,
@@ -180,6 +185,7 @@
     }
     if (!items.length) {
       items.push(h("li", null, ALYSION_STARTERS[set] ? `${ALYSION_STARTERS[set]}: se consigue gratis en el Modo Historia. No sale en los sobres.`
+        : SPECIAL_SETS[set] ? `${SPECIAL_SETS[set]}. No sale en los sobres y aún no está a la venta en la Tienda; la usan algunas listas del meta.`
         : "No aparece en ningún sobre ni mazo de inicio registrado."));
     }
     return h("div", { class: "effect where" }, h("h4", null, "Dónde conseguirla"),
@@ -606,14 +612,15 @@
           h("div", { class: "cardgrid small" }, highValue.map(([id, u]) => cardTile(id, { badge: `${u.decks}`, caption: RARITY_SHORT[cardById.get(id).rarity] })))] : null,
         h("details", { style: "margin-top:10px" }, h("summary", { class: "muted", style: "cursor:pointer" }, p.list ? `Ver la lista (${p.cards.length} cartas distintas)` : `Ver las ${p.cards.length} cartas`),
           h("div", { class: "cardgrid small", style: "margin-top:10px" }, p.list ? p.list.map((l) => cardTile(l.id, { qty: l.qty })) : p.cards.map((id) => cardTile(id))),
-          p.source ? h("p", { class: "small faint", style: "margin:8px 0 0" }, "Lista según ", h("a", { href: p.source, target: "_blank", rel: "noopener" }, "Game8"), ".") : null,
+          p.source ? h("p", { class: "small faint", style: "margin:8px 0 0" }, "Lista según ", h("a", { href: p.source, target: "_blank", rel: "noopener" }, "Game8"), ".", p.deckCode ? ` Código de mazo: ${p.deckCode}.` : "") : null,
+          !p.list && p.kind !== "booster" ? h("p", { class: "small faint", style: "margin:8px 0 0" }, "Aún no hay una lista completa publicada: se muestran las cartas propias del mazo.", p.info ? ` ${p.info}.` : "") : null,
           p.list ? h("a", { class: "btn", href: `#/builder/pack:${p.code}`, style: "margin-top:8px" }, "Copiar al Deck Builder") : null));
     };
     return [
       h("h1", null, "Sobres y mazos de inicio"),
       h("p", { class: "muted" }, meta.rules.packs),
       h("div", { class: "grid" }, boosters.map(packBlock)),
-      h("h2", null, "Mazos de inicio (ST) y de entrada (EN)"),
+      h("h2", null, "Mazos de inicio (ST), de entrada (EN) y del Modo Historia (SD)"),
       h("p", { class: "muted" }, meta.rules.starters),
       h("div", { class: "grid cols-2" }, others.map(packBlock)),
     ];
@@ -638,11 +645,14 @@
       h("div", { class: "panel" }, h("h3", null, "Qué se puede comprar"), h("ul", { class: "clean" }, (SHOP.sells || []).map((t) => h("li", null, t)))),
       h("h2", null, `Mazos de inicio (ST) · ${SHOP.deckPrice || "250 DigiGems"} cada uno`),
       h("p", { class: "muted" }, SHOP.deckHow || ""),
-      h("div", { class: "grid cols-3" }, starters.map((p) => deckRow(p.code, p.name, `${p.cards.length} cartas distintas · cartas exclusivas (no salen en sobres)`, (SHOP.starterTiers || {})[p.code]))),
+      h("div", { class: "grid cols-3" }, starters.map((p) => deckRow(p.code, p.name, p.list ? `Lista completa: 50 cartas + 4 Digi-Huevos · ${p.cards.length} cartas distintas` : `${p.cards.length} cartas propias · lista completa pendiente`, (SHOP.starterTiers || {})[p.code]))),
       h("h2", null, `Mazos de entrada (EN) · ${SHOP.deckPrice || "250 DigiGems"} cada uno`),
       h("p", { class: "muted" }, SHOP.entryNote || ""),
       h("div", { class: "grid cols-3" }, (SHOP.entryDecks || []).map((d) => deckRow(d.code, d.name, [`Misión para desbloquearlo: ${d.mission}`, h("br"), d.list ? "Lista completa: 50 cartas + 4 Digi-Huevos" : "Lista de cartas pendiente"], d.tier))),
-      h("p", { class: "small faint" }, "Tier de los mazos ST y EN según Game8. ", SHOP.storyDecks || ""),
+      h("h2", null, "Mazos del Modo Historia (SD) · gratis"),
+      h("p", { class: "muted" }, SHOP.storyDecks || ""),
+      h("div", { class: "grid cols-3" }, DB.packs.filter((p) => p.kind === "story").map((p) => deckRow(p.code, p.name, "Recompensa del Modo Historia · lista completa: 50 cartas + 4 Digi-Huevos"))),
+      h("p", { class: "small faint" }, "Tier de los mazos ST y EN según Game8."),
       h("h2", null, `Cartas promo · ${SHOP.promoPrice || "desde 500 monedas por copia"}`),
       h("p", { class: "muted" }, "Solo se consiguen en la Tienda, con monedas: no salen en sobres ni se pueden crear con CP. ★ = número de listas del meta que la usan."),
       h("div", { class: "cardgrid small" }, promos.map((id) => cardTile(id, { badge: DB.usage[id] ? `★ ${DB.usage[id].decks}` : null, caption: id }))),

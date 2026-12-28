@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Añade a data/ las cartas de BD-05 (Battle of Omni) y las promos P-028 a P-040.
+"""Añade a data/ lo publicado con la Temporada 2: BD-05 (Battle of Omni), las promos P-028 a
+P-040, los mazos de inicio ST-07/ST-08, las cartas ST10 y ED01 que usan mazos del meta, y las
+listas de mazos de simbozz.gg y Game8.
 
 Uso:  python3 -I scripts/import_bd05.py <carpeta_raw> data
 
@@ -7,7 +9,10 @@ Uso:  python3 -I scripts/import_bd05.py <carpeta_raw> data
   sb_recs.json     registros de la base de cartas de simbozz.gg (número, nombre, color,
                    tipo, nivel, rareza, sobre, variante de arte, texto resumido)
   dcio/<ID>.json   respuesta de https://digimoncard.io/api-public/search.php?card=<ID>
-                   (texto completo de las cartas BT5 y promos; coincide con simbozz)
+                   (texto completo de las cartas BT5, promos, ST10 y ED01; coincide con simbozz)
+  simbozz/*.html   guías de mazo de https://simbozz.gg/digimon-alysion/decks/<slug>
+  g8_decks.json    listas de Game8 leídas de sus páginas de mazo (id de artículo, nombre,
+                   código de mazo, entradilla y cartas con cantidad)
 
 Las 10 exclusivas de ALYSION (BD5-001 a BD5-010) no están en digimoncard.io: su texto
 está transcrito a mano más abajo, a partir de la carta (imagen de simbozz.gg) y del
@@ -168,7 +173,9 @@ sb = {r["id"]: r for r in recs if r["art"] in ("regular", "promo")}
 alt = {r["id"].split("_")[0] for r in recs if "_" in r["id"]}
 
 new = []
-ids = [f"BT5-{n:03d}" for n in range(1, 113)] + [f"P-{n:03d}" for n in range(28, 41)]
+# ST10 y ED01: no salen en sobres, pero las usan mazos del meta de simbozz.gg.
+OTHER = [f"ST10-{n:02d}" for n in range(1, 16)] + ["ED01-01", "ED01-02", "ED01-09", "ED01-10"]
+ids = [f"BT5-{n:03d}" for n in range(1, 113)] + [f"P-{n:03d}" for n in range(28, 41)] + OTHER
 for cid in ids:
     d = next(x for x in json.load(open(os.path.join(RAW, "dcio", cid + ".json"), encoding="utf-8")) if x["id"] == cid)
     r = sb[cid]
@@ -188,7 +195,7 @@ for cid in ids:
         "image": f"https://images.digimoncard.io/images/cards/{cid}.jpg",
         "altArt": cid in alt,
     }
-    if not cid.startswith("P-"):
+    if cid.startswith("BT5-"):
         card["packs"] = ["BD-05"]
     new.append(card)
 
@@ -211,7 +218,7 @@ cards = json.load(open(path, encoding="utf-8"))
 have = {c["id"] for c in cards}
 cards = sorted([c for c in cards if c["id"] not in {n["id"] for n in new}] + new, key=lambda c: c["id"])
 json.dump(cards, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-print(f"cards.json: {len(new)} cartas de BD-05/promos ({sum(1 for n in new if n['id'] not in have)} nuevas), total {len(cards)}")
+print(f"cards.json: {len(new)} cartas de BD-05/promos/ST10/ED01 ({sum(1 for n in new if n['id'] not in have)} nuevas), total {len(cards)}")
 
 # --- packs.json -------------------------------------------------------------------------
 SLOTS = {"Common": 55.8, "Uncommon": 24.0, "Rare": 15.0, "Super Rare": 4.0, "Secret Rare": 0.5}
@@ -233,6 +240,23 @@ ppath = os.path.join(OUT, "packs.json")
 packs = [p for p in json.load(open(ppath, encoding="utf-8")) if p["code"] != "BD-05"]
 idx = max(i for i, p in enumerate(packs) if p["kind"] == "booster") + 1
 packs.insert(idx, pack)
+
+# Mazos de inicio ST-07 y ST-08, a la venta en la Tienda desde la Temporada 2 (23-12-2026).
+# Game8 aún no publica su lista: la ficha lleva las cartas ST7/ST8, como ST-01 a ST-06.
+# Hasta ahora sus cartas colgaban de EN-01/EN-03 de MetaAlysion, que en el juego son otros mazos.
+byid = {c["id"]: c for c in cards}
+for code, name, prefix, g8code in (("ST-07", "Gallantmon", "ST7", "102616257"), ("ST-08", "UlforceVeedramon", "ST8", "102622398")):
+    ids_st = sorted(i for i in byid if i.startswith(prefix + "-"))
+    for i in ids_st:
+        byid[i]["packs"] = [code]
+    packs = [p for p in packs if p["code"] != code]
+    packs.append({"code": code, "name": name, "kind": "starter", "description": "",
+                  "info": f"Código de mazo (Game8): {g8code}", "rates": [], "cards": ids_st})
+    print(f"packs.json: {code} {name} con {len(ids_st)} cartas")
+for p in packs:
+    if p["code"] in ("EN-01", "EN-03") and all(i.startswith(("ST7-", "ST8-")) for i in p["cards"]):
+        p["cards"] = []  # la lista real del juego la pone meta.json (shop.entryDecks)
+json.dump(cards, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 json.dump(packs, open(ppath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(f"packs.json: BD-05 con {len(pack_cards)} cartas")
 
@@ -298,3 +322,67 @@ json.dump(decks, open(dpath, "w", encoding="utf-8"), ensure_ascii=False, indent=
 print(f"decks.json: {len(added)} mazos de simbozz.gg añadidos o actualizados, total {len(decks)}")
 for d in added:
     print(f"  {d['name']}: {d['total']} cartas")
+
+# --- listas de Game8 ----------------------------------------------------------------------
+# Mazos del meta -> decks.json. Mazos del juego (ST, EN, SD) -> meta.json (shop.*), que el
+# bundle convierte en la lista de cada mazo en la vista de sobres.
+g8path = os.path.join(RAW, "g8_decks.json")
+g8 = json.load(open(g8path, encoding="utf-8")) if os.path.exists(g8path) else []
+ctype = {c["id"]: c["type"] for c in cards}
+
+
+def norm(cid):
+    if cid in known:
+        return cid
+    alt = re.sub(r"^([A-Z]+)(\d)-", r"\g<1>0\2-", cid)
+    return alt if alt in known else cid
+
+
+def split_list(rows):
+    main = [[r["id"], r["qty"]] for r in rows if ctype.get(r["id"]) != "Digi-Egg"]
+    eggs = [[r["id"], r["qty"]] for r in rows if ctype.get(r["id"]) == "Digi-Egg"]
+    return {"main": main, "eggs": eggs}
+
+
+mpath = os.path.join(OUT, "meta.json")
+meta = json.load(open(mpath, encoding="utf-8"))
+shop = meta["shop"]
+entry = {d["code"]: d for d in shop["entryDecks"]}
+shop.setdefault("starterLists", {})
+shop.setdefault("storyLists", {})
+g8_added = []
+for d in g8:
+    url = f"https://game8.co/games/Digimon-Alysion/archives/{d['aid']}"
+    rows = [{"id": norm(c["id"]), "qty": c["qty"], "name": c["name"]} for c in d["cards"]]
+    miss = sorted({r["id"] for r in rows if r["id"] not in known})
+    lst = split_list(rows)
+    nmain = sum(q for _, q in lst["main"])
+    if miss or nmain != 50:
+        print(f"  Game8 omitido {d['name']}: {nmain} cartas en el mazo principal" + (f", faltan {miss}" if miss else ""))
+        continue
+    m = re.match(r"(ST|EN|SD)-(\d\d) (.+?) Deck$", d["name"])
+    if m:
+        code = f"{m.group(1)}-{m.group(2)}"
+        item = {"list": lst, "source": url, "deckCode": d["deckCode"]}
+        if m.group(1) == "EN":
+            if code in entry and not entry[code].get("list"):  # EN-01 a EN-04 ya tienen lista
+                entry[code].update(item)
+                print(f"  Game8 {code}: lista añadida")
+        elif m.group(1) == "ST":
+            shop["starterLists"][code] = item
+        else:
+            shop["storyLists"][code] = dict(item, name=m.group(3))
+        continue
+    deck = {
+        "id": "g8-" + d["aid"], "source": "Game8", "url": url,
+        "name": re.sub(r" Deck$", "", d["name"]), "author": "Game8", "official": False, "archetype": None,
+        "deckCode": d["deckCode"], "notes": [d["lead"]] if d["lead"] else [],
+        "cards": [{"qty": r["qty"], "name": names.get(r["id"], r["name"]), "id": r["id"]} for r in rows],
+        "total": sum(r["qty"] for r in rows),
+    }
+    decks = [x for x in decks if x["id"] != deck["id"]] + [deck]
+    g8_added.append(deck["name"])
+json.dump(decks, open(dpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+open(mpath, "w", encoding="utf-8").write(json.dumps(meta, ensure_ascii=False, indent=2) + "\n")
+print(f"decks.json: {len(g8_added)} mazos del meta de Game8 · meta.json: listas de "
+      f"{len(shop['starterLists'])} ST, {len(shop['storyLists'])} SD y {sum(1 for d in shop['entryDecks'] if d.get('list'))} EN")
