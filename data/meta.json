@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "season": "Ranked Temporada 2 · Pool BD-01 a BD-05",
   "sources": [
     {
@@ -20,8 +20,8 @@
       "id": "g8",
       "name": "Game8",
       "url": "https://game8.co/games/Digimon-Alysion/archives/557342",
-      "date": "2026-12-28",
-      "method": "Tier list editorial con códigos de mazo; actualizada varias veces en diciembre."
+      "date": "2026-12-29",
+      "method": "Tier list editorial con códigos de mazo; rehecha el 29-12-2026 con BD-05."
     },
     {
       "id": "dad",
@@ -34,8 +34,8 @@
       "id": "dac",
       "name": "digimonalysion.com",
       "url": "https://digimonalysion.com/",
-      "date": "2026-12-01",
-      "method": "Primer torneo comunitario (LDCC Shardbreaker #1) y 22 listas verificadas."
+      "date": "2026-12-06",
+      "method": "Torneos comunitarios (LDCC Shardbreaker #1, Lacuna Cup #1 y Eagle's Nest) y 24 listas verificadas."
     }
   ],
   "tierPoints": {
@@ -85,8 +85,8 @@
       "tiers": {
         "ma": "S",
         "sb": "S",
-        "g8": "S",
         "dad": "A",
+        "g8": "S",
         "dac": "S"
       },
       "winrate": {
@@ -142,7 +142,7 @@
       "tiers": {
         "ma": "S",
         "sb": "S",
-        "g8": "S",
+        "g8": "A",
         "dac": "S"
       },
       "cp": {
@@ -196,8 +196,9 @@
       "tiers": {
         "ma": "S",
         "sb": "S",
-        "g8": "A",
-        "dad": "S"
+        "dad": "S",
+        "g8": "S",
+        "dac": "A"
       },
       "winrate": {
         "dad": 61.7
@@ -249,8 +250,8 @@
       "tiers": {
         "ma": "A",
         "sb": "A",
-        "g8": "S",
         "dad": "A",
+        "g8": "A",
         "dac": "A"
       },
       "winrate": {
@@ -361,8 +362,9 @@
       "tiers": {
         "ma": "B",
         "sb": "S",
+        "dad": "S",
         "g8": "A",
-        "dad": "S"
+        "dac": "B"
       },
       "winrate": {
         "dad": 81.1
@@ -418,8 +420,8 @@
       "tiers": {
         "ma": "A",
         "sb": "A",
-        "g8": "A",
         "dad": "B",
+        "g8": "A",
         "dac": "A"
       },
       "winrate": {
@@ -471,8 +473,8 @@
       "tiers": {
         "ma": "A",
         "sb": "B",
-        "g8": "A",
-        "dad": "C"
+        "dad": "C",
+        "g8": "A"
       },
       "winrate": {
         "dad": 35.6
@@ -524,8 +526,8 @@
       "style": "Midrange",
       "tiers": {
         "ma": "C",
-        "g8": "A",
         "dad": "A",
+        "g8": "A",
         "dac": "A"
       },
       "winrate": {
@@ -578,8 +580,9 @@
       "style": "Combo / Rush desde la basura",
       "tiers": {
         "sb": "B",
+        "dad": "A",
         "g8": "B",
-        "dad": "A"
+        "dac": "B"
       },
       "winrate": {
         "dad": 59.7
@@ -676,8 +679,8 @@
       "style": "Control / Eliminación",
       "tiers": {
         "ma": "B",
-        "g8": "A",
         "dad": "C",
+        "g8": "A",
         "dac": "A"
       },
       "winrate": {
@@ -726,8 +729,8 @@
       "style": "Midrange",
       "tiers": {
         "sb": "B",
-        "g8": "B",
         "dad": "B",
+        "g8": "B",
         "dac": "A"
       },
       "winrate": {
@@ -1043,8 +1046,9 @@
       "keyCard": "ST8-10",
       "style": "Jamming / Tempo",
       "tiers": {
+        "dad": "C",
         "g8": "A",
-        "dad": "C"
+        "dac": "B"
       },
       "winrate": {
         "dad": 38.6
@@ -1291,7 +1295,8 @@
       "keyCard": "BT3-090",
       "style": "Control",
       "tiers": {
-        "g8": "B"
+        "g8": "B",
+        "dac": "B"
       },
       "summary": "Mastemon descarta una seguridad de cada jugador y revive a Lucemon para recuperar la tuya.",
       "plan": "",
@@ -1360,7 +1365,8 @@
       "keyCard": "BT3-019",
       "style": "OTK",
       "tiers": {
-        "g8": "B"
+        "g8": "B",
+        "dac": "A"
       },
       "summary": "Puede revisar las cinco seguridades en un ataque, pero necesita varias cartas concretas.",
       "plan": "",
@@ -1450,23 +1456,23 @@
       ],
       "keyCard": "BT5-019",
       "style": "Agresivo / Blitz",
-      "tiers": {},
-      "cp": {},
-      "outlook": {
-        "label": "Nuevo BD-05",
-        "text": "Llegó con BD-05 (23-12-2026). Las fuentes aún no lo han puntuado en una tier list."
+      "tiers": {
+        "g8": "A"
       },
+      "cp": {},
       "summary": "El mazo rojo de BD-05: ataca en el turno en que digievoluciona gracias a <Blitz>, suma chequeos de seguridad con OmniShoutmon y elimina Digimon con Shoutmon DX. Remata con Omnimon (BT5-086).",
       "plan": "Sube Shoutmon → OmniShoutmon (desde la mano por 4 de memoria, sin cumplir requisitos) → Shoutmon DX. Shoutmon DX ataca con Blitz y, por cada OmniShoutmon o ZeigGreymon en sus fuentes, borra un Digimon rival de 5000 DP o menos. Shoutmon (King Version), exclusivo de ALYSION, da Piercing a los Digimon con Blitz. Omnimon entra desde un nivel 6 rojo o azul, ataca con Blitz y se reactiva.",
       "strengths": [
         "Ataca en el mismo turno en que digievoluciona: castiga al rival que se queda con memoria.",
         "OmniShoutmon heredado da Security A. +1 con Blitz: varios chequeos por ataque.",
-        "Shoutmon DX limpia blockers pequeños antes de atacar."
+        "Shoutmon DX limpia blockers pequeños antes de atacar.",
+        "Game8 (A): Shoutmon DX elimina un Digimon de 5000 DP o menos por cada OmniShoutmon o ZeigGreymon debajo, y con Blitz ataca aunque la digievolución pase memoria al rival."
       ],
       "weaknesses": [
         "Blitz exige que el rival tenga al menos 1 de memoria: un rival que pasa turno a 0 lo frena.",
         "Depende de juntar OmniShoutmon y ZeigGreymon en las fuentes para borrar varios Digimon.",
-        "Cuatro Super Raras de BD-05 (Shoutmon DX) más Omnimon: caro."
+        "Cuatro Super Raras de BD-05 (Shoutmon DX) más Omnimon: caro.",
+        "Game8: un Blocker grande sobrevive a la eliminación, y sin OmniShoutmon ni ZeigGreymon debajo no elimina nada."
       ],
       "keyCards": [
         "BT5-019",
@@ -1478,7 +1484,12 @@
       "packs": [
         "BD-05"
       ],
-      "deckCodes": [],
+      "deckCodes": [
+        {
+          "code": "101992495",
+          "source": "g8"
+        }
+      ],
       "deckMatch": [
         "Shoutmon DX",
         "Shoutmon Blitz"
@@ -1535,23 +1546,25 @@
       ],
       "keyCard": "BT5-045",
       "style": "Despliegue / Reducción de DP",
-      "tiers": {},
-      "cp": {},
-      "outlook": {
-        "label": "Nuevo BD-05",
-        "text": "Llegó con BD-05 (23-12-2026). simbozz.gg lo presenta como posible mejor mazo amarillo del set; aún sin tier list."
+      "tiers": {
+        "g8": "S"
+      },
+      "cp": {
+        "g8": 15040
       },
       "summary": "Llena la mesa de Digimon gratis y reduce DP en masa. LordKnightmon juega un nivel 3 amarillo o un Warrior desde la mano en cada ataque y gana +1000 DP por cada otro Digimon tuyo.",
       "plan": "Starmons, Knightmon y Spiral Masquerade restan DP según cuántos Digimon tengas (Knightmon resta 4000 al entrar). LordKnightmon digievoluciona desde un nivel 5 amarillo y, al atacar, saca gratis otro Digimon desde la mano, que vuelve a disparar sus efectos de [On Play]. WarGreymon BT4-048 y Chaosmon: Valdur Arm siguen como remates; Pulsemon y Yellow Memory Boost! aportan robo y memoria.",
       "strengths": [
         "Cada ataque de LordKnightmon añade un Digimon gratis a la mesa.",
         "La reducción de DP escala con el tamaño de tu mesa y limpia blockers.",
-        "Aprovecha cartas amarillas de BD-03/BD-04 que ya tienes (WarGreymon, Angewomon)."
+        "Aprovecha cartas amarillas de BD-03/BD-04 que ya tienes (WarGreymon, Angewomon).",
+        "Game8 (S): al atacar juega Knightmon gratis, que quita 4000 DP y deja otro nivel 5 listo para subir a un segundo LordKnightmon."
       ],
       "weaknesses": [
         "Los efectos de borrado en masa del rival desmontan la mesa y el DP de LordKnightmon.",
         "Necesita mano llena de niveles 3 o Warriors para seguir sacando Digimon.",
-        "Tres LordKnightmon (Super Rara) más WarGreymon y Chaosmon."
+        "Tres LordKnightmon (Super Rara) más WarGreymon y Chaosmon.",
+        "Game8: necesitas un Warrior amarillo o un nivel 3 amarillo en la mano para la jugada gratis, y cada Digimon tuyo que pierdes le baja el DP."
       ],
       "keyCards": [
         "BT5-045",
@@ -1583,7 +1596,7 @@
       "keyCard": "BD1-006",
       "style": "Midrange / Eliminación",
       "tiers": {
-        "g8": "A"
+        "g8": "B"
       },
       "cp": {
         "g8": 9880
@@ -1770,23 +1783,23 @@
       ],
       "keyCard": "BT5-112",
       "style": "Control / Blockers",
-      "tiers": {},
-      "cp": {},
-      "outlook": {
-        "label": "Nuevo BD-05",
-        "text": "Llegó con BD-05 (23-12-2026). Game8 lo tiene «por clasificar»."
+      "tiers": {
+        "g8": "B"
       },
+      "cp": {},
       "summary": "Control negro de Blockers protegido por Craniamon, con Omnimon Zwart y Omnimon Zwart Defeat (Secreta de BD-05) como remates que también eliminan Tamers.",
       "plan": "Digievoluciona rápido a Craniamon: tus Digimon con Blocker no pueden ser borrados por efectos rivales. Frena la partida con muchos Blockers (ToyAgumon con Reboot, Andromon, MetalMamemon) y elimina amenazas con Atomic Ray y All Delete. Remata con Omnimon Zwart, Omnimon Zwart Defeat, Machinedramon o Millenniummon.",
       "strengths": [
         "Craniamon hace muy difícil quitar sus Blockers.",
         "Omnimon Zwart Defeat puede eliminar Tamers.",
-        "Ralentiza mucho la partida."
+        "Ralentiza mucho la partida.",
+        "Game8 (B): Craniamon protege a tus Blockers de los efectos de eliminación y Omnimon Zwart Defeat elimina un Tamer al digievolucionar."
       ],
       "weaknesses": [
         "Muchos de sus Blockers tienen poco DP.",
         "Rookie Rush con Digimon bien armados lo castiga.",
-        "No tiene forma de recuperar seguridad."
+        "No tiene forma de recuperar seguridad.",
+        "Game8: la lista solo lleva 1 Zwart Defeat, y Craniamon no salva a un Blocker que se queda a 0 DP."
       ],
       "keyCards": [
         "BT5-112",
@@ -1814,23 +1827,23 @@
       ],
       "keyCard": "BD5-008",
       "style": "Reanimación",
-      "tiers": {},
-      "cp": {},
-      "outlook": {
-        "label": "Nuevo BD-05",
-        "text": "Llegó con BD-05 (23-12-2026). Game8 lo tiene «por clasificar»."
+      "tiers": {
+        "g8": "B"
       },
+      "cp": {},
       "summary": "Mazo morado de reanimación: Tactimon (exclusivo de ALYSION) se reactiva al digievolucionar y saca un nivel 3 desde la papelera en cada ataque; Jokermon y BlackWarGrowlmon reciclan Digimon, y Millenniummon remata.",
       "plan": "Llega pronto a Tactimon: al digievolucionar se reactiva, así que ataca dos veces ese turno, y cada ataque devuelve a la mesa un Digimon de nivel 3 de la papelera. Jokermon, BlackWarGrowlmon y Revive From the Darkness! recuperan Digimon; las Options y los Digimon borrados dan memoria. Remata con Millenniummon o Mastemon.",
       "strengths": [
         "Devuelve una y otra vez Digimon de nivel bajo desde la papelera.",
         "Gana memoria extra al usar Options o perder Digimon.",
-        "Dos remates fuertes: Millenniummon y Tactimon."
+        "Dos remates fuertes: Millenniummon y Tactimon.",
+        "Game8 (B): cuando eliminan a Jokermon juegas gratis un nivel 3 morado de la papelera, que luego puedes digievolucionar."
       ],
       "weaknesses": [
         "Flojo si la papelera está vacía.",
         "Débil contra mazos agresivos.",
-        "Casi no recupera seguridad."
+        "Casi no recupera seguridad.",
+        "Game8: si lo devuelven a la mano o al mazo no hay reanimación, y Tactimon (BD5-008) solo reanima si no tienes otros Digimon."
       ],
       "keyCards": [
         "BD5-008",
