@@ -132,7 +132,8 @@
         }
       ],
       "deckMatch": [
-        "Yellow WarGreymon"
+        "Yellow WarGreymon",
+        "Amarillo · WarGreymon"
       ]
     },
     {
@@ -298,7 +299,8 @@
       ],
       "deckMatch": [
         "Red Rubeusdramon",
-        "Rubeusdramon Security"
+        "Rubeusdramon Security",
+        "Rubeusdramon ALYSION"
       ]
     },
     {
@@ -4901,6 +4903,710 @@
         "Cuando el rival se queda sin fuentes, Sekkamon se reactiva al atacar y Valner le da Piercing: dos ataques que además chequean seguridad.",
         "Salen las cartas de otros starters que usan las listas del meta (Hammer Spark, Cocytus Breath, Grizzlymon y Gomamon de ST-02).",
         "Los promos (P-003, P-004) se compran en la Tienda con monedas."
+      ]
+    },
+    {
+      "id": "am-s-rojo",
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "name": "Mazo S Rojo · Rubeusdramon ALYSION",
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "archetype": "Aggro / Seguridad",
+      "notes": [
+        "Lista teórica montada con el texto de las cartas sobre la mejor lista del meta de este color. Úsala como punto de partida y pruébala.",
+        "Sin cartas de mazos de inicio ni especiales (ST/SD/ED): todo sale de sobres o de la Tienda.",
+        "Base: Rubeusdramon Rojo, el rojo mejor valorado (A en las 5 fuentes). Las listas del meta llevan 23 cartas de SD-01; aquí la línea ALYSION va entera con las versiones de sobre: Tokomon, Gemmon, Liskmon, Reptilimon y Rubeusdramon de BD-01, y Kanata Hondo ×4.",
+        "Plan: Gemmon y Tokomon suben en 1000 el límite de DP de los efectos de eliminación ALYSION; Liskmon elimina al digievolucionar, Reptilimon gana un chequeo extra en cuanto cae un rival y Rubeusdramon (Security A. +1) elimina al atacar. Kanata da 1 memoria por turno y +1000 DP.",
+        "Novedades de BD-05: Agumon BT5-007 busca un Greymon y un Omnimon, Greymon BT5-010 da 1 memoria si tiene un Agumon debajo, WarGreymon BT5-016 elimina un Blocker al digievolucionar (contra Zephagamon) y Omnimon BT5-086 remata con Blitz y se reactiva.",
+        "Transcendent Sword ×3 elimina un Digimon de 11000 DP o menos, o de 15000 si tienes un Greymon u Omnimon en juego. Nokia Shiramine juega un Agumon gratis y abarata en 1 subir a Greymon u Omnimon. Red Memory Boost! ×2 busca y luego da 2 memorias.",
+        "El promo Red Memory Boost! (P-035) se compra en la Tienda con monedas."
+      ],
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BD1-001",
+          "name": "Tokomon"
+        },
+        {
+          "qty": 4,
+          "id": "BD1-002",
+          "name": "Gemmon"
+        },
+        {
+          "qty": 4,
+          "id": "BT5-007",
+          "name": "Agumon"
+        },
+        {
+          "qty": 3,
+          "id": "BT1-009",
+          "name": "Monodramon"
+        },
+        {
+          "qty": 4,
+          "id": "BD1-003",
+          "name": "Liskmon"
+        },
+        {
+          "qty": 3,
+          "id": "BT5-010",
+          "name": "Greymon"
+        },
+        {
+          "qty": 2,
+          "id": "BT4-011",
+          "name": "Agunimon"
+        },
+        {
+          "qty": 1,
+          "id": "BD1-004",
+          "name": "Greymon"
+        },
+        {
+          "qty": 4,
+          "id": "BD1-005",
+          "name": "Reptilimon"
+        },
+        {
+          "qty": 3,
+          "id": "BT4-017",
+          "name": "RizeGreymon"
+        },
+        {
+          "qty": 4,
+          "id": "BD1-006",
+          "name": "Rubeusdramon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-018",
+          "name": "BlitzGreymon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-016",
+          "name": "WarGreymon"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-084",
+          "name": "Omnimon"
+        },
+        {
+          "qty": 1,
+          "id": "BT5-086",
+          "name": "Omnimon"
+        },
+        {
+          "qty": 4,
+          "id": "BD1-010",
+          "name": "Kanata Hondo"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-092",
+          "name": "Nokia Shiramine"
+        },
+        {
+          "qty": 3,
+          "id": "BT5-095",
+          "name": "Transcendent Sword"
+        },
+        {
+          "qty": 2,
+          "id": "P-035",
+          "name": "Red Memory Boost!"
+        }
+      ]
+    },
+    {
+      "id": "am-s-azul",
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "name": "Mazo S Azul · Yukinamon ALYSION",
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "archetype": "Control / Quitar fuentes",
+      "notes": [
+        "Lista teórica montada con el texto de las cartas sobre la mejor lista del meta de este color. Úsala como punto de partida y pruébala.",
+        "Sin cartas de mazos de inicio ni especiales (ST/SD/ED): todo sale de sobres o de la Tienda.",
+        "Base: Yukinamon Azul (A en 4 de las 5 fuentes). Las listas del meta llevan SD-02 o ED-01; esta usa solo la línea ALYSION de BD-02 (Viximon, Renamon, Tenkomon, Sekkamon, Yukinamon y Valner Dragnogh ×4).",
+        "Plan: vaciar las fuentes del rival. Yukinamon compara número de fuentes en vez de DP, Sekkamon se reactiva al atacar si el rival no tiene fuentes y Valner da Piercing a tu ALYSION azul. Viximon roba cada vez que se descartan fuentes.",
+        "Novedades de BD-05: Paledramon → CrysPaledramon → Hexeblaumon como segunda línea (Hexeblaumon impide atacar y bloquear a los rivales sin fuentes), Bulucomon y Sora & Joe para la memoria, y Absolute Blast para mandar al fondo del mazo a un rival sin fuentes.",
+        "Renamon BD2-002 busca una carta ALYSION entre las 5 de arriba. Gabumon P-003 y Angemon quitan fuentes de abajo; Death Parade Blaster quita 2 a todos los rivales.",
+        "Los promos (P-003, P-004) se compran en la Tienda con monedas."
+      ],
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BD2-001",
+          "name": "Viximon"
+        },
+        {
+          "qty": 1,
+          "id": "BT1-003",
+          "name": "Upamon"
+        },
+        {
+          "qty": 4,
+          "id": "BD2-002",
+          "name": "Renamon"
+        },
+        {
+          "qty": 4,
+          "id": "P-003",
+          "name": "Gabumon"
+        },
+        {
+          "qty": 2,
+          "id": "P-004",
+          "name": "Gomamon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-022",
+          "name": "Bulucomon"
+        },
+        {
+          "qty": 4,
+          "id": "BD2-003",
+          "name": "Tenkomon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-023",
+          "name": "Angemon"
+        },
+        {
+          "qty": 3,
+          "id": "BT5-025",
+          "name": "Paledramon"
+        },
+        {
+          "qty": 4,
+          "id": "BD2-004",
+          "name": "Sekkamon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-028",
+          "name": "CrysPaledramon"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-041",
+          "name": "Zudomon"
+        },
+        {
+          "qty": 4,
+          "id": "BD2-005",
+          "name": "Yukinamon"
+        },
+        {
+          "qty": 3,
+          "id": "BT5-032",
+          "name": "Hexeblaumon"
+        },
+        {
+          "qty": 4,
+          "id": "BD2-008",
+          "name": "Valner Dragnogh"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-088",
+          "name": "Sora Takenouchi & Joe Kido"
+        },
+        {
+          "qty": 3,
+          "id": "BT3-100",
+          "name": "Death Parade Blaster"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-097",
+          "name": "Absolute Blast"
+        },
+        {
+          "qty": 1,
+          "id": "BT2-094",
+          "name": "Arctic Blizzard"
+        }
+      ]
+    },
+    {
+      "id": "am-s-amarillo",
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "name": "Mazo S Amarillo · WarGreymon",
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "archetype": "Combo de seguridad / Aggro",
+      "notes": [
+        "Lista teórica montada con el texto de las cartas sobre la mejor lista del meta de este color. Úsala como punto de partida y pruébala.",
+        "Sin cartas de mazos de inicio ni especiales (ST/SD/ED): todo sale de sobres o de la Tienda.",
+        "Base: WarGreymon Amarillo de Game8 (S en 4 fuentes, el nº 1 del consenso). Salen los Patamon y Heaven's Gate de ST-03.",
+        "Plan: WarGreymon BT4-048 se lleva a la mano la carta de arriba de tu seguridad para reactivarse y quitar 6000 DP; Angewomon (heredado) juega un nivel 3 amarillo gratis al atacar si tienes 3 o menos de seguridad. BushiAgumon con Rush es el remate cuando falta un ataque.",
+        "Novedad de BD-05 (la que propone Game8): Starmons ×4 en lugar de Patamon. Angewomon lo juega gratis y quita 1000 DP por cada Digimon tuyo: con WarGreymon en mesa son 2000 más, justo para tumbar un Blocker de 8000 antes de que bloquee.",
+        "Spiral Masquerade ×2 quita 3000 DP por cada Digimon tuyo (en lugar de Heaven's Gate). Kari Kamiya y T.K. dan memoria y devuelven seguridad; Lopmon y Salamon recargan la mano y la seguridad."
+      ],
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BT3-003",
+          "name": "Upamon"
+        },
+        {
+          "qty": 1,
+          "id": "BT4-003",
+          "name": "Koromon"
+        },
+        {
+          "qty": 3,
+          "id": "BT2-034",
+          "name": "Salamon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-034",
+          "name": "Lopmon"
+        },
+        {
+          "qty": 4,
+          "id": "BT4-038",
+          "name": "BushiAgumon"
+        },
+        {
+          "qty": 4,
+          "id": "BT5-035",
+          "name": "Starmons"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-037",
+          "name": "Turuiemon"
+        },
+        {
+          "qty": 4,
+          "id": "BT4-039",
+          "name": "Growlmon"
+        },
+        {
+          "qty": 4,
+          "id": "BT4-042",
+          "name": "Piddomon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-039",
+          "name": "Angewomon"
+        },
+        {
+          "qty": 3,
+          "id": "BT4-046",
+          "name": "WarGrowlmon"
+        },
+        {
+          "qty": 1,
+          "id": "BT3-038",
+          "name": "Antylamon"
+        },
+        {
+          "qty": 4,
+          "id": "BT4-048",
+          "name": "WarGreymon"
+        },
+        {
+          "qty": 1,
+          "id": "BT1-062",
+          "name": "SlashAngemon"
+        },
+        {
+          "qty": 3,
+          "id": "BT2-087",
+          "name": "Kari Kamiya"
+        },
+        {
+          "qty": 3,
+          "id": "BT1-087",
+          "name": "T.K. Takaishi"
+        },
+        {
+          "qty": 1,
+          "id": "BT4-104",
+          "name": "Blinding Ray"
+        },
+        {
+          "qty": 1,
+          "id": "BT4-106",
+          "name": "Purge Shine"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-099",
+          "name": "Spiral Masquerade"
+        }
+      ]
+    },
+    {
+      "id": "am-s-verde",
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "name": "Mazo S Verde · Nidhoggmon",
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "archetype": "Control de tablero",
+      "notes": [
+        "Lista teórica montada con el texto de las cartas sobre la mejor lista del meta de este color. Úsala como punto de partida y pruébala.",
+        "Sin cartas de mazos de inicio ni especiales (ST/SD/ED): todo sale de sobres o de la Tienda.",
+        "Base: Nidhoggmon Piercing Midrange de Game8 (S en 4 fuentes). Salen Tentomon, Kabuterimon, MegaKabuterimon, Motimon y Needle Spray de ST-04.",
+        "Plan: suspender al rival y que Nidhoggmon, con Digi-Burst 4 al digievolucionar, suspenda todo lo de 5000 DP o menos y mande al fondo del mazo a todos los suspendidos. BanchoStingmon (Piercing) gana +7000 DP y 2 chequeos extra contra un rival de 12000 DP o más.",
+        "Novedades de BD-05: Weedmon da 1 memoria cuando lo descarta un Digi-Burst, Terriermon Assistant (Digi-Burst 1) roba un Digimon verde, Yokomon BT5-004 da +2000 DP al descartarse e Izzy & Mimi ×2 da 2 memorias si el rival tiene algo suspendido.",
+        "Flower Cannon ×3 suspende (en lugar de Needle Spray) y Lillymon BD1-009 deja a un rival sin reactivarse. Lalamon vuelve a la mano al descartarse con Digi-Burst."
+      ],
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BT3-004",
+          "name": "Minomon"
+        },
+        {
+          "qty": 1,
+          "id": "BT5-004",
+          "name": "Yokomon"
+        },
+        {
+          "qty": 4,
+          "id": "BT1-064",
+          "name": "Goblimon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-046",
+          "name": "Terriermon"
+        },
+        {
+          "qty": 4,
+          "id": "BT4-052",
+          "name": "Lalamon"
+        },
+        {
+          "qty": 3,
+          "id": "BT5-046",
+          "name": "Terriermon Assistant"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-072",
+          "name": "Woodmon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-050",
+          "name": "Stingmon"
+        },
+        {
+          "qty": 4,
+          "id": "BT5-050",
+          "name": "Weedmon"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-071",
+          "name": "Vegiemon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-054",
+          "name": "Blossomon"
+        },
+        {
+          "qty": 3,
+          "id": "BT4-059",
+          "name": "Lilamon"
+        },
+        {
+          "qty": 2,
+          "id": "BD1-009",
+          "name": "Lillymon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-058",
+          "name": "BanchoStingmon"
+        },
+        {
+          "qty": 4,
+          "id": "BT4-062",
+          "name": "Nidhoggmon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-089",
+          "name": "Izzy Izumi & Mimi Tachikawa"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-089",
+          "name": "Mimi Tachikawa"
+        },
+        {
+          "qty": 3,
+          "id": "BT1-110",
+          "name": "Flower Cannon"
+        },
+        {
+          "qty": 1,
+          "id": "BT3-103",
+          "name": "Hidden Potential Discovered!"
+        }
+      ]
+    },
+    {
+      "id": "am-s-negro",
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "name": "Mazo S Negro · Zephagamon",
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "archetype": "Control / Blockers",
+      "notes": [
+        "Lista teórica montada con el texto de las cartas sobre la mejor lista del meta de este color. Úsala como punto de partida y pruébala.",
+        "Sin cartas de mazos de inicio ni especiales (ST/SD/ED): todo sale de sobres o de la Tienda.",
+        "Base: Zephagamon Negro de MetaAlysion (S en 3 fuentes). El único cambio de color: los 4 DarkTyrannomon de ST-05 salen por 4 Mekanorimon de BD-05.",
+        "Mekanorimon es un Blocker de nivel 4 con 6000 DP que se reactiva si gana un combate en el turno rival y sobrevive: bloquea dos veces. Además Zephagamon lo puede sacar gratis (Blocker negro de nivel 4).",
+        "Plan: muro de Blockers que se rellena solo. Cada vez que Zephagamon se suspende mira las 2 de arriba y juega gratis un Blocker negro de nivel 4 o menos. Craniamon impide que los efectos rivales eliminen a tus Blockers y Shoto Kazama da memoria y Reboot a tus aves.",
+        "Remates: Millenniummon y Omnimon Alter-S. Beast Cyclone da un chequeo extra a todos tus Blockers el turno que vas a cerrar.",
+        "El promo Kurisarimon (P-014) se compra en la Tienda con monedas."
+      ],
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BD3-001",
+          "name": "Fluffymon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-054",
+          "name": "Gotsumon"
+        },
+        {
+          "qty": 4,
+          "id": "BD3-003",
+          "name": "Pteromon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-055",
+          "name": "ToyAgumon"
+        },
+        {
+          "qty": 4,
+          "id": "P-014",
+          "name": "Kurisarimon"
+        },
+        {
+          "qty": 4,
+          "id": "BD3-004",
+          "name": "Galemon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-058",
+          "name": "Guardromon"
+        },
+        {
+          "qty": 4,
+          "id": "BT5-062",
+          "name": "Mekanorimon"
+        },
+        {
+          "qty": 3,
+          "id": "BD2-006",
+          "name": "Andromon"
+        },
+        {
+          "qty": 3,
+          "id": "BD3-005",
+          "name": "GrandGalemon"
+        },
+        {
+          "qty": 2,
+          "id": "BD3-006",
+          "name": "WereGarurumon: Sagittarius Mode"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-066",
+          "name": "Machinedramon"
+        },
+        {
+          "qty": 4,
+          "id": "BD3-007",
+          "name": "Zephagamon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-075",
+          "name": "Craniamon"
+        },
+        {
+          "qty": 1,
+          "id": "BT2-083",
+          "name": "Millenniummon"
+        },
+        {
+          "qty": 1,
+          "id": "BT3-112",
+          "name": "Omnimon Alter-S"
+        },
+        {
+          "qty": 3,
+          "id": "BD3-008",
+          "name": "Shoto Kazama (Black)"
+        },
+        {
+          "qty": 1,
+          "id": "BT3-106",
+          "name": "Beast Cyclone"
+        }
+      ]
+    },
+    {
+      "id": "am-s-morado",
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "name": "Mazo S Morado · Plutomon / Lilithmon",
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "archetype": "Control / Options",
+      "notes": [
+        "Lista teórica montada con el texto de las cartas sobre la mejor lista del meta de este color. Úsala como punto de partida y pruébala.",
+        "Sin cartas de mazos de inicio ni especiales (ST/SD/ED): todo sale de sobres o de la Tienda.",
+        "Base: Plutomon Hellhound Control de Game8 (A en MetaAlysion y en Game8, el morado mejor valorado sin cartas de starter).",
+        "Plan: Cerberusmon: Werewolf Mode borra a tu Cerberusmon para ganar 9 memorias y entra con Rush; Plutomon roba 2 y lanza gratis una Option morada de coste 6 o menos (Hell's Gate, Heat Viper, Necrophobia). Lilithmon recupera 2 Options de la papelera y gana 2 memorias por cada Option.",
+        "Novedades de BD-05: Purple Memory Boost! ×2 (busca un Digimon morado y luego da 2 memorias) y Demonic Disaster (1 memoria: borras uno de tus Digimon para reactivar a uno morado). Las dos son Options, así que también activan LadyDevimon (elimina un nivel 3), Lilithmon y Mimi Tachikawa.",
+        "Salen Back for Revenge!, Darkness Claw y Jack Raid. Necrophobia ×3 revive un nivel 5 morado de la papelera; Hell's Gate y Trump Sword eliminan a los jefes.",
+        "El promo Purple Memory Boost! (P-040) se compra en la Tienda con monedas."
+      ],
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BT3-006",
+          "name": "DemiMeramon"
+        },
+        {
+          "qty": 1,
+          "id": "BT2-069",
+          "name": "Gabumon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-070",
+          "name": "Tapirmon"
+        },
+        {
+          "qty": 3,
+          "id": "BT3-077",
+          "name": "Gazimon"
+        },
+        {
+          "qty": 4,
+          "id": "BT4-079",
+          "name": "Labramon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-072",
+          "name": "Vilemon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-073",
+          "name": "Garurumon"
+        },
+        {
+          "qty": 4,
+          "id": "BT3-083",
+          "name": "Meramon"
+        },
+        {
+          "qty": 1,
+          "id": "BT2-077",
+          "name": "Kimeramon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-088",
+          "name": "LadyDevimon"
+        },
+        {
+          "qty": 4,
+          "id": "BT4-083",
+          "name": "Cerberusmon"
+        },
+        {
+          "qty": 3,
+          "id": "BT4-086",
+          "name": "Cerberusmon: Werewolf Mode"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-091",
+          "name": "Lilithmon"
+        },
+        {
+          "qty": 3,
+          "id": "BT4-089",
+          "name": "Plutomon"
+        },
+        {
+          "qty": 3,
+          "id": "BT4-096",
+          "name": "Izzy Izumi"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-096",
+          "name": "Mimi Tachikawa"
+        },
+        {
+          "qty": 2,
+          "id": "P-040",
+          "name": "Purple Memory Boost!"
+        },
+        {
+          "qty": 1,
+          "id": "BT5-106",
+          "name": "Demonic Disaster"
+        },
+        {
+          "qty": 1,
+          "id": "BT2-109",
+          "name": "Heat Viper"
+        },
+        {
+          "qty": 2,
+          "id": "BT4-112",
+          "name": "Hell's Gate"
+        },
+        {
+          "qty": 3,
+          "id": "BT3-110",
+          "name": "Necrophobia"
+        },
+        {
+          "qty": 1,
+          "id": "BT2-110",
+          "name": "Trump Sword"
+        }
       ]
     }
   ],
