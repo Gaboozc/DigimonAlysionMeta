@@ -10144,5 +10144,100 @@
    }
   ],
   "total": 54
+ },
+ {
+  "id": "dac-purple-devimon",
+  "source": "digimonalysion.com",
+  "url": "https://digimonalysion.com/decks/devimon",
+  "name": "Purple Devimon & Piedmon",
+  "author": "QuantumCubes (6º en LDCC Shardbreaker #1, 3-1)",
+  "official": false,
+  "archetype": null,
+  "deckCode": "100143217",
+  "notes": [
+   "Hyper-lean 6,520 CP Purple swarm that skips Lv.5 Ultimates entirely to trade up with Retaliation Devimon, On-Play Puppetmon locks, and Piedmon double revivals."
+  ],
+  "cards": [
+   {
+    "qty": 4,
+    "name": "DemiMeramon",
+    "id": "BT3-006"
+   },
+   {
+    "qty": 4,
+    "name": "Candlemon",
+    "id": "BT3-076"
+   },
+   {
+    "qty": 4,
+    "name": "DemiDevimon",
+    "id": "BT2-067"
+   },
+   {
+    "qty": 4,
+    "name": "DemiDevimon",
+    "id": "ST6-02"
+   },
+   {
+    "qty": 4,
+    "name": "Tapirmon",
+    "id": "BT2-070"
+   },
+   {
+    "qty": 2,
+    "name": "Dracmon",
+    "id": "ST6-04"
+   },
+   {
+    "qty": 4,
+    "name": "Elecmon",
+    "id": "ST6-05"
+   },
+   {
+    "qty": 4,
+    "name": "Devimon",
+    "id": "BT2-074"
+   },
+   {
+    "qty": 3,
+    "name": "Devimon",
+    "id": "ST6-08"
+   },
+   {
+    "qty": 4,
+    "name": "Puppetmon",
+    "id": "BT2-049"
+   },
+   {
+    "qty": 3,
+    "name": "Piedmon",
+    "id": "BT2-080"
+   },
+   {
+    "qty": 2,
+    "name": "Matt Ishida",
+    "id": "ST6-14"
+   },
+   {
+    "qty": 1,
+    "name": "Matt Ishida",
+    "id": "BT2-090"
+   },
+   {
+    "qty": 4,
+    "name": "Death Claw",
+    "id": "ST6-15"
+   },
+   {
+    "qty": 4,
+    "name": "Night Raid",
+    "id": "BT2-108"
+   },
+   {
+    "qty": 3,
+    "name": "Nail Bone",
+    "id": "ST6-16"
+   }
+  ]
  }
 ]

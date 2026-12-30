@@ -69,6 +69,10 @@
         {
           "place": "5º",
           "archetype": "rubeusdramon"
+        },
+        {
+          "place": "6º (3-1)",
+          "archetype": "piedmon"
         }
       ]
     }
@@ -621,6 +625,60 @@
       "deckMatch": [
         "Anubismon",
         "Lucemon"
+      ]
+    },
+    {
+      "id": "piedmon",
+      "name": "Devimon / Piedmon Morado",
+      "colors": [
+        "Purple"
+      ],
+      "keyCard": "BT2-080",
+      "style": "Enjambre / Represalia",
+      "tiers": {
+        "dac": "A"
+      },
+      "cp": {
+        "dac": 6520
+      },
+      "summary": "El mazo F2P más barato que llegó al Top 8 de un torneo: 6º en LDCC Shardbreaker #1 (3-1) con 6520 CP. Salta el nivel 5 y cambia Devimon con Represalia por los jefes rivales.",
+      "plan": "Muchos niveles 3 baratos (Candlemon, DemiDevimon, Tapirmon, Elecmon, Dracmon) presionan pronto y llenan la papelera. Devimon BT2-074 tiene Represalia propia y heredada: si pierde un combate, se lleva por delante al Digimon rival, aunque sea un nivel 6 de 12000 DP. Sin pasar por el nivel 5, juegas desde la mano Puppetmon (suspende a un rival y el rival no reactiva a nadie en su siguiente turno) y Piedmon, que saca gratis 2 Digimon morados de nivel 4 o menos de la papelera. Night Raid y Nail Bone rehacen la mesa tras cada limpieza.",
+      "strengths": [
+        "Muy barato: 6520 CP, y con el mazo ST-06 desbloqueado tienes ya 22 de sus cartas",
+        "Represalia castiga a los jefes grandes: un Devimon de nivel 4 cambia 1 por 1 con un nivel 6",
+        "Se rehace rápido: Piedmon, Night Raid y Nail Bone vuelven a llenar la mesa desde la papelera",
+        "Puppetmon deja al rival sin reactivar sus Digimon un turno"
+      ],
+      "weaknesses": [
+        "Poco DP en mesa: sufre contra los efectos que eliminan sin combatir",
+        "Necesita la papelera llena antes de que Piedmon y Nail Bone rindan",
+        "Si el rival no ataca a tus Devimon, la Represalia no se activa"
+      ],
+      "keyCards": [
+        "BT2-080",
+        "BT2-074",
+        "BT2-049",
+        "ST6-16",
+        "BT2-108"
+      ],
+      "packs": [
+        "BD-02",
+        "BD-03",
+        "ST-06"
+      ],
+      "deckCodes": [
+        {
+          "code": "100143217",
+          "source": "dac"
+        },
+        {
+          "code": "100466408",
+          "source": "sb"
+        }
+      ],
+      "deckMatch": [
+        "Piedmon",
+        "Devimon & Piedmon"
       ]
     },
     {
