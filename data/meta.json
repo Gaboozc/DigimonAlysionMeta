@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "season": "Ranked Temporada 2 · Pool BD-01 a BD-05",
   "sources": [
     {
@@ -4368,6 +4368,121 @@
       ]
     },
     {
+      "id": "am-omnimon-alysion",
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "name": "Omnimon ALYSION Rojo",
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "archetype": "Midrange / Omnimon",
+      "notes": [
+        "Lista teórica montada con el texto de las cartas (pool hasta BD-05). Úsala como punto de partida y pruébala.",
+        "Sin cartas de starters de la Tienda (ST) ni de Entry decks (EN/ED): todo sale de sobres, promos de la Tienda o los mazos ALYSION SD-01 y SD-02, que te dan gratis en el Modo Historia.",
+        "Base: Omnimon ALYSION de Game8 (B). Usa la línea ALYSION roja (BD-01 + SD-01, gratis en el Modo Historia) como motor y los Omnimon de BD-05 como remate principal: 8 nivel 7, frente a los 4 del Red Rubeusdramon ALYSION.",
+        "Línea: Gemmon → Liskmon → Reptilimon → Rubeusdramon, que va eliminando Digimon rivales en cada paso. Kanata Hondo SD-01 sube en 2000 el límite de DP de esas eliminaciones y te deja en 3 de memoria; Kanata BD-01 da 1 memoria por turno. Agumon BT1-010 busca un Tamer.",
+        "Remates: Omnimon BT5-086 sale encima de Rubeusdramon por 4, entra con Blitz, se reactiva al digievolucionar y aguanta los efectos rivales descartando un nivel 6 de sus fuentes. Omnimon BT1-084 elimina a todos los Digimon rivales con un mismo nombre (contra enjambres). Omnimon Alter-S hace De-Digivolve 1 a todos y elimina los de 5000 DP o menos.",
+        "Omnimon (X Antibody) sube encima de cualquier Omnimon por 3 sin cumplir requisitos y elimina al atacar. Tai & Matt da 2 memorias si el rival tiene un nivel 6 y un chequeo extra a tus Omnimon. Crimson Impale deja atacar a Digimon reactivados."
+      ],
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BD1-001",
+          "name": "Tokomon"
+        },
+        {
+          "qty": 1,
+          "id": "SD01-01",
+          "name": "Tokomon"
+        },
+        {
+          "qty": 4,
+          "id": "SD01-02",
+          "name": "Gemmon"
+        },
+        {
+          "qty": 4,
+          "id": "BD1-002",
+          "name": "Gemmon"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-010",
+          "name": "Agumon"
+        },
+        {
+          "qty": 4,
+          "id": "BD1-003",
+          "name": "Liskmon"
+        },
+        {
+          "qty": 3,
+          "id": "SD01-03",
+          "name": "Liskmon"
+        },
+        {
+          "qty": 4,
+          "id": "BD1-005",
+          "name": "Reptilimon"
+        },
+        {
+          "qty": 3,
+          "id": "SD01-04",
+          "name": "Reptilimon"
+        },
+        {
+          "qty": 4,
+          "id": "BD1-006",
+          "name": "Rubeusdramon"
+        },
+        {
+          "qty": 3,
+          "id": "SD01-05",
+          "name": "Rubeusdramon"
+        },
+        {
+          "qty": 3,
+          "id": "BT5-086",
+          "name": "Omnimon"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-084",
+          "name": "Omnimon"
+        },
+        {
+          "qty": 1,
+          "id": "BT3-112",
+          "name": "Omnimon Alter-S"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-111",
+          "name": "Omnimon (X Antibody)"
+        },
+        {
+          "qty": 4,
+          "id": "BD1-010",
+          "name": "Kanata Hondo"
+        },
+        {
+          "qty": 3,
+          "id": "SD01-06",
+          "name": "Kanata Hondo"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-093",
+          "name": "Tai Kamiya & Matt Ishida"
+        },
+        {
+          "qty": 2,
+          "id": "SD01-07",
+          "name": "Crimson Impale"
+        }
+      ]
+    },
+    {
       "id": "am-lordknightmon",
       "source": "Deck personalizado · AlysionMeta",
       "url": null,
@@ -5990,5 +6105,7 @@
       "id": "sb-green-ceresmon-deck-guide-digisorption-and-board-control",
       "label": "Verde de Digisorción (Ceresmon)"
     }
-  ]
+  ],
+  "seasonStart": "2026-12-23",
+  "staleWeight": 0.25
 }

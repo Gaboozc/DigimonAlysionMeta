@@ -38,12 +38,16 @@
 
   // Puntuación de consenso: media bayesiana de los puntos de cada fuente (S=5 … D=1),
   // con una "fuente fantasma" de 3 puntos para que un solo voto no domine.
-  const PRIOR = 3, PRIOR_W = 1;
+  // Las fuentes anteriores al último sobre (meta.seasonStart) pesan menos (meta.staleWeight):
+  // valoran mazos de otra temporada.
+  const PRIOR = 3, PRIOR_W = 0.5;
+  const srcWeight = (id) => { const s = sources.get(id); return s && meta.seasonStart && String(s.date) < meta.seasonStart ? (meta.staleWeight ?? 1) : 1; };
   for (const a of meta.archetypes) {
-    const pts = Object.values(a.tiers).map((t) => meta.tierPoints[t]);
-    a.n = pts.length;
+    const votes = Object.entries(a.tiers).map(([id, t]) => [meta.tierPoints[t], srcWeight(id)]);
+    a.n = votes.length;
     // Sin ninguna fuente (p. ej. mazos en desarrollo) no se inventa un tier: queda "sin valorar".
-    a.score = a.n ? (pts.reduce((x, y) => x + y, 0) + PRIOR * PRIOR_W) / (pts.length + PRIOR_W) : 0;
+    const W = votes.reduce((x, v) => x + v[1], 0);
+    a.score = a.n ? (votes.reduce((x, v) => x + v[0] * v[1], 0) + PRIOR * PRIOR_W) / (W + PRIOR_W) : 0;
     a.tier = !a.n ? null : a.score >= 4.3 ? "S" : a.score >= 3.6 ? "A" : a.score >= 3.0 ? "B" : a.score >= 2.5 ? "C" : "D";
     const wins = meta.tournaments.flatMap((t) => t.results).filter((r) => r.archetype === a.id);
     a.tournament = wins.map((r) => r.place);
@@ -306,11 +310,11 @@
       h("div", { class: "podium" }, top3.map((a, i) => h("a", { class: "panel", href: `#/mazo/${a.id}` },
         h("span", { class: "n" }, i + 1), cardImg(a.keyCard, a.name),
         h("div", null, h("b", null, a.name), h("div", { class: "muted small" }, a.style),
-          h("div", { class: "row small", style: "margin-top:4px" }, tierBadge(a.tier), `${a.score.toFixed(2)} pts · ${a.n} fuentes`),
+          h("div", { class: "row small", style: "margin-top:4px" }, tierBadge(a.tier), `${a.score.toFixed(2)} pts · ${a.n} ${a.n === 1 ? "fuente" : "fuentes"}`),
           a.tournament.length ? h("div", { class: "small", style: "color:var(--accent)" }, `🏆 ${a.tournament.join(", ")} en LDCC`) : null)))),
 
       h("h2", null, "Tier list de consenso"),
-      h("p", { class: "muted small" }, "Cada mini-casilla es el tier que le da una fuente (en el orden: ", meta.sources.map((s) => s.name).join(", "), "). El número es la puntuación media ponderada (5 = S)."),
+      h("p", { class: "muted small" }, "Cada mini-casilla es el tier que le da una fuente (en el orden: ", meta.sources.map((s) => s.name).join(", "), "). El número es la puntuación media ponderada (5 = S). Las fuentes anteriores al último sobre (", meta.seasonStart || "—", ") cuentan ", String(meta.staleWeight ?? 1).replace(".", ","), " de voto; las de la temporada actual, 1."),
       h("div", { class: "tierboard" }, TIERS.map((t) => {
         const items = ranked.filter((a) => a.tier === t);
         return items.length ? h("div", { class: `tierrow ${t}` }, h("div", { class: "label" }, t), h("div", { class: "items" }, items.map(archTile))) : null;
@@ -469,7 +473,7 @@
           h("p", null, a.summary),
           a.tournament.length ? h("p", { style: "color:var(--accent)" }, `🏆 LDCC Shardbreaker #1: ${a.tournament.join(", ")}`) : null,
           h("div", { class: "srctable" }, meta.sources.map((s) => h("a", { class: "s", href: s.url, target: "_blank", rel: "noopener", title: s.method }, tierBadge(a.tiers[s.id]), s.name)))),
-        h("div", { style: "text-align:center" }, tierBadge(a.tier, "big"), h("div", { class: "small muted", style: "margin-top:6px" }, scoreText(a)), h("div", { class: "small faint" }, `${a.n} fuentes`))),
+        h("div", { style: "text-align:center" }, tierBadge(a.tier, "big"), h("div", { class: "small muted", style: "margin-top:6px" }, scoreText(a)), h("div", { class: "small faint" }, `${a.n} ${a.n === 1 ? "fuente" : "fuentes"}`))),
 
       a.outlook ? h("div", { class: "notice devnotice" }, h("b", null, `${a.outlook.label || "En desarrollo"}: `), a.outlook.text,
         (a.related || []).length ? [" Relacionado: ", a.related.map((rid) => archById.get(rid)).filter(Boolean).map((r) => h("a", { class: "pill", href: `#/mazo/${r.id}`, style: "margin:0 4px" }, tierBadge(r.tier), r.name))] : null,
@@ -678,13 +682,14 @@
         h("div", { class: "panel" }, h("h3", null, "Consejos F2P"), h("ul", { class: "clean" }, r.f2p.map((t) => h("li", null, t))))),
       h("h2", null, "Metodología"),
       h("div", { class: "panel" },
-        h("p", null, "Cada fuente asigna un tier a los mazos que valora. Convertimos cada tier en puntos (S=5, A=4, B=3, C=2, D=1) y calculamos una media ponderada con una fuente neutra extra de 3 puntos, para que un mazo valorado por una sola fuente no supere a uno con consenso amplio."),
+        h("p", null, "Cada fuente asigna un tier a los mazos que valora. Convertimos cada tier en puntos (S=5, A=4, B=3, C=2, D=1) y calculamos una media ponderada con media fuente neutra extra de 3 puntos, para que un mazo valorado por una sola fuente no supere a uno con consenso amplio."),
+        h("p", null, "Cuando sale un sobre nuevo, las tier lists anteriores dejan de reflejar el meta: las fuentes con fecha anterior al ", meta.seasonStart || "—", " (inicio de la temporada actual) cuentan solo ", String(meta.staleWeight ?? 1).replace(".", ","), " de voto, y las posteriores 1 voto entero."),
         h("p", null, "El tier de consenso sale de esa puntuación: S ≥ 4,3 · A ≥ 3,6 · B ≥ 3,0 · C ≥ 2,5 · D por debajo. Los mazos equivalentes de distintas fuentes se agrupan en un solo arquetipo (por ejemplo, «Greymon Midrange» de Game8 y «Omnimon» de otras webs)."),
         h("p", { class: "muted small" }, "Coste en CP de cada lista: suma del coste de crear cada copia según su rareza, sin contar arte alternativo ni cartas que ya tengas.")),
       h("h2", null, "Fuentes"),
       h("div", { class: "tablewrap" }, h("table", null,
-        h("thead", null, h("tr", null, h("th", null, "Fuente"), h("th", null, "Fecha"), h("th", null, "Método"))),
-        h("tbody", null, meta.sources.map((s) => h("tr", null, h("td", null, h("a", { href: s.url, target: "_blank", rel: "noopener" }, s.name)), h("td", null, s.date), h("td", { style: "white-space:normal" }, s.method)))))),
+        h("thead", null, h("tr", null, h("th", null, "Fuente"), h("th", null, "Fecha"), h("th", null, "Peso"), h("th", null, "Método"))),
+        h("tbody", null, meta.sources.map((s) => h("tr", null, h("td", null, h("a", { href: s.url, target: "_blank", rel: "noopener" }, s.name)), h("td", null, s.date), h("td", { class: "center" }, String(srcWeight(s.id)).replace(".", ",")), h("td", { style: "white-space:normal" }, s.method)))))),
       h("p", { class: "muted small", style: "margin-top:12px" }, "Cartas, sobres y listas importadas de MetaAlysion y simbozz.gg. Los datos se regeneran con scripts/scrape.sh, scripts/build_data.py y scripts/bundle.py (ver README)."),
     ];
   }
