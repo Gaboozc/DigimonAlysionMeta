@@ -131,3 +131,18 @@ print("mazos sin arquetipo:", [d["name"] for d in decks if not d["archetype_id"]
 print("cartas de mazos que no están en la base:", missing)
 print("cartas clave no encontradas:", bad_keys)
 print("matchups con referencias rotas:", bad_mu)
+
+# Cache-busting: index.html pide cada archivo con ?v=<hash de su contenido>,
+# para que el navegador descargue los datos nuevos en cuanto cambian.
+import hashlib, re
+root = os.path.dirname(os.path.abspath(D))
+idx = os.path.join(root, "index.html")
+if os.path.exists(idx):
+    html = open(idx, encoding="utf-8").read()
+    for rel in ("data/bundle.js", "assets/app.js", "assets/style.css"):
+        p = os.path.join(root, rel)
+        if os.path.exists(p):
+            v = hashlib.sha1(open(p, "rb").read()).hexdigest()[:10]
+            html = re.sub(r'(["\'])' + re.escape(rel) + r'(\?v=[0-9a-f]+)?\1', lambda m: f'{m.group(1)}{rel}?v={v}{m.group(1)}', html)
+    open(idx, "w", encoding="utf-8").write(html)
+    print("index.html: versiones actualizadas")
