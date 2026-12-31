@@ -4257,6 +4257,117 @@
       ]
     },
     {
+      "id": "am-red-alysion",
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "name": "Red Rubeusdramon ALYSION",
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "archetype": "Aggro / Eliminación",
+      "notes": [
+        "Lista teórica montada con el texto de las cartas (pool hasta BD-05). Úsala como punto de partida y pruébala.",
+        "Sin cartas de starters de la Tienda (ST) ni de Entry decks (EN/ED): todo sale de sobres, promos de la Tienda o los mazos ALYSION SD-01 y SD-02, que te dan gratis en el Modo Historia.",
+        "Junta las dos versiones de la línea ALYSION roja: la de sobre (BD-01) y la de SD-01, que te dan gratis en el Modo Historia. Como son cartas distintas, llevas 8 Gemmon, 8 Liskmon y 8 Reptilimon. Base: Rubeusdramon Rojo, que es A en las 5 fuentes, con el remate de Omnimon de BD-05.",
+        "Plan: cada paso de la línea elimina algo. Liskmon BD-01 elimina 2000 DP o menos al digievolucionar, Reptilimon SD-01 4000 o menos al atacar, Rubeusdramon SD-01 6000 o menos al digievolucionar (y tiene Piercing) y Rubeusdramon BD-01 4000 o menos al atacar, con un chequeo extra.",
+        "Kanata Hondo SD-01 suma 2000 al máximo de esas eliminaciones y te deja en 3 de memoria; Tokomon BD-01, Gemmon BD-01 y Liskmon SD-01 suman 1000 cada uno. Kanata BD-01 da 1 memoria por turno y +1000 DP a tus rojos ALYSION. Gemmon SD-01 busca una carta roja ALYSION entre las 5 de arriba.",
+        "Remate (BD-05): Omnimon BT5-086 sale encima de Rubeusdramon por 4, entra con Blitz, se reactiva al digievolucionar y aguanta los efectos rivales descartando un nivel 6 de sus fuentes. Omnimon (X Antibody) sube encima de cualquier Omnimon por 3 y elimina al atacar. Tai & Matt da 2 memorias si el rival tiene un nivel 6 y un chequeo extra a tus Omnimon.",
+        "Crimson Impale ×3 deja atacar a Digimon reactivados y Transcendent Sword ×2 elimina hasta 15000 DP con un Omnimon en juego."
+      ],
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BD1-001",
+          "name": "Tokomon"
+        },
+        {
+          "qty": 1,
+          "id": "SD01-01",
+          "name": "Tokomon"
+        },
+        {
+          "qty": 4,
+          "id": "SD01-02",
+          "name": "Gemmon"
+        },
+        {
+          "qty": 4,
+          "id": "BD1-002",
+          "name": "Gemmon"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-009",
+          "name": "Monodramon"
+        },
+        {
+          "qty": 4,
+          "id": "BD1-003",
+          "name": "Liskmon"
+        },
+        {
+          "qty": 4,
+          "id": "SD01-03",
+          "name": "Liskmon"
+        },
+        {
+          "qty": 4,
+          "id": "BD1-005",
+          "name": "Reptilimon"
+        },
+        {
+          "qty": 4,
+          "id": "SD01-04",
+          "name": "Reptilimon"
+        },
+        {
+          "qty": 4,
+          "id": "BD1-006",
+          "name": "Rubeusdramon"
+        },
+        {
+          "qty": 2,
+          "id": "SD01-05",
+          "name": "Rubeusdramon"
+        },
+        {
+          "qty": 3,
+          "id": "BT5-086",
+          "name": "Omnimon"
+        },
+        {
+          "qty": 1,
+          "id": "BT5-111",
+          "name": "Omnimon (X Antibody)"
+        },
+        {
+          "qty": 4,
+          "id": "BD1-010",
+          "name": "Kanata Hondo"
+        },
+        {
+          "qty": 3,
+          "id": "SD01-06",
+          "name": "Kanata Hondo"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-093",
+          "name": "Tai Kamiya & Matt Ishida"
+        },
+        {
+          "qty": 3,
+          "id": "SD01-07",
+          "name": "Crimson Impale"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-095",
+          "name": "Transcendent Sword"
+        }
+      ]
+    },
+    {
       "id": "am-lordknightmon",
       "source": "Deck personalizado · AlysionMeta",
       "url": null,
