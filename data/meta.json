@@ -3573,7 +3573,7 @@
       "archetype": "Swarm / Tokens",
       "notes": [
         "Lista teórica montada con el texto de las cartas (pool hasta BD-05). Úsala como punto de partida y pruébala.",
-        "Sin cartas de mazos de inicio, de entrada ni especiales (ST/SD/EN/ED): todo sale de sobres (BD) o promos de la Tienda.",
+        "Sin cartas de starters de la Tienda (ST) ni de Entry decks (EN/ED): todo sale de sobres, promos de la Tienda o los mazos ALYSION SD-01 y SD-02, que te dan gratis en el Modo Historia.",
         "Plan: llenar la mesa de Diaboromon (cartas y tokens) y rematar con Armageddemon ×4. Armageddemon sale de dos formas: digievolucionando desde cualquier Diaboromon por 3 de memoria, o jugándolo desde la mano por 3 borrando uno de tus Diaboromon (vale un token). Entra con Rush y 15000 DP.",
         "Armageddemon también apaga los [When Digivolving] de todos los nivel 7, incluidos los Omnimon rivales. Por eso aquí no va Millenniummon: su efecto al digievolucionar tampoco funcionaría.",
         "Tokens: Diaboromon BT2-082 saca uno al atacar, Diaboromon BT5-084 al digievolucionar, Arata Sanada otro cada vez que digievolucionas a Diaboromon, Spreading Despair dos e Infermon BT5-067 uno al caer. P-016 gana un chequeo extra por cada Diaboromon que tengas.",
@@ -3680,7 +3680,7 @@
       "archetype": "Swarm / Reboot",
       "notes": [
         "Lista teórica montada con el texto de las cartas (pool hasta BD-05). Úsala como punto de partida y pruébala.",
-        "Sin cartas de mazos de inicio, de entrada ni especiales (ST/SD/EN/ED): todo sale de sobres (BD) o promos de la Tienda.",
+        "Sin cartas de starters de la Tienda (ST) ni de Entry decks (EN/ED): todo sale de sobres, promos de la Tienda o los mazos ALYSION SD-01 y SD-02, que te dan gratis en el Modo Historia.",
         "Pila de Reboot: Kapurimon (BT2-005, +1000 con Reboot) → ToyAgumon (heredado: Reboot) → Greymon BT2-057 (con Reboot gana Jamming) → MetalGreymon BT2-063 (con Reboot gana Security A. +1) → Diaboromon. Tu Diaboromon ataca con un chequeo extra, no muere contra la seguridad y se reactiva en el turno rival.",
         "Sin Blockers fuera de la línea de Diaboromon: defienden los tokens y Kurisarimon P-014. Huevos: 3 Kapurimon y 2 Tsumemon BT5-005 (roba al atacar con un Unidentified).",
         "BD-05: Keramon BT5-059 busca un Unidentified y un Arata Sanada, Kurisarimon BT5-063 juega a Arata gratis, Infermon BT5-067 sale desde la mano encima de Keramon por 4 y Diaboromon BT5-084 saca un token al digievolucionar. Arata Sanada da 1 memoria por turno y otro token al subir a Diaboromon.",
@@ -3796,7 +3796,7 @@
       "archetype": "Swarm / Rush",
       "notes": [
         "Lista teórica montada con el texto de las cartas (pool hasta BD-05). Úsala como punto de partida y pruébala.",
-        "Sin cartas de mazos de inicio, de entrada ni especiales (ST/SD/EN/ED): todo sale de sobres (BD) o promos de la Tienda.",
+        "Sin cartas de starters de la Tienda (ST) ni de Entry decks (EN/ED): todo sale de sobres, promos de la Tienda o los mazos ALYSION SD-01 y SD-02, que te dan gratis en el Modo Historia.",
         "Base: el D-Brigade de simbozz.gg (Commandramon en masa + Darkdramon con Rush). Salen sus 13 cartas de ST-05.",
         "Plan: llenar la mesa de Commandramon. Commandramon BT4-063 saca otro Commandramon de las 3 de arriba al ser eliminado y Tankdramon repone uno cada vez que cae un D-Brigade. Darkdramon entra con Rush y devuelve hasta 5 D-Brigade de la papelera arriba del mazo para ganar 2 memorias por cada uno.",
         "BD-05: Commandramon BT5-061 ×4 (sustituye a los de ST-05) tiene Blocker y el rasgo D-Brigade escrito, así que cuenta para Tankdramon, Darkdramon y Dark Roar. Monitamon ×2 saca otro Monitamon al ser eliminado.",
@@ -3906,7 +3906,7 @@
       "archetype": "Digisorción / Suspensión",
       "notes": [
         "Lista teórica montada con el texto de las cartas (pool hasta BD-05). Úsala como punto de partida y pruébala.",
-        "Sin cartas de mazos de inicio, de entrada ni especiales (ST/SD/EN/ED): todo sale de sobres (BD) o promos de la Tienda.",
+        "Sin cartas de starters de la Tienda (ST) ni de Entry decks (EN/ED): todo sale de sobres, promos de la Tienda o los mazos ALYSION SD-01 y SD-02, que te dan gratis en el Modo Historia.",
         "Plan: suspender Digimon (tuyos y del rival) para pagar Digisorción y abaratar la línea de Argomon hasta Argomon BT2-050, que gana un chequeo extra por cada uno de tus Digimon suspendidos.",
         "BD-05: Izzy & Mimi ×3 da 2 memorias al empezar tu turno si el rival tiene un Digimon suspendido y, cuando atacas con un nivel 5 verde, digievoluciona gratis a un nivel 6 verde de las 3 de arriba. Kiwimon y Royal Nuts buscan cartas con Digisorción. Argomon BT5-058 suspende a todos los Tamers rivales y no les deja reactivarse.",
         "Para tener al rival suspendido: Flower Cannon ×3, MegaGargomon, Ceresmon (cambia tu Digisorción por suspender al rival) y Chaosmon, que remata atacando a Digimon reactivados con Piercing."
@@ -4035,7 +4035,7 @@
       "archetype": "Midrange / Omnimon",
       "notes": [
         "Lista teórica montada con el texto de las cartas (pool hasta BD-05). Úsala como punto de partida y pruébala.",
-        "Sin cartas de mazos de inicio, de entrada ni especiales (ST/SD/EN/ED): todo sale de sobres (BD) o promos de la Tienda.",
+        "Sin cartas de starters de la Tienda (ST) ni de Entry decks (EN/ED): todo sale de sobres, promos de la Tienda o los mazos ALYSION SD-01 y SD-02, que te dan gratis en el Modo Historia.",
         "Línea: Agumon → Greymon → MetalGreymon: Alterous Mode → WarGreymon BT5-016 → Omnimon BT5-086 → Omnimon (X Antibody). Es el Greymon Midrange de Game8 (A) rehecho con la línea de Omnimon de BD-05.",
         "Motor: Agumon BT5-007 busca un Greymon y un Omnimon entre las 3 de arriba; Agumon BT1-010 busca un Tamer. Greymon BT5-010 da 1 memoria si tiene un Agumon debajo. Nokia Shiramine juega un Agumon gratis y abarata en 1 subir a Greymon u Omnimon. Koromon BT5-001 roba al atacar con un Greymon u Omnimon encima.",
         "WarGreymon BT5-016 elimina un Blocker al digievolucionar (si tiene un Greymon debajo) y su heredado elimina un Digimon de 3000 DP o menos al atacar. MetalGreymon BD3-002 elimina otro de 3000 o menos al final de tu turno, y BT5-015 da +2000 DP a todo lo que lleve Greymon u Omnimon en el nombre.",
@@ -4146,12 +4146,12 @@
       "archetype": "Control / Quitar fuentes",
       "notes": [
         "Lista teórica montada con el texto de las cartas (pool hasta BD-05). Úsala como punto de partida y pruébala.",
-        "Sin cartas de mazos de inicio, de entrada ni especiales (ST/SD/EN/ED): todo sale de sobres (BD) o promos de la Tienda.",
-        "La línea ALYSION azul solo con las versiones de sobre (BD-02): Viximon, Renamon, Tenkomon, Sekkamon, Yukinamon y Valner Dragnogh ×4. Sin las cartas de SD-02.",
-        "Plan: vaciar las fuentes del rival. Yukinamon descarta 3 fuentes al digievolucionar, da Blocker y compara número de fuentes en vez de DP, así que un rival sin fuentes pierde cualquier combate contra ella. Cuando ya no tiene fuentes, Sekkamon se reactiva al atacar y Valner le da Piercing.",
-        "BD-05: Paledramon → CrysPaledramon → Hexeblaumon como segunda línea (Hexeblaumon impide atacar y bloquear a los rivales sin fuentes), Sora & Joe y Bulucomon para la memoria, y Absolute Blast para mandar al fondo del mazo a un rival sin fuentes.",
-        "Renamon BD2-002 busca una carta ALYSION entre las 5 de arriba y Viximon roba cada vez que se descartan fuentes. Gabumon P-003 y Angemon quitan fuentes de abajo; Death Parade Blaster quita 2 a todos los rivales.",
-        "Los promos (P-003, P-004) se compran en la Tienda con monedas."
+        "Sin cartas de starters de la Tienda (ST) ni de Entry decks (EN/ED): todo sale de sobres, promos de la Tienda o los mazos ALYSION SD-01 y SD-02, que te dan gratis en el Modo Historia.",
+        "Junta las dos versiones de la línea ALYSION azul: la de sobre (BD-02) y la de SD-02, que te dan gratis en el Modo Historia. Como son cartas distintas, puedes llevar hasta 8 Renamon, 8 Sekkamon y 7 Yukinamon.",
+        "Plan: vaciar las fuentes del rival. Renamon SD-02 quita una al entrar y otra al atacar, Sekkamon SD-02 quita 2 al digievolucionar y Yukinamon BD-02 quita 3 y da Blocker. Yukinamon compara número de fuentes en vez de DP, así que un rival sin fuentes pierde cualquier combate contra ella; Yukinamon SD-02 además puede atacar a Digimon reactivados con menos fuentes que ella.",
+        "Cuando el rival ya no tiene fuentes, Sekkamon se reactiva al atacar. Memoria: Valner Dragnogh BD-02 da 1 en cada fase principal, el de SD-02 te deja en 3 al empezar el turno, y Sora & Joe (BD-05) da 2 si el rival tiene un Digimon sin fuentes. Bulucomon da 1 cada vez que se descarta una fuente rival.",
+        "BD-05: Paledramon, CrysPaledramon y Hexeblaumon (los Digimon rivales sin fuentes no pueden atacar ni bloquear). Absolute Blast manda al fondo del mazo a un rival sin fuentes y Pale Death devuelve a la mano un nivel 4 o menos.",
+        "El promo P-003 (Gabumon) se compra en la Tienda con monedas."
       ],
       "cards": [
         {
@@ -4161,8 +4161,8 @@
         },
         {
           "qty": 1,
-          "id": "BT1-003",
-          "name": "Upamon"
+          "id": "SD02-01",
+          "name": "Viximon"
         },
         {
           "qty": 4,
@@ -4171,13 +4171,13 @@
         },
         {
           "qty": 4,
-          "id": "P-003",
-          "name": "Gabumon"
+          "id": "SD02-02",
+          "name": "Renamon"
         },
         {
-          "qty": 2,
-          "id": "P-004",
-          "name": "Gomamon"
+          "qty": 3,
+          "id": "P-003",
+          "name": "Gabumon"
         },
         {
           "qty": 2,
@@ -4190,9 +4190,9 @@
           "name": "Tenkomon"
         },
         {
-          "qty": 4,
-          "id": "BT3-023",
-          "name": "Angemon"
+          "qty": 3,
+          "id": "SD02-03",
+          "name": "Tenkomon"
         },
         {
           "qty": 3,
@@ -4205,14 +4205,14 @@
           "name": "Sekkamon"
         },
         {
-          "qty": 2,
-          "id": "BT5-028",
-          "name": "CrysPaledramon"
+          "qty": 4,
+          "id": "SD02-04",
+          "name": "Sekkamon"
         },
         {
-          "qty": 2,
-          "id": "BT1-041",
-          "name": "Zudomon"
+          "qty": 1,
+          "id": "BT5-028",
+          "name": "CrysPaledramon"
         },
         {
           "qty": 4,
@@ -4221,12 +4221,22 @@
         },
         {
           "qty": 3,
+          "id": "SD02-05",
+          "name": "Yukinamon"
+        },
+        {
+          "qty": 1,
           "id": "BT5-032",
           "name": "Hexeblaumon"
         },
         {
-          "qty": 4,
+          "qty": 3,
           "id": "BD2-008",
+          "name": "Valner Dragnogh"
+        },
+        {
+          "qty": 2,
+          "id": "SD02-06",
           "name": "Valner Dragnogh"
         },
         {
@@ -4235,19 +4245,14 @@
           "name": "Sora Takenouchi & Joe Kido"
         },
         {
-          "qty": 3,
-          "id": "BT3-100",
-          "name": "Death Parade Blaster"
-        },
-        {
           "qty": 2,
           "id": "BT5-097",
           "name": "Absolute Blast"
         },
         {
           "qty": 1,
-          "id": "BT2-094",
-          "name": "Arctic Blizzard"
+          "id": "SD02-07",
+          "name": "Pale Death"
         }
       ]
     },
@@ -4262,7 +4267,7 @@
       "archetype": "Control de DP / Swarm",
       "notes": [
         "Sugerencia para un color que no juegas: si te gustan los enjambres (Diaboromon, D-Brigade), este es el enjambre amarillo, y además es S en la tier list de Game8 del 29-12-2026. Lista teórica montada con el texto de las cartas (pool hasta BD-05). Úsala como punto de partida y pruébala.",
-        "Sin cartas de mazos de inicio, de entrada ni especiales (ST/SD/EN/ED): todo sale de sobres (BD) o promos de la Tienda.",
+        "Sin cartas de starters de la Tienda (ST) ni de Entry decks (EN/ED): todo sale de sobres, promos de la Tienda o los mazos ALYSION SD-01 y SD-02, que te dan gratis en el Modo Historia.",
         "Plan: LordKnightmon gana +1000 DP por cada otro Digimon tuyo y, al atacar, juega gratis un nivel 3 amarillo o un Warrior desde la mano. Lo ideal es Knightmon: quita 4000 DP al entrar (tumba un Blocker antes de que bloquee) y deja un nivel 5 listo para subir a otro LordKnightmon.",
         "Kotemon busca hasta 2 Warrior amarillos entre las 5 de arriba y Gladimon busca uno en tu seguridad. Starmons quita 1000 DP y Spiral Masquerade ×4 quita 3000 por cada Digimon tuyo: con la mesa llena barren al rival.",
         "Base: la lista de Game8, con 2 Pickmon (huevo de BD-05: -1000 DP al atacar con 3 o más Digimon) y Yellow Memory Boost! en lugar de Blinding Ray. WarGreymon, Angewomon y Chaosmon: Valdur Arm se quedan como segundo plan. El promo P-037 se compra en la Tienda con monedas."
@@ -4381,7 +4386,7 @@
       "archetype": "Reanimación / Swarm",
       "notes": [
         "Sugerencia para un color que no juegas: es reciclaje desde la papelera como tu Diaboromon (Digimon que vuelven al caer) y remata con Millenniummon, que ya tienes. Lista teórica montada con el texto de las cartas (pool hasta BD-05). Úsala como punto de partida y pruébala.",
-        "Sin cartas de mazos de inicio, de entrada ni especiales (ST/SD/EN/ED): todo sale de sobres (BD) o promos de la Tienda.",
+        "Sin cartas de starters de la Tienda (ST) ni de Entry decks (EN/ED): todo sale de sobres, promos de la Tienda o los mazos ALYSION SD-01 y SD-02, que te dan gratis en el Modo Historia.",
         "Base: Jokermon Reanimation de Game8 (B, nuevo de BD-05). Salen sus 9 cartas de ST-06: los Devimon ST6-08 pasan a Devimon BT2-074 (Represalia), los Elecmon a Fake Agumon Expert y los Matt Ishida ST6-14 a Matt Ishida BT2-090.",
         "Plan: tus Digimon vuelven al caer. Jokermon y BlackWarGrowlmon juegan un nivel 3 morado de la papelera; BlackWarGrowlmon se reactiva al atacar borrando a otro de los tuyos. Guilmon da 1 memoria si lo borra un efecto y Fake Agumon Expert recupera un nivel 3 con [On Deletion].",
         "Tactimon BD5-008 (exclusivo de ALYSION) se reactiva al digievolucionar y, al atacar, elimina un nivel 4 o menos rival; si es tu único Digimon, además saca un nivel 3 de la papelera. Millenniummon ×3 remata y vuelve desde la papelera.",
