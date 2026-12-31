@@ -4719,6 +4719,126 @@
       ]
     },
     {
+      "id": "am-tyrannomon",
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "name": "Tyrannomon / RustTyrannomon Verde",
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "archetype": "Combate / OTK",
+      "notes": [
+        "Lista teórica montada con el texto de las cartas (pool hasta BD-05). Úsala como punto de partida y pruébala.",
+        "Sin cartas de starters de la Tienda (ST) ni de Entry decks (EN/ED): todo sale de sobres, promos de la Tienda o los mazos ALYSION SD-01 y SD-02, que te dan gratis en el Modo Historia.",
+        "Base: RustTyrannomon Verde OTK de Game8 (B). Línea: Agumon BT2-043 → Tyrannomon → MetalTyrannomon → RustTyrannomon. Tyrannomon busca un nivel 5 y un Tamer verde al digievolucionar; Palmon busca un nivel 4 y Togemon un nivel 5 o más.",
+        "Plan: ganar combates. Con un Tamer verde en juego, RustTyrannomon puede atacar a Digimon reactivados y, cada vez que elimina uno en combate y sobrevive, suspende a otro rival. Taiga ×4 da Piercing a todo lo que lleve Tyrannomon en el nombre (cada combate ganado también rompe seguridad) y abarata en 1 subir a un Tyrannomon. Dimension Scissor ×3 reactiva al Digimon que gana el combate: un solo RustTyrannomon ataca varias veces el mismo turno.",
+        "BD-05: Izzy & Mimi ×3 da 2 memorias al empezar tu turno si el rival tiene un Digimon suspendido (RustTyrannomon los deja así) y, cuando atacas con un nivel 5 verde, digievoluciona gratis a un nivel 6 verde de las 3 de arriba (por ejemplo MetalTyrannomon → RustTyrannomon). Floramon (4000 DP en nivel 3), MoriShellmon (7000 en nivel 4) y Garbagemon (8000 en nivel 5) dan cuerpos grandes para ganar combates, y You Can't Actually Fly? suspende a un rival.",
+        "MetalTyrannomon se reactiva al eliminar en combate un nivel 6 o más; Okuwamon da 1 memoria por cada combate ganado. GranKuwagamon ×2 es el segundo jefe con Piercing y 15000 DP en tu turno."
+      ],
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BT3-004",
+          "name": "Minomon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-043",
+          "name": "Agumon"
+        },
+        {
+          "qty": 4,
+          "id": "BT1-067",
+          "name": "Palmon"
+        },
+        {
+          "qty": 3,
+          "id": "BT5-048",
+          "name": "Floramon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-046",
+          "name": "Terriermon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-044",
+          "name": "Tyrannomon"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-074",
+          "name": "Togemon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-051",
+          "name": "MoriShellmon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-046",
+          "name": "MetalTyrannomon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-052",
+          "name": "Garbagemon"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-077",
+          "name": "Okuwamon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-051",
+          "name": "RustTyrannomon"
+        },
+        {
+          "qty": 2,
+          "id": "BT1-083",
+          "name": "GranKuwagamon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-088",
+          "name": "Taiga"
+        },
+        {
+          "qty": 3,
+          "id": "BT5-089",
+          "name": "Izzy Izumi & Mimi Tachikawa"
+        },
+        {
+          "qty": 1,
+          "id": "BT1-089",
+          "name": "Mimi Tachikawa"
+        },
+        {
+          "qty": 3,
+          "id": "BT1-112",
+          "name": "Dimension Scissor"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-101",
+          "name": "You Can't Actually Fly?"
+        },
+        {
+          "qty": 1,
+          "id": "BT1-110",
+          "name": "Flower Cannon"
+        },
+        {
+          "qty": 1,
+          "id": "BT3-103",
+          "name": "Hidden Potential Discovered!"
+        }
+      ]
+    },
+    {
       "id": "am-lordknightmon",
       "source": "Deck personalizado · AlysionMeta",
       "url": null,
