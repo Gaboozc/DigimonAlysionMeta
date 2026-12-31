@@ -116,7 +116,7 @@
       a.keyCard ? cardImg(a.keyCard, a.name) : h("span", { class: "noimg" }),
       h("div", null,
         h("div", { class: "t" }, a.name),
-        h("div", { class: "meta" }, dots(a.colors), h("span", { class: "srcs" }, meta.sources.map((s) => a.tiers[s.id] ? h("span", { class: `tier ${a.tiers[s.id]}`, title: `${s.name}: ${a.tiers[s.id]}` }, a.tiers[s.id]) : null)),
+        h("div", { class: "meta" }, dots(a.colors), h("span", { class: "srcs" }, meta.sources.map((s) => a.tiers[s.id] ? h("span", { class: `tier ${a.tiers[s.id]}${srcWeight(s.id) < 1 ? " stale" : ""}`, title: `${s.name}: ${a.tiers[s.id]}${srcWeight(s.id) < 1 ? " (anterior a la temporada actual)" : ""}` }, a.tiers[s.id]) : null)),
           h("span", { class: "score", title: "Puntuación de consenso (1–5)" }, a.score.toFixed(2)))));
   }
   function effectBlock(title, paras) {
@@ -314,7 +314,7 @@
           a.tournament.length ? h("div", { class: "small", style: "color:var(--accent)" }, `🏆 ${a.tournament.join(", ")} en LDCC`) : null)))),
 
       h("h2", null, "Tier list de consenso"),
-      h("p", { class: "muted small" }, "Cada mini-casilla es el tier que le da una fuente (en el orden: ", meta.sources.map((s) => s.name).join(", "), "). El número es la puntuación media ponderada (5 = S). Las fuentes anteriores al último sobre (", meta.seasonStart || "—", ") cuentan ", String(meta.staleWeight ?? 1).replace(".", ","), " de voto; las de la temporada actual, 1."),
+      h("p", { class: "muted small" }, "Cada mini-casilla es el tier que le da una fuente (en el orden: ", meta.sources.map((s) => s.name).join(", "), "). El número es la puntuación media ponderada (5 = S). Las casillas atenuadas son de fuentes anteriores al último sobre (", meta.seasonStart || "—", ") y cuentan ", String(meta.staleWeight ?? 1).replace(".", ","), " de voto; las de la temporada actual, 1."),
       h("div", { class: "tierboard" }, TIERS.map((t) => {
         const items = ranked.filter((a) => a.tier === t);
         return items.length ? h("div", { class: `tierrow ${t}` }, h("div", { class: "label" }, t), h("div", { class: "items" }, items.map(archTile))) : null;

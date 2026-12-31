@@ -36,6 +36,20 @@
       "url": "https://digimonalysion.com/",
       "date": "2026-12-06",
       "method": "Torneos comunitarios (LDCC Shardbreaker #1, Lacuna Cup #1 y Eagle's Nest) y 24 listas verificadas."
+    },
+    {
+      "id": "st",
+      "name": "StashGG",
+      "url": "https://stashgg.com/digimon-alysion/tier-list/",
+      "date": "2026-12-28",
+      "method": "Tier list editorial rehecha con BD-05 (35 mazos), con códigos de mazo y coste en CP."
+    },
+    {
+      "id": "ac",
+      "name": "AlysionCards",
+      "url": "https://alysioncards.com/tier-list",
+      "date": "2026-12-29",
+      "method": "Popularidad en Master Rank según el propio juego («Recomendados» > «Tendencia de la temporada»). Lo convertimos en tier por % de uso: S ≥10 %, A 5–10 %, B 2–5 %, C 1–2 %, D <1 %. Mide lo que más se juega, no el win rate."
     }
   ],
   "tierPoints": {
@@ -91,14 +105,16 @@
         "sb": "S",
         "dad": "A",
         "g8": "S",
-        "dac": "S"
+        "dac": "S",
+        "st": "B"
       },
       "winrate": {
         "dad": 53.6
       },
       "cp": {
         "dad": 11400,
-        "dac": 11920
+        "dac": 11920,
+        "st": 15160
       },
       "summary": "El mazo más consistente del lanzamiento y ganador del primer torneo comunitario. Usa tus propias cartas de seguridad para conseguir ataques extra con WarGreymon mientras la reducción de DP amarilla limpia el camino.",
       "plan": "Monta una línea amarilla (Patamon → Angewomon) hasta WarGreymon BT4-048; sacrifica seguridad para reactivarlo y atacar dos veces. Chaosmon: Valdur Arm y BushiAgumon sirven como remate.",
@@ -109,7 +125,8 @@
       ],
       "weaknesses": [
         "Bajar tu propia seguridad castiga contra Rookie Rush o D-Brigade",
-        "Si eliminan a WarGreymon tras comprometerte, quedas expuesto"
+        "Si eliminan a WarGreymon tras comprometerte, quedas expuesto",
+        "StashGG (B): el mejor mazo de la Temporada 1, ahora poco jugado: paga con su propia seguridad lo que LordKnightmon consigue gratis."
       ],
       "keyCards": [
         "BT4-048",
@@ -129,6 +146,10 @@
         {
           "code": "100117562",
           "source": "sb"
+        },
+        {
+          "code": "100291133",
+          "source": "st"
         }
       ],
       "deckMatch": [
@@ -147,10 +168,13 @@
         "ma": "S",
         "sb": "S",
         "g8": "A",
-        "dac": "S"
+        "dac": "S",
+        "st": "B",
+        "ac": "C"
       },
       "cp": {
-        "dac": 12560
+        "dac": 12560,
+        "st": 12480
       },
       "summary": "El control del formato: un muro de Blockers que se rellena solo. 3º y 4º puesto en LDCC Shardbreaker #1.",
       "plan": "Llena el campo de Blockers (Pteromon, Galemon, Guardromon, DarkTyrannomon). Cada vez que Zephagamon se suspende juega más Blockers negros gratis. Craniamon, Machinedramon y Omnimon Alter-S cierran la partida.",
@@ -162,7 +186,8 @@
       "weaknesses": [
         "La reducción de DP sigue eliminando Blockers",
         "Robar Beast Cyclone sin tablero deja manos sin acción",
-        "Caro: casi todo el coste está en BD-03"
+        "Caro: casi todo el coste está en BD-03",
+        "StashGG (B): Spiral Masquerade y la reducción de DP de LordKnightmon ahora quitan sus Blockers de 12000 DP, y hay amarillo por todas partes."
       ],
       "keyCards": [
         "BD3-007",
@@ -202,20 +227,23 @@
         "sb": "S",
         "dad": "S",
         "g8": "S",
-        "dac": "A"
+        "dac": "A",
+        "st": "B"
       },
       "winrate": {
         "dad": 61.7
       },
       "cp": {
-        "dad": 9800
+        "dad": 9800,
+        "st": 9480
       },
       "summary": "La mejor respuesta a los inicios rápidos. Suspende a los Digimon rivales y Nidhoggmon los manda todos al fondo del mazo de una vez.",
       "plan": "Usa la reducción de coste verde (Digisorption, Hidden Potential Discovered!) para llegar rápido a Nidhoggmon. Lilamon y MegaGargomon suspenden amenazas grandes; el Digi-Burst 4 de Nidhoggmon devuelve al fondo todo lo suspendido.",
       "strengths": [
         "Elimina varios Digimon a la vez, sin importar su DP si ya están suspendidos",
         "La eliminación al fondo del mazo esquiva protecciones contra borrado",
-        "Muy fuerte contra Rookie Rush"
+        "Muy fuerte contra Rookie Rush",
+        "StashGG (B, bajó desde A): sigue siendo la mejor respuesta a mesas anchas, pero el verde ahora se arma alrededor de Rafflesimon con Nidhoggmon de respaldo."
       ],
       "weaknesses": [
         "Nidhoggmon necesita 4 cartas de digievolución debajo",
@@ -236,6 +264,10 @@
         {
           "code": "100089907",
           "source": "sb"
+        },
+        {
+          "code": "102338700",
+          "source": "st"
         }
       ],
       "deckMatch": [
@@ -256,14 +288,17 @@
         "sb": "A",
         "dad": "A",
         "g8": "A",
-        "dac": "A"
+        "dac": "A",
+        "st": "B",
+        "ac": "C"
       },
       "winrate": {
         "dad": 49.2
       },
       "cp": {
         "dad": 6800,
-        "dac": 10240
+        "dac": 10240,
+        "st": 11760
       },
       "summary": "La forma más directa de romper la seguridad, con la línea original de ALYSION (Gemmon → Liskmon → Reptilimon → Rubeusdramon). 5º en LDCC Shardbreaker #1.",
       "plan": "Digievoluciona barato hasta Rubeusdramon, que revisa una carta de seguridad extra y elimina Digimon de 4000 DP o menos al atacar. Kanata Hondo da memoria y DP a la línea ALYSION.",
@@ -274,7 +309,8 @@
       ],
       "weaknesses": [
         "Listas con muchos nivel 6-7 y Options se atascan; mantén la curva baja",
-        "Menor techo en el late game que las listas de Omnimon"
+        "Menor techo en el late game que las listas de Omnimon",
+        "StashGG (B): limpia bien los Digimon pequeños, pero sus eliminaciones por DP se quedan cortas contra los mazos S."
       ],
       "keyCards": [
         "BD1-006",
@@ -314,25 +350,31 @@
         "ma": "B",
         "sb": "A",
         "dad": "S",
-        "dac": "S"
+        "dac": "S",
+        "st": "A",
+        "ac": "B"
       },
       "winrate": {
         "dad": 63.9
       },
       "cp": {
         "dad": 11160,
-        "dac": 9280
+        "dac": 9280,
+        "st": 10640
       },
       "summary": "Presión rápida con Rookies con Jamming y un gran remate: Imperialdramon Dragon Mode reactiva a todos para atacar otra vez. 2º en LDCC Shardbreaker #1.",
       "plan": "Veemon → ExVeemon/Stingmon → Paildramon/Dinobeemon → Imperialdramon Dragon Mode. Ataca pronto con Rookies que tienen Jamming y cierra con un turno de múltiples ataques.",
       "strengths": [
         "Jamming evita perder atacantes contra Digimon de seguridad",
         "Turno final explosivo",
-        "Casi todo el coste está en BD-03 (tickets de pre-registro)"
+        "Casi todo el coste está en BD-03 (tickets de pre-registro)",
+        "StashGG (A): los atacantes con Jamming revisan seguridad sin riesgo y Dragon Mode duplica los ataques; Coelamon le da el Blocker temprano que le faltaba.",
+        "AlysionCards: 3,6 % de uso."
       ],
       "weaknesses": [
         "Depende de construir una pila principal",
-        "Un nivel 4 atascado contra Rookie Rush es letal"
+        "Un nivel 4 atascado contra Rookie Rush es letal",
+        "StashGG: los Blockers de Zephagamon siguen siendo su problema."
       ],
       "keyCards": [
         "BT3-031",
@@ -348,6 +390,10 @@
         {
           "code": "100117037",
           "source": "sb"
+        },
+        {
+          "code": "102338042",
+          "source": "st"
         }
       ],
       "deckMatch": [
@@ -356,10 +402,11 @@
     },
     {
       "id": "rookie-rush",
-      "name": "Rookie Rush Azul/Verde",
+      "name": "Rookie Rush (Amarillo/Verde · Azul/Verde)",
       "colors": [
-        "Blue",
-        "Green"
+        "Yellow",
+        "Green",
+        "Blue"
       ],
       "keyCard": "BT2-049",
       "style": "Aggro / Budget",
@@ -368,36 +415,43 @@
         "sb": "S",
         "dad": "S",
         "g8": "A",
-        "dac": "B"
+        "dac": "B",
+        "st": "A",
+        "ac": "A"
       },
       "winrate": {
         "dad": 81.1
       },
       "cp": {
-        "dad": 4960
+        "dad": 4960,
+        "st": 3640
       },
-      "summary": "El mazo más barato del meta y el más polémico: lidera la simulación (81 %), pero los jugadores japoneses lo ven débil. La versión con BushiAgumon es la más valorada.",
-      "plan": "Inunda el campo con Rookies de nivel 3 de coste 2-3 cada turno y rompe las 5 cartas de seguridad antes del turno 5. BushiAgumon entra y ataca en el mismo turno cuando el rival se queda sin seguridad.",
+      "summary": "El mazo más barato del meta. Con BD-05 la versión amarilla/verde (Pulsemon, Turuiemon, Spiral Masquerade) pasó por delante de la azul/verde: es la 3ª más jugada de Master Rank y la única barata entre los mazos top.",
+      "plan": "Inunda el campo con Rookies de nivel 3 de coste 2-3 cada turno y rompe la seguridad antes del turno 5. En la versión amarilla, Spiral Masquerade quita 3000 DP por cada Digimon tuyo y tumba los Blockers que antes la frenaban; en la azul/verde, BushiAgumon entra y ataca el mismo turno cuando el rival se queda sin seguridad.",
       "strengths": [
         "Casi todo comunes e infrecuentes (~5.000 CP)",
         "Muy rápido contra mazos lentos de Mega",
-        "Recomendado para jugadores F2P"
+        "Recomendado para jugadores F2P",
+        "StashGG (A): la versión amarilla/verde de BD-05 es la más barata de los mazos top (3.640 CP); Spiral Masquerade convierte una mesa ancha en 12000 DP de reducción, suficiente para los Blockers.",
+        "AlysionCards: 3º más jugado (8,3 %, «Yellow Rookie Rush»)."
       ],
       "weaknesses": [
         "Los barridos (Nidhoggmon, Volcanicdramon) lo destrozan",
-        "Los muros de Blockers frenan el daño letal"
+        "Los muros de Blockers frenan el daño letal",
+        "StashGG: Nidhoggmon la sigue limpiando entera. La versión azul/verde (B) tiene peor respuesta a los Blockers."
       ],
       "keyCards": [
-        "BT4-038",
-        "BT3-021",
         "BT2-049",
-        "BT1-068",
-        "BT3-046",
-        "ST2-13"
+        "P-028",
+        "BT3-037",
+        "BT5-099",
+        "BT4-038",
+        "BT3-021"
       ],
       "packs": [
-        "BD-01",
-        "BD-03"
+        "BD-05",
+        "BD-03",
+        "BD-01"
       ],
       "deckCodes": [
         {
@@ -407,6 +461,10 @@
         {
           "code": "100117246",
           "source": "sb"
+        },
+        {
+          "code": "102340183",
+          "source": "st"
         }
       ],
       "deckMatch": [
@@ -426,25 +484,31 @@
         "sb": "A",
         "dad": "B",
         "g8": "A",
-        "dac": "A"
+        "dac": "A",
+        "st": "B",
+        "ac": "B"
       },
       "winrate": {
         "dad": 41.9
       },
       "cp": {
         "dad": 6280,
-        "dac": 11360
+        "dac": 11360,
+        "st": 10720
       },
       "summary": "El mazo más divisivo del lanzamiento: unos lo ponen arriba del todo y otros en B. La diferencia la marca el Tamer Valner Dragnogh.",
       "plan": "Quita las cartas de digievolución de los Digimon rivales con Renamon, Tenkomon y Sekkamon. Yukinamon gana batallas comparando el número de fuentes en vez del DP.",
       "strengths": [
         "Gana batallas contra Digimon de mucho más DP",
         "Una versión básica se consigue gratis en el modo historia",
-        "Mejora directa del starter de Renamon (SD-02)"
+        "Mejora directa del starter de Renamon (SD-02)",
+        "StashGG: ahora casi todos lo juegan como segundo jefe detrás de Hexeblaumon (los Digimon sin fuentes no pueden atacar ni bloquear). Hexeblaumon (B) frena las mesas de rookies, tokens y LordKnightmon.",
+        "AlysionCards: 2,8 % («Yukinamon + Hexeblaumon»)."
       ],
       "weaknesses": [
         "Sin Valner Dragnogh pierde mucha presencia en el tablero",
-        "El segundo ataque de Sekkamon exige que ningún rival tenga fuentes"
+        "El segundo ataque de Sekkamon exige que ningún rival tenga fuentes",
+        "StashGG (B): los mazos top eliminan con efectos, no en combate; las pilas altas tardan en vaciarse."
       ],
       "keyCards": [
         "BD2-005",
@@ -478,13 +542,15 @@
         "ma": "A",
         "sb": "B",
         "dad": "C",
-        "g8": "A"
+        "g8": "A",
+        "st": "B"
       },
       "winrate": {
         "dad": 35.6
       },
       "cp": {
-        "dad": 12400
+        "dad": 12400,
+        "st": 10040
       },
       "summary": "El mejor mazo morado según MetaAlysion: revive Digimon desde la basura y lanza Options caras gratis con MetalGarurumon y Plutomon.",
       "plan": "Llena la basura, usa Plutomon (roba 2 y juega gratis una Option morada de coste ≤6) y Lilithmon para recuperar Options. Necrophobia reconstruye el tablero.",
@@ -532,20 +598,25 @@
         "ma": "C",
         "dad": "A",
         "g8": "A",
-        "dac": "A"
+        "dac": "A",
+        "st": "B",
+        "ac": "C"
       },
       "winrate": {
         "dad": 60.6
       },
       "cp": {
         "dad": 12560,
-        "dac": 10880
+        "dac": 10880,
+        "st": 12520
       },
       "summary": "Líneas de digievolución clásicas hacia Omnimon. Consistente pero más lento que el top; buen primer mazo porque Omnimon se regaló en el pre-registro.",
       "plan": "Agumon → Greymon → WarGreymon y Gabumon → MetalGarurumon, rematando con Omnimon de nivel 7, que elimina Digimon y cierra partidas.",
       "strengths": [
         "Varias jugadas fuertes en la parte alta del mazo",
-        "Omnimon gratis del pre-registro"
+        "Omnimon gratis del pre-registro",
+        "StashGG (B, «Red WarGreymon»): BD-05 le dio una subida más barata y el remate de Omnimon.",
+        "AlysionCards: 1,6 % («Greymon Tribal»)."
       ],
       "weaknesses": [
         "Muchos nivel 6-7: manos atascadas",
@@ -586,13 +657,15 @@
         "sb": "B",
         "dad": "A",
         "g8": "B",
-        "dac": "B"
+        "dac": "B",
+        "st": "C"
       },
       "winrate": {
         "dad": 59.7
       },
       "cp": {
-        "dad": 10200
+        "dad": 10200,
+        "st": 16560
       },
       "summary": "Llena la basura y revive atacantes con Rush mediante Anubismon para oleadas letales sorpresa.",
       "plan": "Impmon, Tapirmon y Gabumon llenan la basura; Anubismon revive a Lucemon gratis, recupera seguridad y le da Rush. Mastemon quita seguridad de ambos jugadores.",
@@ -620,6 +693,10 @@
         {
           "code": "100180920",
           "source": "g8"
+        },
+        {
+          "code": "100299692",
+          "source": "st"
         }
       ],
       "deckMatch": [
@@ -692,24 +769,29 @@
       "tiers": {
         "sb": "B",
         "dad": "A",
-        "dac": "B"
+        "dac": "B",
+        "st": "B",
+        "ac": "C"
       },
       "winrate": {
         "dad": 55.0
       },
       "cp": {
         "dad": 5280,
-        "dac": 6400
+        "dac": 6400,
+        "st": 10280
       },
       "summary": "Enjambre de Commandramon que se reemplazan al ser eliminados, rematado con Darkdramon. Uno de los mazos más baratos (1-2 SR).",
       "plan": "Juega muchos Commandramon baratos, reponlos desde el mazo cuando caen y termina con Darkdramon (Rush) por 3 de memoria.",
       "strengths": [
         "Muy barato",
-        "Alternativa competitiva al Rookie Rush"
+        "Alternativa competitiva al Rookie Rush",
+        "StashGG (B, subió desde C): BD-05 lo arregló con un Commandramon con Blocker y Ultimate Flare para los jefes."
       ],
       "weaknesses": [
         "DP bajo en la parte alta",
-        "Pierde fuelle si Darkdramon no resuelve tras un barrido"
+        "Pierde fuelle si Darkdramon no resuelve tras un barrido",
+        "StashGG: un solo Nidhoggmon limpia toda la mesa."
       ],
       "keyCards": [
         "BT4-074",
@@ -739,14 +821,16 @@
         "ma": "B",
         "dad": "C",
         "g8": "A",
-        "dac": "A"
+        "dac": "A",
+        "st": "B"
       },
       "winrate": {
         "dad": 37.2
       },
       "cp": {
         "dad": 11200,
-        "dac": 8760
+        "dac": 8760,
+        "st": 15600
       },
       "summary": "Control amarillo basado en Tamers: protege la seguridad y barre tableros con ShineGreymon, con WarGreymon como remate.",
       "plan": "Juega Tamers amarillos (hasta 10) para potenciar ShineGreymon y repartir su reducción de DP entre varios Digimon pequeños o una gran amenaza.",
@@ -756,7 +840,8 @@
       ],
       "weaknesses": [
         "Los Tamers cuestan memoria sin poner atacantes",
-        "Rookie Rush te rompe mientras te preparas"
+        "Rookie Rush te rompe mientras te preparas",
+        "StashGG (B): ganó un torneo de 65 jugadores el 10-12, pero casi desapareció con BD-05: LordKnightmon quita DP en cada ataque."
       ],
       "keyCards": [
         "BT2-041",
@@ -843,10 +928,12 @@
       "tiers": {
         "ma": "B",
         "g8": "B",
-        "dac": "B"
+        "dac": "B",
+        "st": "B"
       },
       "cp": {
-        "dac": 9280
+        "dac": 9280,
+        "st": 9000
       },
       "summary": "La línea verde original de ALYSION: Leomon que vuelven o dan memoria al ser eliminados y BanchoLeomon para mandar amenazas al fondo del mazo.",
       "plan": "Liollmon → Leomon → GrapLeomon → BanchoLeomon con Shishiko Sakigake generando memoria.",
@@ -925,7 +1012,8 @@
       "keyCard": "P-025",
       "style": "OTK",
       "tiers": {
-        "sb": "A"
+        "sb": "A",
+        "st": "B"
       },
       "summary": "Digievolución rápida, Digi-Burst y ataques con Piercing de Chaosmon para vaciar la seguridad en un solo turno; Nidhoggmon como plan B.",
       "plan": "Monta GranKuwagamon y combina Digi-Burst con Chaosmon para un turno de victoria.",
@@ -947,7 +1035,10 @@
       "deckCodes": [],
       "deckMatch": [
         "GranKuwagamon"
-      ]
+      ],
+      "cp": {
+        "st": 7600
+      }
     },
     {
       "id": "diaboromon",
@@ -959,22 +1050,28 @@
       "style": "Swarm",
       "tiers": {
         "ma": "B",
-        "dac": "B"
+        "dac": "B",
+        "st": "A",
+        "ac": "B"
       },
       "cp": {
-        "dac": 11800
+        "dac": 11800,
+        "st": 9160
       },
       "summary": "Inunda el campo de tokens de Diaboromon y remata con Diaboromon P-016, que suma un chequeo de seguridad por cada Diaboromon. Mazo en desarrollo: sus fuentes esperan más apoyo en próximos sets.",
       "plan": "Sube Tsumemon → Keramon → Kurisarimon → Infermon → Diaboromon. Cada ataque de Diaboromon (BT2-082) crea un token gratis, y Spreading Despair (BD2-010) crea dos más. Keramon roba y Kurisarimon da 1 de memoria cuando juegas otro con su mismo nombre; Infermon abarata 1 la digievolución a Diaboromon. Con varios Diaboromon en mesa, Diaboromon P-016 ataca con un chequeo extra por cada uno.",
       "strengths": [
         "Muchos atacantes de golpe: cada ataque de Diaboromon añade otro token.",
         "Spreading Despair defiende (los tokens bloquean) y prepara el siguiente ataque con la misma carta.",
-        "Los promos de la Tienda (Keramon P-013, Kurisarimon P-014, Diaboromon P-016) se compran con monedas, sin depender de sobres."
+        "Los promos de la Tienda (Keramon P-013, Kurisarimon P-014, Diaboromon P-016) se compran con monedas, sin depender de sobres.",
+        "StashGG (A, subió desde B): BD-05 lo rehízo, casi cada carta añade un Diaboromon. Armageddemon cierra la partida con Rush y apaga el [When Digivolving] de Omnimon Zwart.",
+        "AlysionCards: 3,9 % de uso."
       ],
       "weaknesses": [
         "Caro: hasta 8 Super Raras, casi todas en BD-02.",
         "Si el rival elimina los tokens o la línea antes de nivel 6, el mazo pierde su remate.",
-        "Apoyo limitado en las cartas de lanzamiento: las propias fuentes lo consideran incompleto hasta que lleguen más cartas de Diaboromon."
+        "Apoyo limitado en las cartas de lanzamiento: las propias fuentes lo consideran incompleto hasta que lleguen más cartas de Diaboromon.",
+        "StashGG: LordKnightmon y Rookie Rush amarillo/verde le siguen ganando."
       ],
       "keyCards": [
         "BT2-082",
@@ -990,17 +1087,7 @@
       "deckCodes": [],
       "deckMatch": [
         "Diaboromon"
-      ],
-      "outlook": {
-        "label": "En desarrollo",
-        "text": "La guía de digimonalysion.com indica que este mazo está limitado por las cartas de lanzamiento y que el apoyo para Diaboromon llegará en sets posteriores. Game8 también lo trata como mazo de entrada (EN-09).",
-        "sources": [
-          {
-            "name": "digimonalysion.com · Diaboromon",
-            "url": "https://digimonalysion.com/decks/diaboromon"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "argomon",
@@ -1106,13 +1193,16 @@
       "tiers": {
         "dad": "C",
         "g8": "A",
-        "dac": "B"
+        "dac": "B",
+        "st": "B",
+        "ac": "D"
       },
       "winrate": {
         "dad": 38.6
       },
       "cp": {
-        "dad": 10800
+        "dad": 10800,
+        "st": 14200
       },
       "summary": "Beowolfmon con Jamming presiona la seguridad sin morir ante Digimon de seguridad; UlforceVeedramon se reactiva suspendiendo Tamers azules.",
       "plan": "Presiona con Beowolfmon y encadena ataques de UlforceVeedramon suspendiendo Tamers azules (Tai, Davis, Matt).",
@@ -1152,13 +1242,15 @@
       "style": "Midrange / Destrucción de seguridad",
       "tiers": {
         "sb": "C",
-        "dad": "B"
+        "dad": "B",
+        "st": "C"
       },
       "winrate": {
         "dad": 43.1
       },
       "cp": {
-        "dad": 11600
+        "dad": 11600,
+        "st": 9560
       },
       "summary": "Guilmon → Growlmon → WarGrowlmon → Gallantmon: elimina y destruye seguridad, más fuerte cuanto más se llena la basura rival.",
       "plan": "Escala los efectos de borrado de la línea Guilmon y cierra con Gallantmon, Omnimon o Volcanicdramon.",
@@ -1193,13 +1285,16 @@
       "style": "Híbridos / Security Attack",
       "tiers": {
         "sb": "C",
-        "dad": "B"
+        "dad": "B",
+        "st": "C",
+        "ac": "D"
       },
       "winrate": {
         "dad": 42.2
       },
       "cp": {
-        "dad": 12200
+        "dad": 12200,
+        "st": 19880
       },
       "summary": "Digimon Híbridos y digievolución de Tamers con bonos de Security Attack acumulados para romper 4-5 seguridades en un ataque.",
       "plan": "Agunimon → Aldamon → AncientGreymon, apoyado por BlitzGreymon y Omnimon Alter-S.",
@@ -1234,38 +1329,49 @@
       "style": "Control / Recuperación",
       "tiers": {
         "sb": "C",
-        "dad": "C"
+        "dad": "C",
+        "st": "S",
+        "ac": "S"
       },
       "winrate": {
         "dad": 30.8
       },
       "cp": {
-        "dad": 15600
+        "dad": 15600,
+        "st": 25920
       },
-      "summary": "Recupera seguridad con Magnadramon, MagnaAngemon y Lucemon y controla con Gaia Force y Chaosmon: Valdur Arm.",
-      "plan": "Aguanta, recupera seguridad y gana por recursos a largo plazo.",
+      "summary": "Recupera seguridad con Magnadramon y controla con Chaosmon: Valdur Arm. Con BD-05 suma Omnimon Zwart Defeat, que se juega gratis desde la seguridad, y Ultimate Flare contra mesas anchas: pasó a ser el 2º mazo más jugado de Master Rank.",
+      "plan": "Aguanta con tus Digimon de seguridad y recupera cartas de seguridad. Cuando el rival rompe un escudo con Omnimon Zwart Defeat, este entra gratis: elimina un Tamer al entrar y otro Digimon al caer. Ultimate Flare limpia las mesas de rookies y LordKnightmon. Ganas por recursos a largo plazo.",
       "strengths": [
-        "Muy resistente contra aggro"
+        "Muy resistente contra aggro",
+        "StashGG (S, subió desde A el 18-12): Omnimon Zwart Defeat se juega gratis desde la seguridad y Ultimate Flare arregla su problema con las mesas anchas.",
+        "AlysionCards: 2º más jugado en Master Rank (11,5 %), junto a Magnadramon y Chaosmon: Valdur Arm."
       ],
       "weaknesses": [
         "El mazo más caro (15.600 CP)",
-        "Poca presión propia"
+        "Poca presión propia",
+        "StashGG: caro (unos 26.000 CP) y los atacantes con Jamming pasan por encima de sus Digimon de seguridad."
       ],
       "keyCards": [
-        "BT1-063",
+        "BT5-112",
         "BT2-039",
-        "BT4-115",
-        "ST1-16",
-        "BT4-091"
+        "BT4-091",
+        "BT5-105",
+        "BT1-063"
       ],
       "packs": [
-        "BD-01",
-        "BD-04"
+        "BD-05",
+        "BD-04",
+        "BD-02"
       ],
       "deckCodes": [
         {
           "code": "100092471",
           "source": "sb"
+        },
+        {
+          "code": "102339930",
+          "source": "st"
         }
       ],
       "deckMatch": [
@@ -1424,7 +1530,8 @@
       "style": "OTK",
       "tiers": {
         "g8": "B",
-        "dac": "A"
+        "dac": "A",
+        "st": "C"
       },
       "summary": "Puede revisar las cinco seguridades en un ataque, pero necesita varias cartas concretas.",
       "plan": "",
@@ -1439,10 +1546,18 @@
         "BT4-011"
       ],
       "packs": [],
-      "deckCodes": [],
+      "deckCodes": [
+        {
+          "code": "100293745",
+          "source": "st"
+        }
+      ],
       "deckMatch": [
         "RagnaLoardmon"
-      ]
+      ],
+      "cp": {
+        "st": 8080
+      }
     },
     {
       "id": "cerberusmon",
@@ -1515,22 +1630,29 @@
       "keyCard": "BT5-019",
       "style": "Agresivo / Blitz",
       "tiers": {
-        "g8": "A"
+        "g8": "A",
+        "st": "A",
+        "ac": "A"
       },
-      "cp": {},
+      "cp": {
+        "st": 8680
+      },
       "summary": "El mazo rojo de BD-05: ataca en el turno en que digievoluciona gracias a <Blitz>, suma chequeos de seguridad con OmniShoutmon y elimina Digimon con Shoutmon DX. Remata con Omnimon (BT5-086).",
       "plan": "Sube Shoutmon → OmniShoutmon (desde la mano por 4 de memoria, sin cumplir requisitos) → Shoutmon DX. Shoutmon DX ataca con Blitz y, por cada OmniShoutmon o ZeigGreymon en sus fuentes, borra un Digimon rival de 5000 DP o menos. Shoutmon (King Version), exclusivo de ALYSION, da Piercing a los Digimon con Blitz. Omnimon entra desde un nivel 6 rojo o azul, ataca con Blitz y se reactiva.",
       "strengths": [
         "Ataca en el mismo turno en que digievoluciona: castiga al rival que se queda con memoria.",
         "OmniShoutmon heredado da Security A. +1 con Blitz: varios chequeos por ataque.",
         "Shoutmon DX limpia blockers pequeños antes de atacar.",
-        "Game8 (A): Shoutmon DX elimina un Digimon de 5000 DP o menos por cada OmniShoutmon o ZeigGreymon debajo, y con Blitz ataca aunque la digievolución pase memoria al rival."
+        "Game8 (A): Shoutmon DX elimina un Digimon de 5000 DP o menos por cada OmniShoutmon o ZeigGreymon debajo, y con Blitz ataca aunque la digievolución pase memoria al rival.",
+        "StashGG (A): una sola pila con Blitz que elimina Digimon pequeños y revisa varias cartas de seguridad el turno que entra.",
+        "AlysionCards: 5,9 % de uso en Master Rank."
       ],
       "weaknesses": [
         "Blitz exige que el rival tenga al menos 1 de memoria: un rival que pasa turno a 0 lo frena.",
         "Depende de juntar OmniShoutmon y ZeigGreymon en las fuentes para borrar varios Digimon.",
         "Cuatro Super Raras de BD-05 (Shoutmon DX) más Omnimon: caro.",
-        "Game8: un Blocker grande sobrevive a la eliminación, y sin OmniShoutmon ni ZeigGreymon debajo no elimina nada."
+        "Game8: un Blocker grande sobrevive a la eliminación, y sin OmniShoutmon ni ZeigGreymon debajo no elimina nada.",
+        "StashGG: un Cocytus Breath o Gaia Force sobre la pila lo deshace."
       ],
       "keyCards": [
         "BT5-019",
@@ -1546,6 +1668,10 @@
         {
           "code": "101992495",
           "source": "g8"
+        },
+        {
+          "code": "102340867",
+          "source": "st"
         }
       ],
       "deckMatch": [
@@ -1561,23 +1687,27 @@
       ],
       "keyCard": "BT5-087",
       "style": "Combo / Reciclaje de papelera",
-      "tiers": {},
-      "cp": {},
-      "outlook": {
-        "label": "Nuevo BD-05",
-        "text": "Llegó con BD-05 (23-12-2026). Las fuentes aún no lo han puntuado en una tier list."
+      "tiers": {
+        "st": "A",
+        "ac": "A"
+      },
+      "cp": {
+        "st": 11800
       },
       "summary": "Usa la papelera como segunda mano: Omnimon Zwart tira 3 cartas y revive hasta 2 Digimon negros o morados de coste 8 o menos, mientras Lilithmon recicla Options y ChaosGallantmon convierte cada baja propia en un Digimon nuevo.",
       "plan": "Llena la papelera con DemiDevimon, Gabumon y Meramon. BlackWarGrowlmon (Digi-Burst 3) revive niveles 3 morados; ChaosGallantmon borra un Digimon propio para borrar uno rival de nivel 5 o menos y, cuando cae uno de los tuyos, juega otro nivel 3 desde la papelera. Mega Digimon Fusion! reduce 6 la digievolución a nivel 7 para sacar Omnimon Zwart, que revive 2 Digimon al entrar y borra un Digimon rival de coste 12 o menos al atacar.",
       "strengths": [
         "Recupera recursos sin parar: cada Digimon borrado vuelve desde la papelera.",
         "Omnimon Zwart entra desde nivel 6 negro o morado y genera ventaja de mesa inmediata.",
-        "Turnos de combo muy explosivos con Mega Digimon Fusion!."
+        "Turnos de combo muy explosivos con Mega Digimon Fusion!.",
+        "StashGG (A): Omnimon Zwart revive dos Digimon de la papelera y ChaosGallantmon los cambia por eliminaciones, turno tras turno.",
+        "AlysionCards: 4º más jugado (7,8 %, «Purple Control»)."
       ],
       "weaknesses": [
         "Mega Digimon Fusion! devuelve al fondo del mazo el Digimon que digievolucionó al final del turno.",
         "Necesita tiempo para llenar la papelera; sufre contra Rookie Rush.",
-        "Varias Super Raras (Lilithmon, ChaosGallantmon, Omnimon Zwart)."
+        "Varias Super Raras (Lilithmon, ChaosGallantmon, Omnimon Zwart).",
+        "StashGG: necesita unos turnos para llenar la papelera."
       ],
       "keyCards": [
         "BT5-087",
@@ -1591,7 +1721,12 @@
         "BD-03",
         "BD-02"
       ],
-      "deckCodes": [],
+      "deckCodes": [
+        {
+          "code": "102340524",
+          "source": "st"
+        }
+      ],
       "deckMatch": [
         "Lilithmon Zwart"
       ]
@@ -1605,10 +1740,13 @@
       "keyCard": "BT5-045",
       "style": "Despliegue / Reducción de DP",
       "tiers": {
-        "g8": "S"
+        "g8": "S",
+        "st": "S",
+        "ac": "S"
       },
       "cp": {
-        "g8": 15040
+        "g8": 15040,
+        "st": 10760
       },
       "summary": "Llena la mesa de Digimon gratis y reduce DP en masa. LordKnightmon juega un nivel 3 amarillo o un Warrior desde la mano en cada ataque y gana +1000 DP por cada otro Digimon tuyo.",
       "plan": "Starmons, Knightmon y Spiral Masquerade restan DP según cuántos Digimon tengas (Knightmon resta 4000 al entrar). LordKnightmon digievoluciona desde un nivel 5 amarillo y, al atacar, saca gratis otro Digimon desde la mano, que vuelve a disparar sus efectos de [On Play]. WarGreymon BT4-048 y Chaosmon: Valdur Arm siguen como remates; Pulsemon y Yellow Memory Boost! aportan robo y memoria.",
@@ -1616,13 +1754,16 @@
         "Cada ataque de LordKnightmon añade un Digimon gratis a la mesa.",
         "La reducción de DP escala con el tamaño de tu mesa y limpia blockers.",
         "Aprovecha cartas amarillas de BD-03/BD-04 que ya tienes (WarGreymon, Angewomon).",
-        "Game8 (S): al atacar juega Knightmon gratis, que quita 4000 DP y deja otro nivel 5 listo para subir a un segundo LordKnightmon."
+        "Game8 (S): al atacar juega Knightmon gratis, que quita 4000 DP y deja otro nivel 5 listo para subir a un segundo LordKnightmon.",
+        "StashGG (S, «el mazo a batir»): cada ataque juega gratis un Knightmon, Pulsemon o Starmons que quita DP o roba, así que ataca y rehace la mesa a la vez.",
+        "AlysionCards: el mazo más jugado de Master Rank con diferencia (34,8 %)."
       ],
       "weaknesses": [
         "Los efectos de borrado en masa del rival desmontan la mesa y el DP de LordKnightmon.",
         "Necesita mano llena de niveles 3 o Warriors para seguir sacando Digimon.",
         "Tres LordKnightmon (Super Rara) más WarGreymon y Chaosmon.",
-        "Game8: necesitas un Warrior amarillo o un nivel 3 amarillo en la mano para la jugada gratis, y cada Digimon tuyo que pierdes le baja el DP."
+        "Game8: necesitas un Warrior amarillo o un nivel 3 amarillo en la mano para la jugada gratis, y cada Digimon tuyo que pierdes le baja el DP.",
+        "StashGG: Hexeblaumon bloquea a los Digimon que saca gratis (no tienen fuentes)."
       ],
       "keyCards": [
         "BT5-045",
@@ -1639,6 +1780,10 @@
         {
           "code": "102083797",
           "source": "sb"
+        },
+        {
+          "code": "102339464",
+          "source": "st"
         }
       ],
       "deckMatch": [
@@ -1886,22 +2031,27 @@
       "keyCard": "BD5-008",
       "style": "Reanimación",
       "tiers": {
-        "g8": "B"
+        "g8": "B",
+        "st": "B"
       },
-      "cp": {},
+      "cp": {
+        "st": 11480
+      },
       "summary": "Mazo morado de reanimación: Tactimon (exclusivo de ALYSION) se reactiva al digievolucionar y saca un nivel 3 desde la papelera en cada ataque; Jokermon y BlackWarGrowlmon reciclan Digimon, y Millenniummon remata.",
       "plan": "Llega pronto a Tactimon: al digievolucionar se reactiva, así que ataca dos veces ese turno, y cada ataque devuelve a la mesa un Digimon de nivel 3 de la papelera. Jokermon, BlackWarGrowlmon y Revive From the Darkness! recuperan Digimon; las Options y los Digimon borrados dan memoria. Remata con Millenniummon o Mastemon.",
       "strengths": [
         "Devuelve una y otra vez Digimon de nivel bajo desde la papelera.",
         "Gana memoria extra al usar Options o perder Digimon.",
         "Dos remates fuertes: Millenniummon y Tactimon.",
-        "Game8 (B): cuando eliminan a Jokermon juegas gratis un nivel 3 morado de la papelera, que luego puedes digievolucionar."
+        "Game8 (B): cuando eliminan a Jokermon juegas gratis un nivel 3 morado de la papelera, que luego puedes digievolucionar.",
+        "StashGG (B, «Purple Tactimon»): Tactimon ataca, borra a tu Guilmon para reactivarse y vuelve a atacar."
       ],
       "weaknesses": [
         "Flojo si la papelera está vacía.",
         "Débil contra mazos agresivos.",
         "Casi no recupera seguridad.",
-        "Game8: si lo devuelven a la mano o al mazo no hay reanimación, y Tactimon (BD5-008) solo reanima si no tienes otros Digimon."
+        "Game8: si lo devuelven a la mano o al mazo no hay reanimación, y Tactimon (BD5-008) solo reanima si no tienes otros Digimon.",
+        "StashGG: todo depende de un Digimon; una sola eliminación corta el turno."
       ],
       "keyCards": [
         "BD5-008",
@@ -1918,6 +2068,92 @@
       "deckCodes": [],
       "deckMatch": [
         "Jokermon"
+      ]
+    },
+    {
+      "id": "rafflesimon",
+      "name": "Rafflesimon / Nidhoggmon Digi-Burst Verde",
+      "colors": [
+        "Green"
+      ],
+      "keyCard": "BT5-056",
+      "style": "Digi-Burst / Bloqueo",
+      "tiers": {
+        "st": "A",
+        "ac": "A"
+      },
+      "cp": {
+        "st": 10800
+      },
+      "summary": "La versión de BD-05 del verde: Rafflesimon usa Digi-Burst para dar +2000 DP a todos tus Digimon y, cada vez que activas un Digi-Burst, deja a un Digimon rival sin atacar ni bloquear. Nidhoggmon queda como plan B contra mesas anchas.",
+      "plan": "Sube Palmon → Sunflowmon → Lilamon → Rafflesimon. Cada turno, activa un Digi-Burst para bloquear al atacante o al Blocker más peligroso del rival. Si el rival llena la mesa de Digimon pequeños, Nidhoggmon la limpia.",
+      "strengths": [
+        "StashGG (A): detiene a un atacante o Blocker cada turno y aún tiene Nidhoggmon contra mesas anchas.",
+        "AlysionCards: 5,4 % de uso en Master Rank (6º mazo más jugado)."
+      ],
+      "weaknesses": [
+        "StashGG: Hexeblaumon y Yukinamon descartan las fuentes que necesita para el Digi-Burst."
+      ],
+      "keyCards": [
+        "BT5-056",
+        "BT4-062",
+        "BT4-059",
+        "BT4-054"
+      ],
+      "packs": [
+        "BD-05",
+        "BD-04"
+      ],
+      "deckCodes": [
+        {
+          "code": "102339176",
+          "source": "st"
+        }
+      ],
+      "deckMatch": [
+        "Rafflesimon",
+        "Green Digi-Burst"
+      ]
+    },
+    {
+      "id": "mega-zoo",
+      "name": "RagnaLoardmon Mega Zoo Multicolor",
+      "colors": [
+        "Red",
+        "Green",
+        "Blue"
+      ],
+      "keyCard": "BT3-019",
+      "style": "Jefes / Rampa",
+      "tiers": {
+        "st": "B",
+        "ac": "B"
+      },
+      "cp": {
+        "st": 26960
+      },
+      "summary": "Juega directamente niveles 6 de coste 10 cada turno y sube a RagnaLoardmon y Omnimon. Los Digimon de DP alto en su seguridad castigan al que ataca.",
+      "plan": "Acumula memoria y juega un nivel 6 grande cada turno sin digievolucionar. Remata con RagnaLoardmon, Omnimon u Omnimon Alter-S.",
+      "strengths": [
+        "StashGG (B): mucho DP en mesa y en seguridad.",
+        "AlysionCards: 2,1 % de uso en Master Rank."
+      ],
+      "weaknesses": [
+        "StashGG: el verde que manda al fondo del mazo y los atacantes con Jamming le ganan.",
+        "Muy caro: unos 27.000 CP."
+      ],
+      "keyCards": [
+        "BT3-019",
+        "BT1-084",
+        "BT3-112"
+      ],
+      "packs": [
+        "BD-03",
+        "BD-01"
+      ],
+      "deckCodes": [],
+      "deckMatch": [
+        "Mega Zoo"
       ]
     }
   ],

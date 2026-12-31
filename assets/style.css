@@ -416,3 +416,4 @@ h1 .devtag { font-size: .8rem; vertical-align: 6px; }
 .matcard .pickbar { margin-top: 3px; }
 .decklayout > .mat { min-width: 0; }
 @media (max-width: 900px) { .editor { grid-template-columns: 1fr; } }
+.tier.stale{opacity:.4}
