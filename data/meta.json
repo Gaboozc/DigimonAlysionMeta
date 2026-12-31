@@ -4839,6 +4839,127 @@
       ]
     },
     {
+      "id": "am-full-reboot",
+      "source": "Deck personalizado · AlysionMeta",
+      "url": null,
+      "name": "Full Reboot Negro (BlackWarGreymon / MetalGarurumon)",
+      "author": "Armado en esta web, sin probar en ranked",
+      "official": false,
+      "proposal": true,
+      "archetype": "Reboot / Defensa",
+      "notes": [
+        "Lista teórica montada con el texto de las cartas (pool hasta BD-05). Úsala como punto de partida y pruébala.",
+        "Sin cartas de starters de la Tienda (ST) ni de Entry decks (EN/ED): todo sale de sobres, promos de la Tienda o los mazos ALYSION SD-01 y SD-02, que te dan gratis en el Modo Historia.",
+        "Todo tiene Reboot: tus Digimon atacan en tu turno y se reactivan en el del rival, así que atacan y defienden a la vez. Dos líneas negras: ToyAgumon → Greymon → MetalGreymon → WarGreymon / BlackWarGreymon, y Gabumon → BlackGaogamon → BlackMachGaogamon → MetalGarurumon.",
+        "ToyAgumon pasa Reboot como heredado a todo lo que pongas encima. MetalGreymon, BlackMachGaogamon, MetalMamemon, BlackWarGreymon, MetalGarurumon y WarGreymon ya lo tienen escrito. Con Reboot, Greymon y BlackGaogamon ganan Jamming, MetalGreymon gana un chequeo extra, BlackMachGaogamon +2000 DP y Kapurimon +1000.",
+        "Jefes: BlackWarGreymon ×3 (12000 DP, chequeo extra), MetalGarurumon ×2 (Digi-Burst: elimina un Digimon de coste 6 o menos o descarta una carta de seguridad) y WarGreymon ×2 (Blocker). Tai Kamiya ×4 da +1000 DP a todos tus negros en el turno rival y te deja en 3 de memoria.",
+        "Remate (BD-05): Omnimon Zwart sale encima de cualquier nivel 6 negro y revive 2 Digimon de coste 8 o menos de la papelera (MetalGreymon o BlackMachGaogamon, que vuelven con Reboot). Omnimon Zwart Defeat sube por solo 3, elimina un Tamer y, al caer, un Digimon; además se juega gratis si sale en tu seguridad. MetalMamemon recupera un Zwart Defeat de la papelera.",
+        "Options: A Blazing Storm of Metal! ×3 da +1000 DP y Blocker a todos tus Digimon con Reboot hasta el final del turno rival, Breath of the Gods ×2 da Reboot e inmunidad a reducir DP o volver a la mano, y Beast Cyclone ×2 da un chequeo extra a todos tus Digimon con Reboot."
+      ],
+      "cards": [
+        {
+          "qty": 4,
+          "id": "BT2-005",
+          "name": "Kapurimon"
+        },
+        {
+          "qty": 1,
+          "id": "BT3-005",
+          "name": "Kakkinmon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-055",
+          "name": "ToyAgumon"
+        },
+        {
+          "qty": 4,
+          "id": "BD5-004",
+          "name": "Gabumon"
+        },
+        {
+          "qty": 1,
+          "id": "BT3-060",
+          "name": "Psychemon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-057",
+          "name": "Greymon"
+        },
+        {
+          "qty": 4,
+          "id": "BT5-064",
+          "name": "BlackGaogamon"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-063",
+          "name": "MetalGreymon"
+        },
+        {
+          "qty": 4,
+          "id": "BT5-068",
+          "name": "BlackMachGaogamon"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-071",
+          "name": "MetalMamemon"
+        },
+        {
+          "qty": 3,
+          "id": "BT5-069",
+          "name": "BlackWarGreymon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-070",
+          "name": "MetalGarurumon"
+        },
+        {
+          "qty": 2,
+          "id": "BT2-065",
+          "name": "WarGreymon"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-087",
+          "name": "Omnimon Zwart"
+        },
+        {
+          "qty": 2,
+          "id": "BT5-112",
+          "name": "Omnimon Zwart Defeat"
+        },
+        {
+          "qty": 4,
+          "id": "BT2-089",
+          "name": "Tai Kamiya"
+        },
+        {
+          "qty": 1,
+          "id": "BT4-096",
+          "name": "Izzy Izumi"
+        },
+        {
+          "qty": 3,
+          "id": "BT5-103",
+          "name": "A Blazing Storm of Metal!"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-105",
+          "name": "Breath of the Gods"
+        },
+        {
+          "qty": 2,
+          "id": "BT3-106",
+          "name": "Beast Cyclone"
+        }
+      ]
+    },
+    {
       "id": "am-lordknightmon",
       "source": "Deck personalizado · AlysionMeta",
       "url": null,
